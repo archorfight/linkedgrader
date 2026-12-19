@@ -6,504 +6,335 @@
   "language": "en",
   "locales": [],
   "routes": [
-  {
-    "path": "/",
-    "contentKey": "home",
-    "title": "LinkedGrader — LinkedIn Profile Optimizer: Free Score, No Sign-Up",
-    "description": "Paste your profile, get a LinkedIn profile score of 0–100 with per-section fixes, right in your browser. No sign-up. Full rewrite from $6.99, one-time, no subscription.",
-    "index": true,
-    "canonical": "/",
-    "navLabel": "Home",
-    "role": "home",
-    "routeArchetype": "home_tool",
-    "indexPolicy": "index",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/",
-    "coverageMode": "direct_screen",
-    "representativeScreenId": null,
-    "designIrHash": "1fdc1d5aaa370070a90e8d0d939911e579a086350c3ad9d02847b0bfdf996c7e",
-    "requiredStates": [
-      "empty",
-      "selected_or_uploaded",
-      "processing",
-      "success",
-      "validation_error",
-      "runtime_error",
-      "reset"
-    ],
-    "requiredActions": [
-      "select_or_upload",
-      "preview_source",
-      "start_or_confirm_processing",
-      "preview_result",
-      "download",
-      "replace_or_reset"
-    ],
-    "copyContractRef": "copy:c0d81ebcc46f434cb1c3e797ffa4c7094db1883a015e9d6eec4d92a7a7c09033",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-19"
-  },
-  {
-    "path": "/pricing/",
-    "contentKey": "pricing",
-    "title": "Pricing — Full Rewrite $6.99, Job Hunt Pack $16.99 | LinkedGrader",
-    "description": "One-time plans, no subscription: score your profile free in your browser, or buy a full rewrite of your profile text from $6.99. Rewrites never expire.",
-    "index": true,
-    "canonical": "/pricing/",
-    "navLabel": "Pricing",
-    "role": "pricing",
-    "routeArchetype": "pricing",
-    "indexPolicy": "index",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/pricing/",
-    "coverageMode": "direct_screen",
-    "representativeScreenId": null,
-    "designIrHash": "a4809ecde58f27a6e10eac8f00e823dcad978519f5d4ca8bbc02db25e2c59705",
-    "requiredStates": [
-      "plans_ready",
-      "checkout_unavailable_or_removed"
-    ],
-    "requiredActions": [
-      "inspect_plan_limits",
-      "select_plan_or_contact"
-    ],
-    "copyContractRef": "copy:916ecd310f8e05c3307dc8022bf3d498972e953d7aa1e11593bf76cbe9017c46",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-19"
-  },
-  {
-    "path": "/contact/",
-    "contentKey": "contact",
-    "title": "Contact LinkedGrader",
-    "description": "Write to LinkedGrader about a score that looks wrong, a purchase, a missing feature or a privacy request, and hear what to include.",
-    "index": false,
-    "canonical": "/contact/",
-    "navLabel": "Contact",
-    "role": "contact",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "noindex",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/contact/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "591855416bdfe4cdfea803e9f3c1d76874c9fe65a3f177949d89254c437db561",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:c073720012efb3634ebdd2ca4fa13c5cbe2abf91912439984234cf82e320bf77",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-19"
-  },
-  {
-    "path": "/privacy/",
-    "contentKey": "privacy",
-    "title": "Privacy Policy — LinkedGrader",
-    "description": "What LinkedGrader processes: the profile text you paste, your purchase email and payment records, how long each is kept, and your rights.",
-    "index": false,
-    "canonical": "/privacy/",
-    "navLabel": "Privacy",
-    "role": "legal",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": null,
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": null,
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:fa07afafe6b3c7dd05484b8de9df36871ad7677be0c02173b7bdd1b775558506",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-19"
-  },
-  {
-    "path": "/terms/",
-    "contentKey": "terms",
-    "title": "Terms of Service — LinkedGrader",
-    "description": "The terms for using LinkedGrader: acceptable use, what the score is and is not, liability limits, termination and non-affiliation.",
-    "index": false,
-    "canonical": "/terms/",
-    "navLabel": "Terms",
-    "role": "legal",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": null,
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": null,
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:b2c90e5e9c3da562151dc59f20917904516099dc6235a05f9642bdfb81d0b360",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-19"
-  },
-  {
-    "path": "/refund-policy/",
-    "contentKey": "refund_policy",
-    "title": "Refund Policy — LinkedGrader",
-    "description": "Refunds at LinkedGrader: full refund within 14 days while a rewrite is unused, how to request one, and when the money arrives.",
-    "index": false,
-    "canonical": "/refund-policy/",
-    "navLabel": "Refunds",
-    "role": "legal",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "noindex",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": null,
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": null,
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:bedcbb94cf6579777b0912258a1d3fb91e96b5686fc367ac6d2f1c262f0f0f71",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-19"
-  },
-  {
-    "path": "/cookies/",
-    "contentKey": "cookies",
-    "title": "Cookie Policy — LinkedGrader",
-    "description": "How LinkedGrader uses cookies: the free profile score runs in your browser with no sign-up, and cookies are limited to payments and basic site function.",
-    "index": false,
-    "canonical": "/cookies/",
-    "navLabel": "Cookie Policy — LinkedGrader",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": null,
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": null,
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:83b843ed113fa3b41e12ae404475b78f90e0d825e5afbd7c6ff6ce4202b50674",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-19"
-  },
-  {
-    "path": "/refund/",
-    "contentKey": "refund",
-    "title": "Refund Policy — LinkedGrader",
-    "description": "LinkedGrader refunds unused rewrites within 14 days of purchase. Here is exactly what qualifies, how to request a refund, and what is not refundable.",
-    "index": false,
-    "canonical": "/refund/",
-    "navLabel": "Refund Policy — LinkedGrader",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": null,
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": null,
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:c1ae8d991500b86cdf668cb4e43e91aa52c71ed9c013cb3c156d3ba157bb1264",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-19"
-  }
-],
+    {
+      "path": "/",
+      "contentKey": "home",
+      "title": "LinkedGrader — LinkedIn Profile Optimizer: Free Score, No Sign-Up",
+      "description": "Paste your profile, get a LinkedIn profile score of 0–100 with per-section fixes, right in your browser. No sign-up. Full rewrite from $6.99, one-time, no subscription.",
+      "index": true,
+      "canonical": "/",
+      "navLabel": "Home",
+      "role": "home",
+      "routeArchetype": "home_tool",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "1fdc1d5aaa370070a90e8d0d939911e579a086350c3ad9d02847b0bfdf996c7e",
+      "requiredStates": [
+        "empty",
+        "selected_or_uploaded",
+        "processing",
+        "success",
+        "validation_error",
+        "runtime_error",
+        "reset"
+      ],
+      "requiredActions": [
+        "select_or_upload",
+        "preview_source",
+        "start_or_confirm_processing",
+        "preview_result",
+        "download",
+        "replace_or_reset"
+      ],
+      "copyContractRef": "copy:c0d81ebcc46f434cb1c3e797ffa4c7094db1883a015e9d6eec4d92a7a7c09033",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-19"
+    },
+    {
+      "path": "/pricing/",
+      "contentKey": "pricing",
+      "title": "LinkedIn Profile Rewrite Pricing — Full Rewrite $6.99, Job Hunt Pack $16.99 | LinkedGrader",
+      "description": "One-time plans, no subscription: score your profile free in your browser, or buy a full rewrite of your profile text from $6.99. Rewrites never expire.",
+      "index": true,
+      "canonical": "/pricing/",
+      "navLabel": "Pricing",
+      "role": "pricing",
+      "routeArchetype": "pricing",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/pricing/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "a4809ecde58f27a6e10eac8f00e823dcad978519f5d4ca8bbc02db25e2c59705",
+      "requiredStates": [
+        "plans_ready",
+        "checkout_unavailable_or_removed"
+      ],
+      "requiredActions": [
+        "inspect_plan_limits",
+        "select_plan_or_contact"
+      ],
+      "copyContractRef": "copy:916ecd310f8e05c3307dc8022bf3d498972e953d7aa1e11593bf76cbe9017c46",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-19"
+    },
+    {
+      "path": "/contact/",
+      "contentKey": "contact",
+      "title": "Contact LinkedGrader",
+      "description": "Write to LinkedGrader about a score that looks wrong, a purchase, a missing feature or a privacy request, and hear what to include.",
+      "index": false,
+      "canonical": "/contact/",
+      "navLabel": "Contact",
+      "role": "contact",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/contact/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "591855416bdfe4cdfea803e9f3c1d76874c9fe65a3f177949d89254c437db561",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:c073720012efb3634ebdd2ca4fa13c5cbe2abf91912439984234cf82e320bf77",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-19"
+    },
+    {
+      "path": "/privacy/",
+      "contentKey": "privacy",
+      "title": "Privacy Policy — LinkedGrader",
+      "description": "What LinkedGrader processes: the profile text you paste, your purchase email and payment records, how long each is kept, and your rights.",
+      "index": false,
+      "canonical": "/privacy/",
+      "navLabel": "Privacy",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": null,
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:fa07afafe6b3c7dd05484b8de9df36871ad7677be0c02173b7bdd1b775558506",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-19"
+    },
+    {
+      "path": "/terms/",
+      "contentKey": "terms",
+      "title": "Terms of Service — LinkedGrader",
+      "description": "The terms for using LinkedGrader: acceptable use, what the score is and is not, liability limits, termination and non-affiliation.",
+      "index": false,
+      "canonical": "/terms/",
+      "navLabel": "Terms",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": null,
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:b2c90e5e9c3da562151dc59f20917904516099dc6235a05f9642bdfb81d0b360",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-19"
+    },
+    {
+      "path": "/refund-policy/",
+      "contentKey": "refund_policy",
+      "title": "Refund Policy — LinkedGrader",
+      "description": "Refunds at LinkedGrader: full refund within 14 days while a rewrite is unused, how to request one, and when the money arrives.",
+      "index": false,
+      "canonical": "/refund-policy/",
+      "navLabel": "Refunds",
+      "role": "legal",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": null,
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:bedcbb94cf6579777b0912258a1d3fb91e96b5686fc367ac6d2f1c262f0f0f71",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-19"
+    },
+    {
+      "path": "/cookies/",
+      "contentKey": "cookies",
+      "title": "Cookie Policy — LinkedGrader",
+      "description": "How LinkedGrader uses cookies: the free profile score runs in your browser with no sign-up, and cookies are limited to payments and basic site function.",
+      "index": false,
+      "canonical": "/cookies/",
+      "navLabel": "Cookie Policy — LinkedGrader",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": null,
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:83b843ed113fa3b41e12ae404475b78f90e0d825e5afbd7c6ff6ce4202b50674",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-19"
+    },
+    {
+      "path": "/refund/",
+      "contentKey": "refund",
+      "title": "Refund Policy — LinkedGrader",
+      "description": "LinkedGrader refunds unused rewrites within 14 days of purchase. Here is exactly what qualifies, how to request a refund, and what is not refundable.",
+      "index": false,
+      "canonical": "/refund/",
+      "navLabel": "Refund Policy — LinkedGrader",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": null,
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:c1ae8d991500b86cdf668cb4e43e91aa52c71ed9c013cb3c156d3ba157bb1264",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-19"
+    }
+  ],
   "nav": [
-  {
-    "label": "Home",
-    "href": "/"
-  },
-  {
-    "label": "Pricing",
-    "href": "/pricing/"
-  },
-  {
-    "label": "Contact",
-    "href": "/contact/"
-  }
-],
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "Pricing",
+      "href": "/pricing/"
+    },
+    {
+      "label": "Contact",
+      "href": "/contact/"
+    }
+  ],
   "navGroups": [],
   "navMore": [],
   "design": {
-  "background": "#f5f6f4",
-  "surface": "#ffffff",
-  "text": "#17241d",
-  "accent": "#146b43",
-  "font": "system-ui, sans-serif"
-},
-  "visual": {
-  "layoutArchetype": "A single working card under a compact headline on the home;",
-  "navigationModel": "Header with three links (Home, Pricing, Contact) and every o",
-  "heroComposition": "One compact line that reads as the tool's title, then the sc",
-  "radiusFamily": "One calm 10px on cards and buttons, 6px inside; never mixed",
-  "buttonGeometry": "Flat solid fill, 48px minimum height, 10px radius; not-ready",
-  "surfaceTreatment": "White cards one tone step above the cool paper ground, edges",
-  "backgroundTexture": "None — the ground is flat cool paper-white; all marks belong",
-  "dataDisplay": "Scores as big figures over horizontal bars; comparisons as t",
-  "iconLanguage": "No icon set; the score sheet's bars and circles are the only",
-  "sectionSequence": [
-    "tool",
-    "how-it-works",
-    "what-the-score-checks",
-    "why-free",
-    "start"
-  ],
-  "density": "comfortable",
-  "motion": "subtle",
-  "motionMotifs": [
-    "subscore bars grow from zero when the report lands",
-    "the amber flag circles draw on after their field's bar",
-    "presses answer with a fill deepen, never a bounce"
-  ],
-  "typeScale": 1.35,
-  "headingWeight": 600,
-  "headingCase": "none",
-  "contentMeasure": 74,
-  "maxWidth": 1120,
-  "colors": {
     "background": "#f5f6f4",
     "surface": "#ffffff",
     "text": "#17241d",
     "accent": "#146b43",
-    "secondary": "#8a5a00",
-    "gradient": {
-      "angle": 165,
-      "from": "#dae5df",
-      "to": "#b2ccbf"
+    "font": "system-ui, sans-serif"
+  },
+  "visual": {
+    "layoutArchetype": "A single working card under a compact headline on the home;",
+    "navigationModel": "Header with three links (Home, Pricing, Contact) and every o",
+    "heroComposition": "One compact line that reads as the tool's title, then the sc",
+    "radiusFamily": "One calm 10px on cards and buttons, 6px inside; never mixed",
+    "buttonGeometry": "Flat solid fill, 48px minimum height, 10px radius; not-ready",
+    "surfaceTreatment": "White cards one tone step above the cool paper ground, edges",
+    "backgroundTexture": "None — the ground is flat cool paper-white; all marks belong",
+    "dataDisplay": "Scores as big figures over horizontal bars; comparisons as t",
+    "iconLanguage": "No icon set; the score sheet's bars and circles are the only",
+    "sectionSequence": [
+      "tool",
+      "how-it-works",
+      "what-the-score-checks",
+      "why-free",
+      "start"
+    ],
+    "density": "comfortable",
+    "motion": "subtle",
+    "motionMotifs": [
+      "subscore bars grow from zero when the report lands",
+      "the amber flag circles draw on after their field's bar",
+      "presses answer with a fill deepen, never a bounce"
+    ],
+    "typeScale": 1.35,
+    "headingWeight": 600,
+    "headingCase": "none",
+    "contentMeasure": 74,
+    "maxWidth": 1120,
+    "colors": {
+      "background": "#f5f6f4",
+      "surface": "#ffffff",
+      "text": "#17241d",
+      "accent": "#146b43",
+      "secondary": "#8a5a00",
+      "gradient": {
+        "angle": 165,
+        "from": "#dae5df",
+        "to": "#b2ccbf"
+      },
+      "font": "'Instrument Sans','Segoe UI',sans-serif",
+      "headingFont": "'Instrument Sans','Segoe UI',sans-serif"
     },
-    "font": "'Instrument Sans','Segoe UI',sans-serif",
-    "headingFont": "'Instrument Sans','Segoe UI',sans-serif"
-  },
-  "variantDefaults": {
-    "hero": "One compact line naming the tool, centred; nothing else abov",
-    "cards": "Flat white cards, fill-separated, each with one fact; no ico"
-  },
-  "aestheticDirection": "red-pen report card",
-  "customDialect": {
-    "space": {
-      "related": 1,
-      "group": 1.1,
-      "section": 1.15
+    "variantDefaults": {
+      "hero": "One compact line naming the tool, centred; nothing else abov",
+      "cards": "Flat white cards, fill-separated, each with one fact; no ico"
     },
-    "headingTracking": "-0.01em",
-    "displayFloorBoost": 1,
-    "textureOpacity": 0,
-    "motion": {
-      "duration": 0.9,
-      "distance": 0.8,
-      "ease": "cubic-bezier(0.3,0,0.2,1)"
-    }
-  },
-  "firstScreenBrief": "",
-  "brandVoice": {
-    "headline": "Score your profile before a recruiter does.",
-    "lede": "Paste your LinkedIn profile text and get a 0–100 score with your three priority fixes — free, no sign-up."
-  },
-  "signatureObject": "",
-  "subjectInventory": []
-},
-  "composition": {
-  "root": {
-    "type": "shell",
-    "children": [
-      {
-        "type": "nav"
+    "aestheticDirection": "red-pen report card",
+    "customDialect": {
+      "space": {
+        "related": 1,
+        "group": 1.1,
+        "section": 1.15
       },
-      {
-        "type": "hero",
-        "variant": "one compact line naming the tool, centred, no eyebrow or bad",
-        "emphasis": "lead"
-      },
-      {
-        "type": "tool",
-        "variant": "score-sheet card: paste textarea and green primary button; t",
-        "capability": "profile-grader",
-        "motion": "subscore bars grow from 0 to their value on arrival, reduced"
-      },
-      {
-        "type": "row",
-        "children": [
-          {
-            "type": "group",
-            "span": 7,
-            "children": [
-              {
-                "type": "steps",
-                "variant": "five plain steps, numbered at text size",
-                "source": "how-it-works"
-              }
-            ]
-          },
-          {
-            "type": "aside",
-            "span": 4,
-            "sticky": true,
-            "children": [
-              {
-                "type": "prose",
-                "source": "why-free",
-                "emphasis": "quiet"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "type": "row",
-        "children": [
-          {
-            "type": "group",
-            "span": 8,
-            "children": [
-              {
-                "type": "cards",
-                "variant": "one card per checked section, each drawn with its own subsco",
-                "source": "what-the-score-checks"
-              }
-            ]
-          },
-          {
-            "type": "group",
-            "span": 4,
-            "children": [
-              {
-                "type": "media",
-                "variant": "abstract bar-sheet print set flush with the column, captione",
-                "source": "why-free"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "type": "actions",
-        "variant": "closing: one link in the tool's own verb back to the score s",
-        "source": "start"
-      },
-      {
-        "type": "footer"
+      "headingTracking": "-0.01em",
+      "displayFloorBoost": 1,
+      "textureOpacity": 0,
+      "motion": {
+        "duration": 0.9,
+        "distance": 0.8,
+        "ease": "cubic-bezier(0.3,0,0.2,1)"
       }
-    ]
-  }
-},
-  "routeCompositions": {
-  "/pricing/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "variant": "one line naming pricing, then plans immediately",
-          "emphasis": "lead"
-        },
-        {
-          "type": "row",
-          "children": [
-            {
-              "type": "cards",
-              "variant": "three tier cards side by side: Free, Full Rewrite $6.99, Job",
-              "source": "plans",
-              "span": 12
-            }
-          ]
-        },
-        {
-          "type": "table",
-          "variant": "feature comparison, recommended column tinted, restacks as l",
-          "source": "comparison",
-          "mobilePresentation": "cards"
-        },
-        {
-          "type": "prose",
-          "variant": "one short verified trust line below the cards",
-          "source": "trust",
-          "emphasis": "quiet"
-        },
-        {
-          "type": "faq",
-          "variant": "collapsed questions on billing, cancelling and refunds with",
-          "source": "faq"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
+    },
+    "firstScreenBrief": "",
+    "brandVoice": {
+      "headline": "Score your profile before a recruiter does.",
+      "lede": "Paste your LinkedIn profile text and get a 0–100 score with your three priority fixes — free, no sign-up."
+    },
+    "signatureObject": "",
+    "subjectInventory": []
   },
-  "/contact/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "variant": "one line naming contact",
-          "emphasis": "lead"
-        },
-        {
-          "type": "row",
-          "children": [
-            {
-              "type": "group",
-              "span": 7,
-              "children": [
-                {
-                  "type": "prose",
-                  "source": "what-to-write"
-                },
-                {
-                  "type": "prose",
-                  "source": "what-we-cannot-help",
-                  "emphasis": "quiet"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/": {
+  "composition": {
     "root": {
       "type": "shell",
       "children": [
@@ -586,276 +417,465 @@
         }
       ]
     }
-  }
-},
+  },
+  "routeCompositions": {
+    "/pricing/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "one line naming pricing, then plans immediately",
+            "emphasis": "lead"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "cards",
+                "variant": "three tier cards side by side: Free, Full Rewrite $6.99, Job",
+                "source": "plans",
+                "span": 12
+              }
+            ]
+          },
+          {
+            "type": "table",
+            "variant": "feature comparison, recommended column tinted, restacks as l",
+            "source": "comparison",
+            "mobilePresentation": "cards"
+          },
+          {
+            "type": "prose",
+            "variant": "one short verified trust line below the cards",
+            "source": "trust",
+            "emphasis": "quiet"
+          },
+          {
+            "type": "faq",
+            "variant": "collapsed questions on billing, cancelling and refunds with",
+            "source": "faq"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/contact/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "one line naming contact",
+            "emphasis": "lead"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 7,
+                "children": [
+                  {
+                    "type": "prose",
+                    "source": "what-to-write"
+                  },
+                  {
+                    "type": "prose",
+                    "source": "what-we-cannot-help",
+                    "emphasis": "quiet"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "one compact line naming the tool, centred, no eyebrow or bad",
+            "emphasis": "lead"
+          },
+          {
+            "type": "tool",
+            "variant": "score-sheet card: paste textarea and green primary button; t",
+            "capability": "profile-grader",
+            "motion": "subscore bars grow from 0 to their value on arrival, reduced"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 7,
+                "children": [
+                  {
+                    "type": "steps",
+                    "variant": "five plain steps, numbered at text size",
+                    "source": "how-it-works"
+                  }
+                ]
+              },
+              {
+                "type": "aside",
+                "span": 4,
+                "sticky": true,
+                "children": [
+                  {
+                    "type": "prose",
+                    "source": "why-free",
+                    "emphasis": "quiet"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 8,
+                "children": [
+                  {
+                    "type": "cards",
+                    "variant": "one card per checked section, each drawn with its own subsco",
+                    "source": "what-the-score-checks"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 4,
+                "children": [
+                  {
+                    "type": "media",
+                    "variant": "abstract bar-sheet print set flush with the column, captione",
+                    "source": "why-free"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "actions",
+            "variant": "closing: one link in the tool's own verb back to the score s",
+            "source": "start"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    }
+  },
   "capabilities": [],
   "toolSpecs": [
-  {
-    "id": "profile-grader",
-    "title": "LinkedIn Profile Score",
-    "jtbd": "Parse pasted LinkedIn profile text in the visitor's browser into headline, About, experience and skills fields, flag empty or thin fields, and score it 0 to 100 with per-section subscores using the public weighted rules — no sign-up.",
-    "inputs": [
-      {
-        "id": "profile-text",
-        "kind": "text",
-        "label": "Paste your LinkedIn profile text",
-        "required": true
-      }
+    {
+      "id": "profile-grader",
+      "title": "LinkedIn Profile Score",
+      "jtbd": "Parse pasted LinkedIn profile text in the visitor's browser into headline, About, experience and skills fields, flag empty or thin fields, and score it 0 to 100 with per-section subscores using the public weighted rules — no sign-up.",
+      "inputs": [
+        {
+          "id": "profile-text",
+          "kind": "text",
+          "label": "Paste your LinkedIn profile text",
+          "required": true
+        }
+      ],
+      "output": {
+        "label": "Profile score report",
+        "description": "A 0–100 total, four per-section subscores and flagged empty or thin fields, drawn as a marked score sheet."
+      },
+      "acceptance": [
+        {
+          "id": "full-profile",
+          "given": {
+            "profile-text": "Headline: Senior Product Manager | B2B SaaS\nAbout: 12 years building B2B products, three launched to market.\nExperience: Senior Product Manager at Acme, 2019–present. Led billing platform.\nSkills: Product strategy, Roadmapping, SQL, Pricing, A/B testing, Hiring"
+          },
+          "expect": [
+            {
+              "kind": "json-has-fields",
+              "fields": [
+                "total",
+                "headline",
+                "about",
+                "experience",
+                "skills"
+              ]
+            },
+            {
+              "kind": "non-empty"
+            }
+          ]
+        },
+        {
+          "id": "missing-about",
+          "given": {
+            "profile-text": "Headline: Senior Product Manager | B2B SaaS\nExperience: Senior Product Manager at Acme, 2019–present.\nSkills: Product strategy, SQL"
+          },
+          "expect": [
+            {
+              "kind": "json-has-fields",
+              "fields": [
+                "headline",
+                "about",
+                "experience",
+                "skills"
+              ]
+            },
+            {
+              "kind": "contains",
+              "value": "About"
+            }
+          ]
+        },
+        {
+          "id": "thin-input",
+          "given": {
+            "profile-text": "hello"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "profile"
+            },
+            {
+              "kind": "non-empty"
+            }
+          ]
+        },
+        {
+          "id": "url-instead-of-text",
+          "given": {
+            "profile-text": "https://www.linkedin.com/in/someone/"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "paste"
+            },
+            {
+              "kind": "non-empty"
+            }
+          ]
+        }
+      ],
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "Only a paid cloud rewrite sends the text to the site's server; the free score never leaves the device."
+    }
+  ],
+  "runtimeRequirements": {
+    "requiresCapability": true,
+    "requiredCapabilityOperations": [],
+    "toolPromises": [
+      "Parse pasted LinkedIn profile text in the visitor's browser into headline, About, experience and skills fields, flag empty or thin fields, and score it 0 to 100 with per-section subscores using the public weighted rules — no sign-up."
     ],
-    "output": {
-      "label": "Profile score report",
-      "description": "A 0–100 total, four per-section subscores and flagged empty or thin fields, drawn as a marked score sheet."
-    },
-    "acceptance": [
-      {
-        "id": "full-profile",
-        "given": {
-          "profile-text": "Headline: Senior Product Manager | B2B SaaS\nAbout: 12 years building B2B products, three launched to market.\nExperience: Senior Product Manager at Acme, 2019–present. Led billing platform.\nSkills: Product strategy, Roadmapping, SQL, Pricing, A/B testing, Hiring"
-        },
-        "expect": [
-          {
-            "kind": "json-has-fields",
-            "fields": [
-              "total",
-              "headline",
-              "about",
-              "experience",
-              "skills"
-            ]
-          },
-          {
-            "kind": "non-empty"
-          }
-        ]
-      },
-      {
-        "id": "missing-about",
-        "given": {
-          "profile-text": "Headline: Senior Product Manager | B2B SaaS\nExperience: Senior Product Manager at Acme, 2019–present.\nSkills: Product strategy, SQL"
-        },
-        "expect": [
-          {
-            "kind": "json-has-fields",
-            "fields": [
-              "headline",
-              "about",
-              "experience",
-              "skills"
-            ]
-          },
-          {
-            "kind": "contains",
-            "value": "About"
-          }
-        ]
-      },
-      {
-        "id": "thin-input",
-        "given": {
-          "profile-text": "hello"
-        },
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "profile"
-          },
-          {
-            "kind": "non-empty"
-          }
-        ]
-      },
-      {
-        "id": "url-instead-of-text",
-        "given": {
-          "profile-text": "https://www.linkedin.com/in/someone/"
-        },
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "paste"
-          },
-          {
-            "kind": "non-empty"
-          }
-        ]
-      }
-    ],
-    "execution": "client",
-    "privacy": "in-browser",
-    "privacyNote": "Only a paid cloud rewrite sends the text to the site's server; the free score never leaves the device."
-  }
-],
-  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":[],"toolPromises":["Parse pasted LinkedIn profile text in the visitor's browser into headline, About, experience and skills fields, flag empty or thin fields, and score it 0 to 100 with per-section subscores using the public weighted rules — no sign-up."],"requiresAuth":true,"requiresBilling":false},
+    "requiresAuth": true,
+    "requiresBilling": false
+  },
   "publicSalesAllowed": false,
-  "freeFirstLaunch": {"reason":"no_domain","deferred":["own_domain","google_sign_in","payment_platform"]},
-  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "runtimePrivacy": {
+    "analytics": "aggregate",
+    "requiresConsent": false
+  },
   "demandSelectionHash": "4f6bd5a18b46bf8d05fce117a8e93830798dd89bbf41a29a760727ee0182e4c9",
   "assetPlan": [
-  {
-    "path": "/images/entities/price-today.svg",
-    "subject": "Price today",
-    "purpose": "",
-    "alt": "Price today",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "Price today",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/cloud-rewrites.svg",
-    "subject": "Cloud rewrites",
-    "purpose": "",
-    "alt": "Cloud rewrites",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "Cloud rewrites",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/price-per-rewrite.svg",
-    "subject": "Price per rewrite",
-    "purpose": "",
-    "alt": "Price per rewrite",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "Price per rewrite",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/profile-score-and-subscores.svg",
-    "subject": "Profile score and subscores",
-    "purpose": "",
-    "alt": "Profile score and subscores",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "Profile score and subscores",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/rewrite-expiry.svg",
-    "subject": "Rewrite expiry",
-    "purpose": "",
-    "alt": "Rewrite expiry",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "Rewrite expiry",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/sign-in.svg",
-    "subject": "Sign-in",
-    "purpose": "",
-    "alt": "Sign-in",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "Sign-in",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  }
-],
+    {
+      "path": "/images/entities/price-today.svg",
+      "subject": "Price today",
+      "purpose": "",
+      "alt": "Price today",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "Price today",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/cloud-rewrites.svg",
+      "subject": "Cloud rewrites",
+      "purpose": "",
+      "alt": "Cloud rewrites",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "Cloud rewrites",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/price-per-rewrite.svg",
+      "subject": "Price per rewrite",
+      "purpose": "",
+      "alt": "Price per rewrite",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "Price per rewrite",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/profile-score-and-subscores.svg",
+      "subject": "Profile score and subscores",
+      "purpose": "",
+      "alt": "Profile score and subscores",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "Profile score and subscores",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/rewrite-expiry.svg",
+      "subject": "Rewrite expiry",
+      "purpose": "",
+      "alt": "Rewrite expiry",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "Rewrite expiry",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/sign-in.svg",
+      "subject": "Sign-in",
+      "purpose": "",
+      "alt": "Sign-in",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "Sign-in",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    }
+  ],
   "recipeCss": ":root{--background:#F5F6F4;--surface:#FFFFFF;--text:#17241D;--text-soft:#45564B;--accent:#146B43;--accent-ink:#FFFFFF;--warn:#8A5A00;--line:#DDE2DD;--radius:10px;--radius-small:6px}body{background:var(--background);color:var(--text);font-family:'Instrument Sans','Segoe UI',sans-serif;line-height:1.6}h1,h2,h3{font-family:'Instrument Sans','Segoe UI',sans-serif;font-weight:600;letter-spacing:-0.01em}button.ss-primary{background:var(--accent);color:var(--accent-ink);border-radius:var(--radius);min-height:48px}button.ss-primary[aria-disabled='true']{opacity:.55}.score-bar{height:10px;border-radius:5px;background:var(--line)}.score-bar>span{display:block;height:100%;border-radius:5px;background:var(--accent)}.flag-circle{border:2px solid var(--warn);border-radius:6px}@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}",
   "qualityContractVersion": "site-factory-v2.1@2.1.0",
   "runtimeCapabilityTruth": {
-  "executableCapabilityIds": [
-    "profile-grader"
+    "executableCapabilityIds": [
+      "profile-grader"
+    ],
+    "authE2E": false,
+    "billingE2E": false,
+    "backendMode": "WORKER_REQUIRED"
+  },
+  "fontLinks": [
+    "https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;700&display=swap"
   ],
-  "authE2E": false,
-  "billingE2E": false,
-  "backendMode": "WORKER_REQUIRED"
-},
-  "fontLinks": ["https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;700&display=swap"],
   "ogImage": null,
   "brandLogo": "/brand/logo.svg",
   "footerGroups": [
-  {
-    "title": "Product",
-    "links": [
-      {
-        "label": "Home",
-        "href": "/"
-      },
-      {
-        "label": "Pricing",
-        "href": "/pricing/"
-      },
-      {
-        "label": "Contact",
-        "href": "/contact/"
-      }
-    ]
-  },
-  {
-    "title": "Trust & legal",
-    "links": [
-      {
-        "label": "Privacy",
-        "href": "/privacy/"
-      },
-      {
-        "label": "Terms",
-        "href": "/terms/"
-      },
-      {
-        "label": "Refund Policy",
-        "href": "/refund-policy/"
-      },
-      {
-        "label": "Refunds",
-        "href": "/refund/"
-      },
-      {
-        "label": "Cookie Policy",
-        "href": "/cookies/"
-      }
+    {
+      "title": "Product",
+      "links": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Pricing",
+          "href": "/pricing/"
+        },
+        {
+          "label": "Contact",
+          "href": "/contact/"
+        }
+      ]
+    },
+    {
+      "title": "Trust & legal",
+      "links": [
+        {
+          "label": "Privacy",
+          "href": "/privacy/"
+        },
+        {
+          "label": "Terms",
+          "href": "/terms/"
+        },
+        {
+          "label": "Refund Policy",
+          "href": "/refund-policy/"
+        },
+        {
+          "label": "Refunds",
+          "href": "/refund/"
+        },
+        {
+          "label": "Cookie Policy",
+          "href": "/cookies/"
+        }
+      ]
+    }
+  ],
+  "footerNote": "LinkedGrader is an independent site run by its owner and is not affiliated with LinkedIn Corporation. Scores are guidance, not a guarantee of job-search outcomes; paid rewrites are one-time purchases that never expire.",
+  "freeFirstLaunch": {
+    "reason": "no_domain",
+    "deferred": [
+      "own_domain",
+      "google_sign_in",
+      "payment_platform"
     ]
   }
-],
-  "footerNote": "LinkedGrader is an independent site run by its owner and is not affiliated with LinkedIn Corporation. Scores are guidance, not a guarantee of job-search outcomes; paid rewrites are one-time purchases that never expire."
 }

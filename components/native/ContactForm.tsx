@@ -22,6 +22,7 @@ export default function ContactForm({ strings: t }: { strings: Strings }) {
         method: "POST",
         headers: { "content-type": "application/json" },
         body: JSON.stringify({
+          path: window.location.pathname,
           email: String(data.get("email") ?? ""),
           message: String(data.get("message") ?? ""),
         }),

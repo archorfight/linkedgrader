@@ -520,6 +520,39 @@ a.ss-secondary {
    The kit keeps the hero frame flex and centred; the site's own row gap replaces
    the kit's spacing instead of adding a margin to it. */
 .ss-hero-tool .ss-tool { gap: 14px; }
+
+/* ---- Desktop tool loop: input left, result right, one screen (1440x900) ----
+   The one-column loop ran ~1119px tall and pushed the score data, the
+   copy/download actions and Start over below the fold. From 1024px the tool
+   splits into two columns: input and start button keep their column, the
+   result sits beside them capped to the viewport, its own sheet scrolls
+   inside while the result's actions stay pinned to its bottom edge. */
+@media (min-width: 1024px) {
+  .ss-hero-tool .ss-tool {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    column-gap: 44px;
+    align-items: start;
+  }
+  .ss-hero-tool .ss-tool > :not([data-tool-output]) { grid-column: 1; }
+  .ss-hero-tool .ss-tool > [data-tool-output] {
+    grid-column: 2;
+    grid-row: 1 / span 5;
+    max-height: calc(100vh - 400px);
+    min-height: 0;
+  }
+  .ss-hero-tool .ss-tool [data-tool-output] .ss-score-sheet {
+    max-height: calc(100vh - 400px);
+    overflow: auto;
+  }
+  .ss-hero-tool .ss-tool .ss-result-actions {
+    position: sticky;
+    bottom: 0;
+    background: var(--background);
+    padding-block: 10px 2px;
+  }
+  .ss-hero-tool .ss-grader-text { min-height: 160px; }
+}
 .capability-actions { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
 .ss-score-rows { display: grid; gap: 14px; }
 .ss-sheet-print summary { cursor: pointer; font-size: 0.92rem; font-weight: 600; color: var(--text-soft); }

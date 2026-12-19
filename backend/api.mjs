@@ -349,8 +349,21 @@ async function handleContact(request, env) {
   if (await rateLimit(env, `email:${email.toLowerCase()}`, "contact-email", CONTACT_EMAIL_LIMIT)) {
     return json({ error: "rate_limited" }, 429);
   }
-  await env.DB.prepare("INSERT INTO shipsite_contact_messages (email, message, ip) VALUES (?, ?, ?)")
-    .bind(email, message, ip || null)
+  const name = typeof body?.name === "string" ? body.name.trim().slice(0, 160) : "";
+  let path = typeof body?.path === "string" ? body.path.slice(0, 512) : "";
+  if (!path) {
+    try {
+      const referer = new URL(request.headers.get("referer") ?? "about:blank");
+      path = referer.protocol.startsWith("http") ? referer.pathname : "/";
+    } catch {
+      path = "/";
+    }
+  }
+  const payload = JSON.stringify({ name, email, message }).slice(0, 24_000);
+  await env.DB.prepare(
+    "INSERT INTO shipsite_contact_messages (id, path, payload) VALUES (?, ?, ?)",
+  )
+    .bind(randomId("msg_", 8), path, payload)
     .run();
   return json({ ok: true, stored: true });
 }
