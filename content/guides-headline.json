@@ -1,0 +1,121 @@
+{
+  "title": "LinkedIn Headline Examples: 20+ Copy-Ready Formulas | LinkedGrader",
+  "description": "20+ LinkedIn headline examples by role, copy-ready formulas like role + proof + value, mistakes to avoid, and how to test yours. No sign-up needed.",
+  "h1": "LinkedIn Headline Examples: 20+ Copy-Ready Formulas and Templates",
+  "heroText": "Your headline is the only line on your profile that follows your name everywhere: in recruiter search results, connection requests and comments. That makes it one of the highest-impact fields to fix. Here are copy-ready examples, the formula behind them, and a free way to check your own.",
+  "ctas": [
+    {
+      "label": "Score my headline free",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "examples",
+      "title": "20+ LinkedIn headline examples by role",
+      "body": "Every example below is written to be adapted, not pasted verbatim: swap in your own role, stack and value. The good ones do three things — say what you do, back it with something concrete, and tell the reader why it matters to them. Notice that none of them hide behind a bare job title, and none of them lead with adjectives.",
+      "items": [
+        {
+          "title": "Engineers",
+          "body": "1. Backend Engineer | Go, Kubernetes | Cut API latency 40% for a 2M-user platform\n2. Full-Stack Developer | React + Node | I ship production features weekly, not prototypes\n3. Data Engineer | Python, Airflow, Snowflake | Pipelines 300 analysts actually rely on\n4. ML Engineer | Ex-research, now production | Deployed 3 models serving live traffic\n5. DevOps Engineer | AWS certified | I make deploys boring and uptime unremarkable"
+        },
+        {
+          "title": "Marketers",
+          "body": "6. Growth Marketer | B2B SaaS | Took paid CAC from $900 to $310 in two quarters\n7. Content Marketing Lead | SEO-first | 400k organic visits/yr across two blogs I built\n8. Product Marketing Manager | Launches | 5 products taken from beta to launch narrative\n9. Brand Strategist | DTC | The positioning behind two 8-figure rebrands\n10. Email Marketing Specialist | Klaviyo | 31% of revenue for a 7-figure Shopify brand"
+        },
+        {
+          "title": "Sales",
+          "body": "11. Account Executive | SaaS | 128% of quota, 6 straight quarters\n12. Sales Development Rep | Outbound | Books 15 qualified meetings a month cold\n13. Enterprise Sales | Medtech | $2.1M closed in my first year in the territory\n14. Sales Engineer | API-first products | I turn demos into signed contracts\n15. Partnerships Manager | Marketplaces | Built the channel that now drives 20% of GMV"
+        },
+        {
+          "title": "Students and new grads",
+          "body": "16. CS Senior @ State U | Two SWE internships shipped to prod | Seeking Fall 2025 grad roles\n17. Finance Major | CFA Level I candidate | Interned in asset management, built a 12-stock model\n18. Marketing Grad | Ran a 5k-follower brand at 19 | Looking for my first growth role\n19. Nursing Student | 600 clinical hours | BSN May 2025, ICU-bound\n20. Bootcamp Grad | Full-stack JavaScript | Portfolio of 4 deployed apps, ready for a junior role"
+        },
+        {
+          "title": "Career changers",
+          "body": "21. Teacher → UX Researcher | 8 years studying how people learn | Now applying it to product\n22. Military Logistician → Supply Chain Analyst | Cleared, deployed, detail-obsessed\n23. Journalist → Content Strategist | Deadline-tested writer who asks the second question\n24. Accountant → Data Analyst | SQL and Python learned on real financial data\n25. Retail Manager → Customer Success | I've handled 10,000 difficult conversations; churn doesn't scare me"
+        }
+      ]
+    },
+    {
+      "id": "formulas",
+      "title": "The formula behind every good headline: role + proof + value",
+      "body": "Almost every strong headline above follows one pattern: **role + proof + value**. It works because it answers the three questions a recruiter asks in order — what are you, why should I believe you, and what do you do for me.",
+      "items": [
+        {
+          "title": "Slot 1 — Role",
+          "body": "The job title a recruiter would actually search for. \"Backend Engineer\" beats \"Code Wizard\" because search matches on the words recruiters type. If your official title is unusual, translate it: \"Customer Champion (that's a Customer Success Manager)\"."
+        },
+        {
+          "title": "Slot 2 — Proof",
+          "body": "One concrete thing that makes the role claim credible: a tech stack, a certification, a number, a former employer or a scope. \"Go, Kubernetes\" is proof. \"Passionate and results-driven\" is not. One proof point is enough — you're writing a headline, not an About section."
+        },
+        {
+          "title": "Slot 3 — Value",
+          "body": "What changes for the person who hires you. \"Cut API latency 40%\" tells an engineering manager what they get. If you lack numbers (common for students and career changers), state the outcome you're aiming at: \"ready for a junior role\", \"ICU-bound\"."
+        },
+        {
+          "title": "A worked example",
+          "body": "Start with the bare title: \"Project Manager\". Add a role refinement: \"Technical Project Manager\". Add proof: \"Technical Project Manager | PMP | SaaS\". Add value: \"Technical Project Manager | PMP | SaaS releases that land on the date in the kickoff deck\". Four edits, and a plain title became a headline worth clicking."
+        }
+      ]
+    },
+    {
+      "id": "mistakes",
+      "title": "Headline mistakes to avoid",
+      "body": "Most weak headlines fail in one of three ways, and each maps directly to a missing slot in the formula above.",
+      "items": [
+        {
+          "title": "The default job-title-only headline",
+          "body": "\"Manager at Acme Corp\" says what you are and nothing else — no proof, no value, and often no searchable skill keywords. If you have never edited your headline, this is probably what's there now. It is the single most common headline on LinkedIn, which makes it invisible."
+        },
+        {
+          "title": "The keyword-free string",
+          "body": "\"Building the future, one day at a time\" reads nicely and matches nothing. Recruiter search runs on your headline text; if the words a recruiter types aren't in it, you don't appear. Keep the role keywords from slot 1 and let personality live in slot 3."
+        },
+        {
+          "title": "Buzzword stuffing",
+          "body": "\"Results-driven synergy ninja | thought leader | 10x hustler\" contains no role a recruiter would search and no proof anyone would believe. Every adjective should be replaceable by a fact. If it can't be, cut it."
+        },
+        {
+          "title": "Trying to be clever first",
+          "body": "A joke or a cryptic tagline can work once the substance is in place — but substance first. The reader scanning search results is deciding whether to click; give them the facts before the flourish."
+        }
+      ]
+    },
+    {
+      "id": "testing",
+      "title": "How to change and test your headline",
+      "body": "You can edit your headline any time: open your profile, click the pencil icon next to your name, and type into the Headline field. The change is live immediately. The harder part is judging whether the new version is actually better — so don't guess.",
+      "items": [
+        {
+          "title": "Step 1 — Write two or three versions",
+          "body": "Draft a few candidates using role + proof + value, each with a different proof point. You'll pick between them on evidence, not vibes."
+        },
+        {
+          "title": "Step 2 — Score them",
+          "body": "Paste your updated profile into the [free grader](/) — no sign-up — and you'll get a 0–100 score with per-section breakdown, including what your headline is contributing and the top fixes for it. Score each candidate version the same way and compare."
+        },
+        {
+          "title": "Step 3 — Ship the winner, then revisit",
+          "body": "Set the highest-scoring version live. When your role, proof or target changes — a new project ships, you pass a certification, you pivot roles — rewrite slot 2 or 3 and re-score. The headline should track your career, not freeze it."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "How long should a LinkedIn headline be?",
+      "answer": "LinkedIn allows up to 220 characters, but you don't need all of them. A tight role + proof + value headline usually lands well under the limit; treat 220 as a ceiling, not a target, and spend the extra room on a second proof point rather than filler."
+    },
+    {
+      "question": "How often should I change my headline?",
+      "answer": "Change it when the facts behind it change: a new role, a shipped project, a certification, a job hunt starting or pivoting. Between those moments, a stable headline is fine — but if yours is still the default job title, there's no reason to wait."
+    },
+    {
+      "question": "What's the difference between the headline and the About section?",
+      "answer": "The headline is the hook that follows your name in search results and gets the click; the About section is where the full story goes once someone is on your profile. They work as a pair — paste both into the [free grader](/), and its per-section breakdown shows how each is scored."
+    }
+  ]
+}

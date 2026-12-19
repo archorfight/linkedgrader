@@ -238,6 +238,17 @@
       "verdict": "not_applicable",
       "publicExposure": true,
       "lastModified": "2026-12-19"
+    },
+    {
+      "path": "/guides/headline/",
+      "contentKey": "guides-headline",
+      "role": "guide",
+      "title": "LinkedIn Headline Examples: 20+ Copy-Ready Formulas",
+      "description": "20+ LinkedIn headline examples by role, copy-ready formulas like role + proof + value, mistakes to avoid, and how to test yours. No sign-up needed.",
+      "index": true,
+      "navLabel": "Headline examples",
+      "lastModified": "2026-12-19",
+      "canonical": "/guides/headline/"
     }
   ],
   "nav": [
@@ -248,6 +259,10 @@
     {
       "label": "Pricing",
       "href": "/pricing/"
+    },
+    {
+      "label": "Headline examples",
+      "href": "/guides/headline/"
     },
     {
       "label": "Contact",
