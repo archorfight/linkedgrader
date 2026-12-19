@@ -48,7 +48,7 @@ export default function HomePage({ content, config }: NativeRouteProps) {
 
   return (
     <>
-      <SiteHeader config={config} language={config.language} path="/" />
+      <SiteHeader config={config} language={config.language} />
       <main id="main">
         <HeroTool
           id="grader"
@@ -113,7 +113,7 @@ export default function HomePage({ content, config }: NativeRouteProps) {
           />
         ))}
       </main>
-      <SiteFooter config={config} language={config.language} path="/" />
+      <SiteFooter config={config} language={config.language} />
     </>
   );
 }

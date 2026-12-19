@@ -13,12 +13,12 @@ export default function RefundPage({ content, config }: NativeRouteProps) {
   const h1 = c.h1 ?? c.title?.split(" — ")[0] ?? "Refund Policy";
   return (
     <>
-      <SiteHeader config={config} language={config.language} path="/refund/" />
+      <SiteHeader config={config} language={config.language} />
       <main id="main">
         <Section level={1} title={h1} lead={c.heroText} />
         <SectionsFlow sections={c.sections ?? []} />
       </main>
-      <SiteFooter config={config} language={config.language} path="/refund/" />
+      <SiteFooter config={config} language={config.language} />
     </>
   );
 }

@@ -1,10 +1,10 @@
 // /pricing/ — the conventional, scannable pricing page: the plans side by
 // side, the comparison table, then the billing questions. Selling is paused
 // for this launch (publicSalesAllowed: false), so the page sells nothing
-// yet: no checkout buttons, no offers — the plans, their one-time prices,
+// yet: no buy buttons, no offers — the plans, their one-time prices,
 // and the way into the free tool. When the owner turns sales on, each paid
-// card takes its own checkout link (data-shipsite-checkout) straight to
-// that plan's hosted checkout, led by the entry offer.
+// card takes its own buy link straight to that plan's hosted checkout,
+// led by the entry offer.
 //
 // Sections render in the content array's order, by shape: a table section
 // renders the comparison, an items section renders plan cards, and the last
@@ -44,11 +44,9 @@ export default function PricingPage({ content, config }: NativeRouteProps) {
 
   return (
     <>
-      <SiteHeader config={config} language={config.language} path="/pricing/" />
+      <SiteHeader config={config} language={config.language} />
       <main id="main">
-        <div className="ss-container ss-page-head">
-          <h1>{c.h1}</h1>
-          {c.heroText ? <p className="ss-lead lead">{inline(c.heroText)}</p> : null}
+        <Section level={1} title={c.h1} lead={c.heroText}>
           {ctas.length ? (
             <div className="ss-hero-ctas">
               {ctas.map((cta) => (
@@ -58,7 +56,7 @@ export default function PricingPage({ content, config }: NativeRouteProps) {
               ))}
             </div>
           ) : null}
-        </div>
+        </Section>
 
         {sections.map((section, index) => {
           if (section.table) {
@@ -135,7 +133,7 @@ export default function PricingPage({ content, config }: NativeRouteProps) {
           );
         })}
       </main>
-      <SiteFooter config={config} language={config.language} path="/pricing/" />
+      <SiteFooter config={config} language={config.language} />
     </>
   );
 }

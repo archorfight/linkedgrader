@@ -19,7 +19,7 @@ export default function ContactPage({ content, config }: NativeRouteProps) {
   const ctas = c.ctas ?? [];
   return (
     <>
-      <SiteHeader config={config} language={config.language} path="/contact/" />
+      <SiteHeader config={config} language={config.language} />
       <main id="main">
         <HeroTool
           id="contact-form"
@@ -43,7 +43,7 @@ export default function ContactPage({ content, config }: NativeRouteProps) {
         </HeroTool>
         <SectionsFlow sections={c.sections ?? []} />
       </main>
-      <SiteFooter config={config} language={config.language} path="/contact/" />
+      <SiteFooter config={config} language={config.language} />
     </>
   );
 }

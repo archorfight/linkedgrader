@@ -19,7 +19,7 @@
     {
       "id": "how-it-works",
       "title": "How the score works",
-      "body": "Three steps, about a minute. The score follows public, weighted rules, and every section gets its own subscore so you can see where the points are.",
+      "body": "Five steps, about a minute. The score follows public, weighted rules, and every section gets its own subscore so you can see where the points are.",
       "steps": [
         {
           "title": "Copy your profile",
@@ -35,7 +35,7 @@
         },
         {
           "title": "Fix the top three",
-          "body": "The result ranks what holds you back — missing keywords, a headline that names no role, no open to work signal — and tells you which three fixes lift recruiter search visibility first."
+          "body": "The result lists every fix in the order to make them — Fix first, Then, Polish — and the three at the top are the heaviest: a headline that names no role, an About with no numbers, a bare skills list."
         },
         {
           "title": "Rewrite when ready",
@@ -46,23 +46,23 @@
     {
       "id": "what-the-score-checks",
       "title": "What the score checks",
-      "body": "The rules reward the sections recruiters and LinkedIn search read first.",
+      "body": "The total weighs experience 30%, headline 25%, About 25% and skills 20% — each subscore is that section's own 0–100.",
       "items": [
         {
+          "title": "Headline",
+          "body": "Length (40–120 characters reads best), a role a recruiter would search for, a | or – separator, and one number or credential. A headline naming no role costs the most here."
+        },
+        {
           "title": "About section",
-          "body": "Your linkedin about section is checked for length, a clear first line and keywords. An empty or one-line About loses the most points."
+          "body": "Length (400+ characters reads best), three or more paragraphs, first-person voice, and results with numbers: %, $, years, team size."
         },
         {
-          "title": "Skills section",
-          "body": "A sparse skills section hides you from recruiter filters. The checker counts what is listed and flags thin fields."
+          "title": "Experience entries",
+          "body": "The heaviest section: dated roles, bullets under each role, and how many of those bullets carry a number — the results recruiters weigh first."
         },
         {
-          "title": "Missing keywords",
-          "body": "Missing keywords are the quiet failure: terms from your target job titles that never appear in your headline or About text."
-        },
-        {
-          "title": "Search visibility",
-          "body": "Sections LinkedIn search reads first carry the heaviest weights, because that is where recruiter search visibility is won or lost."
+          "title": "Skills list",
+          "body": "Counted against the 8–15 band where the score peaks: four or fewer is flagged thin, because recruiter filters match on these words, and over 25 is flagged for trimming."
         }
       ]
     },
@@ -102,7 +102,11 @@
     },
     {
       "question": "Does LinkedGrader use tracking cookies?",
-      "answer": "No advertising or tracking cookies. Only the cookies sign-in and checkout need, and clearing them in your browser removes them. See the [cookie notice](/cookies/)."
+      "answer": "No advertising or tracking cookies. The free score runs on your device and needs none; the site itself keeps cookies to a minimum, and a paid rewrite's checkout step runs on the payment provider's own page. See the [cookie notice](/cookies/)."
+    },
+    {
+      "question": "Can I paste my LinkedIn profile URL instead?",
+      "answer": "No — the score reads pasted text. Open your profile, copy the text, and paste it here. If a link is pasted in, the tool answers with exactly that direction instead of a score."
     }
   ],
   "schema": {

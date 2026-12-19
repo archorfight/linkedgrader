@@ -13,12 +13,12 @@ export default function PrivacyPage({ content, config }: NativeRouteProps) {
   const h1 = c.h1 ?? c.title?.split(" — ")[0] ?? "Privacy Policy";
   return (
     <>
-      <SiteHeader config={config} language={config.language} path="/privacy/" />
+      <SiteHeader config={config} language={config.language} />
       <main id="main">
         <Section level={1} title={h1} lead={c.heroText} />
         <SectionsFlow sections={c.sections ?? []} />
       </main>
-      <SiteFooter config={config} language={config.language} path="/privacy/" />
+      <SiteFooter config={config} language={config.language} />
     </>
   );
 }

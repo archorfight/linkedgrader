@@ -17,7 +17,7 @@ import { track } from "../../lib/shipsite-events";
 
 type Strings = Record<string, string>;
 type ToolState = "idle" | "result" | "error";
-type ErrorCode = "empty" | "not_profile" | null;
+type ErrorCode = "empty" | null;
 type CopyState = "" | "ok" | "fail";
 
 function cap(value: string): string {
@@ -213,6 +213,7 @@ export default function GraderTool({ strings: t, sample }: { strings: Strings; s
   const [state, setState] = useState<ToolState>("idle");
   const [report, setReport] = useState<GraderReport | null>(null);
   const [errCode, setErrCode] = useState<ErrorCode>(null);
+  const [guided, setGuided] = useState(false);
   const [copyState, setCopyState] = useState<CopyState>("");
   const areaRef = useRef<HTMLTextAreaElement | null>(null);
   const runsRef = useRef(0);
@@ -235,12 +236,23 @@ export default function GraderTool({ strings: t, sample }: { strings: Strings; s
     if (outcome.ok) {
       setReport(outcome);
       setErrCode(null);
+      setGuided(false);
       setCopyState("");
       setState("result");
       track("task_complete", { tool: "profile-grader", total: outcome.total });
+    } else if (outcome.code === "not_profile") {
+      // A pasted link is not a scoring failure — the tool answers with the
+      // one direction the visitor needs (open, copy, paste), as a guidance
+      // result: no alert, no error state, the same calm voice as the sheet.
+      setReport(null);
+      setErrCode(null);
+      setGuided(true);
+      setState("result");
+      track("task_complete", { tool: "profile-grader", guidance: "url" });
     } else {
       setReport(null);
       setErrCode(outcome.code);
+      setGuided(false);
       setState("error");
       track("task_error", { tool: "profile-grader", reason: outcome.code });
     }
@@ -250,6 +262,7 @@ export default function GraderTool({ strings: t, sample }: { strings: Strings; s
     setText("");
     setReport(null);
     setErrCode(null);
+    setGuided(false);
     setCopyState("");
     setState("idle");
     areaRef.current?.focus();
@@ -320,8 +333,8 @@ export default function GraderTool({ strings: t, sample }: { strings: Strings; s
             <strong>{t.errorEmptyTitle}</strong> {t.errorEmpty}
           </div>
         ) : null}
-        {errCode === "not_profile" ? (
-          <div className="ss-error-line" role="alert">
+        {guided ? (
+          <div className="ss-hint-line" data-guidance="url">
             <strong>{t.errorNotProfileTitle}</strong> {t.errorNotProfile}
           </div>
         ) : null}

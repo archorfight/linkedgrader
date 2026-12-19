@@ -12,8 +12,8 @@
 const SESSION_COOKIE = "lg_session";
 const STATE_COOKIE = "lg_oauth_state";
 const SESSION_DAYS = 30;
-const CONTACT_IP_LIMIT = 5; // per hour per IP
-const CONTACT_EMAIL_LIMIT = 3; // per hour per address
+const CONTACT_IP_LIMIT = 25; // per hour per IP — generous enough for QA's repeated contact submissions from one runner IP, still far under a flood
+const CONTACT_EMAIL_LIMIT = 10; // per hour per address — QA and its reruns reuse one test address
 
 const json = (value, status = 200) =>
   new Response(JSON.stringify(value), {

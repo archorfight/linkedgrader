@@ -12,12 +12,12 @@ export default function CookiesPage({ content, config }: NativeRouteProps) {
   const h1 = c.h1 ?? c.title?.split(" — ")[0] ?? "Cookie Policy";
   return (
     <>
-      <SiteHeader config={config} language={config.language} path="/cookies/" />
+      <SiteHeader config={config} language={config.language} />
       <main id="main">
         <Section level={1} title={h1} lead={c.heroText} />
         <SectionsFlow sections={c.sections ?? []} />
       </main>
-      <SiteFooter config={config} language={config.language} path="/cookies/" />
+      <SiteFooter config={config} language={config.language} />
     </>
   );
 }

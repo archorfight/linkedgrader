@@ -336,7 +336,16 @@ a.ss-secondary {
   display: block;
 }
 
-/* ---- Error state, by its field ---- */
+/* ---- Error and guidance states, by their field ---- */
+.ss-hint-line {
+  background: var(--band);
+  color: var(--text);
+  border-radius: var(--radius-small);
+  padding: 12px 14px;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+.ss-hint-line strong { color: var(--accent-deep); }
 .ss-error-line {
   background: #f7efe0;
   color: #6d4500;
@@ -471,12 +480,6 @@ a.ss-secondary {
   .ss-score-fill { animation: none; }
 }
 
-/* ---- Page head (inner pages): h1, lead, the quiet ctas ---- */
-.ss-page-head { padding-top: 34px; }
-.ss-page-head h1 { margin: 0 0 10px; }
-.ss-page-head .ss-lead { margin: 0; }
-.ss-page-head .ss-hero-ctas { margin-top: 10px; }
-
 /* ---- Pricing plan cards: fills, one tone step; the featured pack in the chip tint ---- */
 .ss-plan-card {
   background: var(--surface);
@@ -506,9 +509,7 @@ a.ss-secondary {
 .ss-contact .ss-contact-input:focus { border-color: var(--accent); outline: none; box-shadow: 0 0 0 3px rgba(20, 107, 67, 0.18); }
 .ss-contact .ss-contact-status { min-height: 1.4em; font-size: 0.92rem; color: var(--text-soft); margin: 0; }
 
-/* ---- Page head, sheet details, row verdicts ---- */
-.ss-page-head { padding-top: 48px; }
-.ss-page-head h1 { margin-bottom: 12px; }
+/* ---- Sheet details, row verdicts ---- */
 .ss-fixes-title { margin: 0 0 10px; font-size: 1.02rem; }
 .ss-row-verdict { font-size: 0.85rem; color: var(--text-soft); }
 .ss-score-sheet pre {
