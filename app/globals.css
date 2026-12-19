@@ -14,7 +14,7 @@
   --color-text: var(--text);
   --color-text-soft: var(--text-soft);
   --color-accent: var(--accent);
-  --color-accent-ink: var(--accent-ink);
+  --color-on-accent: var(--on-accent);
   --color-warn: var(--warn);
   --color-line: var(--line);
   --radius-lg: var(--radius);
@@ -29,7 +29,7 @@
   --text-soft: #45564b;
   --accent: #146b43;
   --accent-deep: #0e5334;
-  --accent-ink: #ffffff;
+  --on-accent: #ffffff;
   --warn: #8a5a00;
   --line: #dde2dd;
   --edge: #6f8273;
@@ -91,7 +91,7 @@ a:hover { color: var(--accent-deep); }
   top: -48px;
   z-index: 60;
   background: var(--accent);
-  color: var(--accent-ink);
+  color: var(--on-accent);
   padding: 10px 16px;
   border-radius: var(--radius-small);
   font-weight: 600;
@@ -151,7 +151,7 @@ a.ss-primary {
   justify-content: center;
   gap: 8px;
   background: var(--accent);
-  color: var(--accent-ink);
+  color: var(--on-accent);
   font-weight: 700;
   font-size: 1rem;
   border: none;
@@ -163,7 +163,7 @@ a.ss-primary {
   font-family: inherit;
 }
 .ss-primary:hover,
-a.ss-primary:hover { background: var(--accent-deep); color: var(--accent-ink); }
+a.ss-primary:hover { background: var(--accent-deep); color: var(--on-accent); }
 .ss-primary:active { background: #0a4229; }
 .ss-primary[aria-disabled="true"] {
   background: #b9ccc0;
@@ -251,8 +251,8 @@ a.ss-secondary {
 
 /* ---- The score sheet: the red-pen report card ---- */
 .ss-score-sheet { display: grid; gap: 20px; }
-.ss-score-total-line { display: flex; align-items: baseline; gap: 10px; }
-.ss-score-total {
+.ss-total-line { display: flex; align-items: baseline; gap: 10px; }
+.ss-total {
   font-size: 4.2rem;
   font-weight: 700;
   line-height: 1;
@@ -260,8 +260,8 @@ a.ss-secondary {
   font-variant-numeric: tabular-nums;
   color: var(--text);
 }
-.ss-score-of { font-size: 1.05rem; color: var(--text-soft); font-weight: 600; }
-.ss-score-verdict {
+.ss-of { font-size: 1.05rem; color: var(--text-soft); font-weight: 600; }
+.ss-verdict {
   display: inline-block;
   background: var(--chip);
   color: var(--accent-deep);
@@ -270,18 +270,18 @@ a.ss-secondary {
   padding: 4px 12px;
   border-radius: 999px;
 }
-.ss-score-verdict[data-verdict="missing"] { background: #f4e8cf; color: var(--warn); }
+.ss-verdict[data-verdict="missing"] { background: #f4e8cf; color: var(--warn); }
 
 .ss-score-row { display: grid; gap: 6px; }
-.ss-score-row-head {
+.ss-score-head {
   display: flex;
   justify-content: space-between;
   align-items: baseline;
   gap: 12px;
 }
-.ss-score-row-name { font-weight: 700; font-size: 0.98rem; }
-.ss-score-row-weight { font-size: 0.8rem; color: var(--text-soft); font-variant-numeric: tabular-nums; }
-.ss-score-row-value { font-weight: 700; font-variant-numeric: tabular-nums; font-size: 0.98rem; }
+.ss-score-name { font-weight: 700; font-size: 0.98rem; }
+.ss-score-weight { font-size: 0.8rem; color: var(--text-soft); font-variant-numeric: tabular-nums; }
+.ss-score-value { font-weight: 700; font-variant-numeric: tabular-nums; font-size: 0.98rem; }
 .ss-score-bar {
   height: 12px;
   background: var(--track);
@@ -365,7 +365,162 @@ a.ss-secondary {
 
 /* ---- Phone ---- */
 @media (max-width: 720px) {
-  .ss-score-total { font-size: 3.4rem; }
+  .ss-total { font-size: 3.4rem; }
   .ss-grader-text { min-height: 180px; }
   body { font-size: 16px; }
 }
+
+/* ---- How-it-works: five plain steps, numbered at text size ---- */
+.ss-steps {
+  list-style: decimal;
+  padding-left: 1.5rem;
+  margin: 0;
+  display: grid;
+  gap: 14px;
+  max-width: 74ch;
+}
+.ss-steps li { padding-left: 4px; }
+.ss-steps li::marker { color: var(--accent); font-weight: 700; }
+.ss-steps p { margin: 0; }
+.ss-steps strong { font-weight: 700; }
+
+/* The quiet plans link beside the intro under the tool */
+.ss-hero-ctas {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 18px;
+  margin-top: 14px;
+}
+.ss-hero-ctas .ss-quiet { padding-left: 0; }
+
+/* ---- What-the-score-checks: cards carrying their own real figures ---- */
+.ss-check-card { display: grid; gap: 10px; align-content: start; }
+.ss-check-card h3 { margin: 0; font-size: 1.02rem; }
+.ss-check-card p { margin: 0; color: var(--text-soft); font-size: 0.96rem; line-height: 1.55; }
+.ss-check-metric {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--text-soft);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.01em;
+}
+.ss-check-bar {
+  height: 10px;
+  border-radius: 999px;
+  background: var(--track);
+  overflow: hidden;
+}
+.ss-check-bar > span { display: block; height: 100%; background: var(--accent); border-radius: 999px; }
+.ss-check-weights {
+  display: flex;
+  height: 10px;
+  border-radius: 999px;
+  overflow: hidden;
+  gap: 2px;
+}
+.ss-check-weights span { display: block; height: 100%; border-radius: 999px; }
+.ss-flag-dot {
+  display: inline-block;
+  width: 18px;
+  height: 18px;
+  border-radius: 999px;
+  background: var(--warn);
+  vertical-align: -3px;
+  margin-right: 8px;
+}
+
+/* ---- Why-free: the score sheet print beside the prose ---- */
+.ss-sheet-print { margin: 0; display: grid; gap: 8px; align-content: start; }
+.ss-sheet-print svg { width: 100%; height: auto; display: block; }
+.ss-sheet-print figcaption { font-size: 0.85rem; color: var(--text-soft); line-height: 1.5; }
+
+/* ---- Offer card inside the tool's result ---- */
+.ss-grader-offer { margin-top: 4px; }
+
+/* ---- Footer groups and links ---- */
+.ss-footer-group { display: grid; gap: 10px; align-content: start; }
+.ss-footer-links {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 2px;
+}
+.ss-footer-links a {
+  display: inline-block;
+  padding: 7px 0;
+  min-height: 32px;
+  text-decoration: none;
+}
+.ss-footer-links a:hover { text-decoration: underline; }
+
+/* ---- The result's arrival: the sheet and its bars enter when the score mounts ---- */
+@keyframes ss-sheet-in {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: none; }
+}
+.ss-score-sheet { animation: ss-sheet-in 260ms ease-out both; }
+@keyframes ss-grow {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+.ss-score-fill { transform-origin: left center; animation: ss-grow 480ms cubic-bezier(0.2, 0.7, 0.3, 1) 120ms both; }
+@media (prefers-reduced-motion: reduce) {
+  .ss-score-sheet,
+  .ss-score-fill { animation: none; }
+}
+
+/* ---- Page head (inner pages): h1, lead, the quiet ctas ---- */
+.ss-page-head { padding-top: 34px; }
+.ss-page-head h1 { margin: 0 0 10px; }
+.ss-page-head .ss-lead { margin: 0; }
+.ss-page-head .ss-hero-ctas { margin-top: 10px; }
+
+/* ---- Pricing plan cards: fills, one tone step; the featured pack in the chip tint ---- */
+.ss-plan-card {
+  background: var(--surface);
+  border-radius: var(--radius);
+  padding: 22px 22px 20px;
+  display: grid;
+  gap: 10px;
+  align-content: start;
+}
+.ss-plan-card h3 { margin: 0; }
+.ss-plan-card p { margin: 0; color: var(--text-soft); font-size: 0.97rem; line-height: 1.55; }
+.ss-plan-card[data-featured] { background: var(--chip); }
+.ss-plan-card[data-featured] h3 { color: var(--accent-deep); }
+
+/* ---- Contact form: the tool's control look, on the contact page ---- */
+.ss-contact { display: grid; gap: 16px; margin: 0; }
+.ss-contact .ss-contact-input {
+  width: 100%;
+  background: var(--surface);
+  color: var(--text);
+  border: 1.5px solid var(--edge);
+  border-radius: var(--radius-small);
+  padding: 12px 14px;
+  font: inherit;
+  font-size: 1rem;
+}
+.ss-contact .ss-contact-input:focus { border-color: var(--accent); outline: none; box-shadow: 0 0 0 3px rgba(20, 107, 67, 0.18); }
+.ss-contact .ss-contact-status { min-height: 1.4em; font-size: 0.92rem; color: var(--text-soft); margin: 0; }
+
+/* ---- Page head, sheet details, row verdicts ---- */
+.ss-page-head { padding-top: 48px; }
+.ss-page-head h1 { margin-bottom: 12px; }
+.ss-fixes-title { margin: 0 0 10px; font-size: 1.02rem; }
+.ss-row-verdict { font-size: 0.85rem; color: var(--text-soft); }
+.ss-score-sheet pre {
+  overflow: auto; max-height: 320px; background: var(--band);
+  padding: 12px; border-radius: 8px; font-size: 0.85rem; line-height: 1.5;
+}
+/* The tool root: one column with a real gap so no two rounded controls touch.
+   The kit keeps the hero frame flex and centred; the site's own row gap replaces
+   the kit's spacing instead of adding a margin to it. */
+.ss-hero-tool .ss-tool { gap: 14px; }
+.capability-actions { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.ss-score-rows { display: grid; gap: 14px; }
+.ss-sheet-print summary { cursor: pointer; font-size: 0.92rem; font-weight: 600; color: var(--text-soft); }
+.ss-sheet-print summary + pre { margin-top: 10px; }
+.ss-tool-privacy { margin-top: 0; }

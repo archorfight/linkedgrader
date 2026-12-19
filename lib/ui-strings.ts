@@ -118,9 +118,32 @@ const primary = {
   downloadReport: "Download report",
   reportFileName: "linkedgrader-report.txt",
   startOver: "Start over",
+  fixesNone: "Nothing to fix from these rules — a complete, specific profile.",
+  reportJsonSummary: "Score data (JSON)",
+
+  // The one paid offer, at the result (the pricing contract's entry offer, rewrite-1)
+  offerTitle: "Want the text written for you?",
+  offerBullet1: "Your full LinkedIn profile rewritten as one coherent, recruiter-ready text",
+  offerBullet2: "Tailored headline, About and experience bullets you can copy-paste as they are",
+  offerBullet3: "One-time purchase: no subscription, no account, rewrites never expire",
+  offerButton: "Rewrite my profile — $6.99",
+  offerTerms: "One-time purchase — never expires.",
+  offerWorkaround: "Scoring stays free — the fixes above are yours to keep.",
+  rewriteCredits: "Rewrites left: {count}",
 
   // Sections the pages' own code writes
   faqTitle: "Frequently asked questions",
+  tableChecked: "Plan facts checked {date}.",
+
+  // Contact form
+  contactEmailLabel: "Your email",
+  contactEmailHelp: "The reply goes here — the owner answers within two working days.",
+  contactMessageLabel: "Your message",
+  contactMessageHelp: "Anything that helps the owner act on it — order email, the profile text, the page.",
+  contactSubmit: "Send the message",
+  contactSending: "Sending…",
+  contactStored: "Message stored — the reply goes to your email.",
+  contactSendFailed: "The message did not get through — try again in a minute.",
 } satisfies Record<string, string>;
 
 export type UiStringKey = keyof typeof primary;

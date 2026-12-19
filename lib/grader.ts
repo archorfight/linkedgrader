@@ -55,6 +55,9 @@ const CREDENTIALS = /\b(pmp|cpa|cfa|cisa|cism|cissp|phd|mba|md|esq|rn|cpa|cpc|cs
 const HEADING =
   /^(about(\s+me)?|summary|profile\s+summary|experience|work\s+experience|employment|employment\s+history|professional\s+experience|skills(\s*&\s*endorsements)?|education|certifications|licenses\s*&\s*certifications|projects|volunteering|awards|honors\s*&\s*awards|publications|courses|interests|languages|recommendations)\s*:?\s*$/i;
 
+const INLINE_LABEL =
+  /^(headline|about(\s+me)?|summary|profile\s+summary|experience|work\s+experience|employment(\s+history)?|professional\s+experience|skills(\s*(&|and)\s*endorsements)?)\s*:\s+/i;
+
 const DATE_RANGE =
   /(((19|20)\d{2})\s*(–|—|-|to|until)\s*((19|20)\d{2}|present|current|now)|(jan(uary)?|feb(ruary)?|mar(ch)?|apr(il)?|may|jun(e)?|jul(y)?|aug(ust)?|sep(t|tember)?|oct(ober)?|nov(ember)?|dec(ember)?)\.?\s*((19|20)\d{2})\s*(–|—|-|to)?\s*((19|20)\d{2}|present)?|present\s*day|\bpresent\b)/i;
 
@@ -120,6 +123,32 @@ export function parseProfile(raw: string): Parsed {
       if (key === "skills") skillsFound = true;
       continue;
     }
+    // Inline labels pasted from LinkedIn's edit fields ("Headline: …",
+    // "About: …", "Experience: …", "Skills: …") route the rest of the line
+    // into that section and switch the current bucket, like a heading does.
+    const inlineLabel = INLINE_LABEL.exec(line);
+    if (inlineLabel) {
+      const label = inlineLabel[1].toLowerCase();
+      const rest = line.slice(inlineLabel[0].length).trim();
+      if (/^head/.test(label)) {
+        if (!headline) headline = rest;
+        continue;
+      }
+      if (/^(about|summary)/.test(label)) {
+        current = "about";
+        aboutFoundExplicitly = true;
+      } else if (/^(experience|work\s|employment|professional\s)/.test(label)) {
+        current = "experience";
+        experienceFound = true;
+      } else if (/^skills/.test(label)) {
+        current = "skills";
+        skillsFound = true;
+      } else {
+        current = "other";
+      }
+      if (rest.length > 0) buckets[current].push(rest);
+      continue;
+    }
     if (line.length === 0) continue;
     buckets[current].push(line);
   }
@@ -128,11 +157,13 @@ export function parseProfile(raw: string): Parsed {
   // short name line alone is skipped in favour of the next title line).
   const pre = buckets.free.length > 0 ? buckets.free : lines.filter((l) => l.trim().length > 0);
   const preLines = pre.map((l) => l.trim()).filter((l) => l.length > 0);
-  headline = preLines.find((l) => l.length >= 24) ?? preLines[0] ?? "";
+  if (!headline) headline = preLines.find((l) => l.length >= 24) ?? preLines[0] ?? "";
 
   // About fallback: no About/Summary heading, but real paragraphs sit between
   // the headline and the first recognized heading — read them as the About.
-  if (!aboutFoundExplicitly) {
+  // Only for fully unstructured pastes: once any section label was seen, a
+  // missing About is a real missing section, not an unlabeled one.
+  if (!aboutFoundExplicitly && !experienceFound && !skillsFound) {
     const afterHeadline = preLines.slice(preLines.indexOf(headline) + 1);
     const joined = afterHeadline.join("\n");
     if (joined.length >= 200) {
@@ -381,7 +412,7 @@ export function reportToText(report: GraderReport, labels: Record<string, string
   if (report.fixes.length > 0) {
     lines.push(labels.fixesTitle ?? "Fixes, highest impact first");
     for (const fix of report.fixes) {
-      lines.push(`- [${labels[`severity_${fix.severity}`] ?? fix.severity}] ${labels[`fix_${fix.key}`] ?? fix.key}`);
+      lines.push(`- [${labels[`severity_${fix.severity}`] ?? fix.severity}] ${labels[`fix_${fix.section}_${fix.key}`] ?? labels[`fix_${fix.key}`] ?? fix.key}`);
     }
   } else {
     lines.push(labels.fixesNone ?? "No fixes found — a strong profile.");
