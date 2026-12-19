@@ -1,0 +1,11 @@
+{
+  "available": [
+    "/images/entities/price-today.svg",
+    "/images/entities/cloud-rewrites.svg",
+    "/images/entities/price-per-rewrite.svg",
+    "/images/entities/profile-score-and-subscores.svg",
+    "/images/entities/rewrite-expiry.svg",
+    "/images/entities/sign-in.svg"
+  ],
+  "missing": []
+}

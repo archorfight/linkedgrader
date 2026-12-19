@@ -1,0 +1,147 @@
+{
+  "title": "Pricing — Full Rewrite $6.99, Job Hunt Pack $16.99 | LinkedGrader",
+  "description": "One-time plans, no subscription: score your profile free in your browser, or buy a full rewrite of your profile text from $6.99. Rewrites never expire.",
+  "h1": "Pricing: one-time rewrite plans",
+  "heroText": "For job seekers who want their profile text rewritten, not just scored. Every paid plan below is a single payment: nothing renews.",
+  "ctas": [
+    {
+      "label": "Score my profile free",
+      "href": "/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "plans",
+      "title": "The plans",
+      "body": "",
+      "items": [
+        {
+          "title": "Free",
+          "body": "$0. The profile score, per-section subscores and the top three fixes, with no sign-up, running in your browser."
+        },
+        {
+          "title": "Full Rewrite",
+          "body": "$6.99 once. One cloud rewrite that never expires: a stronger cloud model turns your score into paste-ready text for your headline, About section and experience."
+        },
+        {
+          "title": "Job Hunt Pack",
+          "body": "$16.99 once, best value. Three cloud rewrites that never expire, about $5.66 each. Rewrite, edit, rescore, then tune again over a long job hunt."
+        }
+      ]
+    },
+    {
+      "id": "comparison",
+      "title": "What separates the plans",
+      "body": "",
+      "table": {
+        "caption": "Plan comparison",
+        "columns": [
+          "Free",
+          "Full Rewrite",
+          "Job Hunt Pack"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Price today",
+              "$0",
+              "$6.99"
+            ]
+          },
+          {
+            "cells": [
+              "Cloud rewrites",
+              "0",
+              "1"
+            ]
+          },
+          {
+            "cells": [
+              "Price per rewrite",
+              "—",
+              "$6.99"
+            ]
+          },
+          {
+            "cells": [
+              "Profile score and subscores",
+              "Included",
+              "Included"
+            ]
+          },
+          {
+            "cells": [
+              "Rewrite expiry",
+              "—",
+              "Never expires"
+            ]
+          },
+          {
+            "cells": [
+              "Sign-in",
+              "Not required",
+              "Comes with purchase"
+            ]
+          }
+        ],
+        "lastCheckedAt": "2026-12-19"
+      }
+    },
+    {
+      "id": "trust",
+      "title": "Trust",
+      "body": "Checkout runs on a hosted payment provider; card details are never stored by LinkedGrader. The [terms](/terms/) state the purchase terms."
+    },
+    {
+      "id": "faq",
+      "title": "Billing questions",
+      "body": "The answers job seekers ask before buying, below."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is there a subscription?",
+      "answer": "No. Both paid plans are one-time payments and never renew, so there is nothing to cancel. When your rewrites are used up, you buy again only if you want more."
+    },
+    {
+      "question": "What does a rewrite include?",
+      "answer": "A tailored rewrite of your headline, About section, experience bullets and skills list, written from your score so the new text fixes exactly what lost points."
+    },
+    {
+      "question": "Can I get a refund?",
+      "answer": "Within 14 days of purchase if no rewrite has been used. Ask through the [contact form](/contact/) with your receipt email; the steps and timing are on the [refund policy](/refund-policy/)."
+    },
+    {
+      "question": "Where is my payment data kept?",
+      "answer": "With the hosted payment provider. LinkedGrader keeps your purchase record and, if you sign in, your email — see the [privacy policy](/privacy/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Product",
+        "name": "Full Rewrite",
+        "description": "One tailored cloud rewrite of your LinkedIn profile text.",
+        "offers": {
+          "@type": "Offer",
+          "price": "6.99",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock"
+        }
+      },
+      {
+        "@type": "Product",
+        "name": "Job Hunt Pack",
+        "description": "Three tailored cloud rewrites of your LinkedIn profile text.",
+        "offers": {
+          "@type": "Offer",
+          "price": "16.99",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock"
+        }
+      }
+    ]
+  }
+}

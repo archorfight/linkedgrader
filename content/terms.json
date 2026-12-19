@@ -1,0 +1,39 @@
+{
+  "title": "Terms of Service — LinkedGrader",
+  "description": "The terms for using LinkedGrader: acceptable use, what the score is and is not, liability limits, termination and non-affiliation.",
+  "h1": "Terms of Service",
+  "heroText": "By using LinkedGrader you agree to the terms on this page.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "acceptable-use",
+      "title": "Acceptable use",
+      "body": "Use the tool for your own job search. Do not paste content you have no right to use, and do not automate or abuse the site in a way that degrades it for others."
+    },
+    {
+      "id": "warranty",
+      "title": "What the score is and is not",
+      "body": "Scores and rewrite text are informational, produced by fixed public rules and, for rewrites, a stronger cloud model. No result is a guarantee of recruiter outreach, interviews or any job outcome, and the service is provided as is, without other warranties."
+    },
+    {
+      "id": "liability",
+      "title": "Liability",
+      "body": "To the fullest extent the law allows, LinkedGrader is not liable for indirect or consequential loss arising from use of the site. Nothing here limits liability that cannot be limited by law."
+    },
+    {
+      "id": "termination",
+      "title": "Termination",
+      "body": "Accounts may be suspended for misuse. One-time purchases that were never used are refunded under the [refund policy](/refund-policy/) if an account is ended this way."
+    },
+    {
+      "id": "non-affiliation",
+      "title": "Independence",
+      "body": "LinkedGrader is an independent site run by its owner. It is not affiliated with, endorsed by or sponsored by LinkedIn, Microsoft, or any job-search tool named on this site."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Terms of Service"
+  }
+}

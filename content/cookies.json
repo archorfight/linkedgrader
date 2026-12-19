@@ -1,0 +1,43 @@
+{
+  "title": "Cookie Policy — LinkedGrader",
+  "description": "How LinkedGrader uses cookies: the free profile score runs in your browser with no sign-up, and cookies are limited to payments and basic site function.",
+  "h1": "Cookie Policy",
+  "heroText": "",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "how-cookies-are-used",
+      "title": "How LinkedGrader uses cookies",
+      "body": "LinkedGrader keeps cookies to a minimum. The free profile score runs on your own device with no sign up, so there is no account cookie and nothing to log in to. Pasted profile text never leaves your browser during the free check."
+    },
+    {
+      "id": "cookies-we-set",
+      "title": "Cookies we set",
+      "body": "LinkedGrader sets a small preference cookie so the page remembers choices like a collapsed section during your visit. It stores nothing about your profile content. You can clear it in your browser at any time without losing the free score."
+    },
+    {
+      "id": "payment-cookies",
+      "title": "Payment cookies",
+      "body": "If you buy a paid rewrite, checkout is handled by Stripe. Stripe may set its own cookies during payment for fraud prevention and to complete the transaction. LinkedGrader does not use those cookies for advertising or tracking."
+    },
+    {
+      "id": "no-advertising-trackers",
+      "title": "No advertising or tracking cookies",
+      "body": "We do not run advertising networks, retargeting pixels or cross-site trackers. No cookie on this site follows you to other websites, and we do not sell or share browsing data."
+    },
+    {
+      "id": "managing-cookies",
+      "title": "Managing cookies",
+      "body": "Every browser lets you block or delete cookies in its settings. Blocking them will not stop the free score from working; it may only affect the checkout step of a paid rewrite. Questions about this policy go through the form on our contact page: tell us the page you were on and what happened."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Cookie Policy — LinkedGrader",
+    "publisher": {
+      "@type": "Organization",
+      "name": "LinkedGrader"
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "title": "Contact LinkedGrader",
+  "description": "Write to LinkedGrader about a score that looks wrong, a purchase, a missing feature or a privacy request, and hear what to include.",
+  "h1": "Contact LinkedGrader",
+  "heroText": "The message form below reaches the site's owner directly. Write in English and include what each kind of message needs, listed here.",
+  "ctas": [
+    {
+      "label": "See the plans",
+      "href": "/pricing/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-to-write",
+      "title": "What to write about",
+      "body": "Each kind of message needs a different detail so it can be acted on.",
+      "items": [
+        {
+          "title": "A score that looks wrong",
+          "body": "Paste the exact input you gave the tool and the result you expected. The rule that flagged it can then be checked."
+        },
+        {
+          "title": "A purchase or receipt",
+          "body": "Include the email address on the receipt and what the charge should have been."
+        },
+        {
+          "title": "A missing feature or bug",
+          "body": "Say what you tried to do and where the page stopped."
+        },
+        {
+          "title": "Privacy or deletion",
+          "body": "Say what you want removed and the email on the purchase, if there was one."
+        }
+      ]
+    },
+    {
+      "id": "what-we-cannot-help",
+      "title": "What this site cannot help with",
+      "body": "",
+      "items": [
+        {
+          "title": "LinkedIn accounts",
+          "body": "Account restrictions, hacked profiles or LinkedIn support are between you and LinkedIn."
+        },
+        {
+          "title": "Guaranteed outcomes",
+          "body": "The score is a diagnostic; no tool here can guarantee recruiter outreach or interviews."
+        },
+        {
+          "title": "Resumes and cover letters",
+          "body": "Not offered. What is offered is on the [plans page](/pricing/)."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Contact LinkedGrader"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "title": "Privacy Policy — LinkedGrader",
+  "description": "What LinkedGrader processes: the profile text you paste, your purchase email and payment records, how long each is kept, and your rights.",
+  "h1": "Privacy Policy",
+  "heroText": "This site processes only what it needs to run the tool and its purchases, and keeps no advertising or tracking cookies.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "data-we-process",
+      "title": "What is processed",
+      "body": "",
+      "items": [
+        {
+          "title": "Profile text you paste",
+          "body": "The free score is computed in your own browser. If you buy a rewrite, your input is sent to the site's server to generate the text, using a stronger cloud model."
+        },
+        {
+          "title": "Purchase email",
+          "body": "Kept while your account is open, to deliver receipts and notices; deleted on request."
+        },
+        {
+          "title": "Payment details",
+          "body": "Held by the hosted payment provider, never by this site."
+        }
+      ]
+    },
+    {
+      "id": "retention",
+      "title": "How long things are kept",
+      "body": "Profile text is used for the request only and is not kept after it, unless you save the result yourself. Purchases are kept as long as the account needs them for receipts and support."
+    },
+    {
+      "id": "rights",
+      "title": "Your rights and contact",
+      "body": "To ask what is held about you, or to have it deleted, write through the [contact form](/contact/) with the email on the purchase. The [terms](/terms/) and [cookie notice](/cookies/) cover the rest."
+    },
+    {
+      "id": "your-files",
+      "title": "Your Files",
+      "body": "LinkedGrader processes pasted text, not files, and there is no upload switch: the free score runs on your device and uploads nothing. The one thing ever sent to the site's server is the profile text of a paid rewrite, which is used for that request only and is not kept after it. The site records only an anonymous summary of each job (such as its length and whether it succeeded), never the text itself."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Privacy Policy"
+  }
+}

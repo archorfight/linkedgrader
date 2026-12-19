@@ -1,0 +1,16 @@
+{
+  "name": "LinkedGrader",
+  "short_name": "LinkedGrader",
+  "description": "Paste your LinkedIn profile and get a 0-100 score with your three priority fixes in seconds. No sign-up. Unlock the full AI rewrite with a one-time payment.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#f5f6f4",
+  "theme_color": "#f5f6f4",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "title": "Refund Policy — LinkedGrader",
+  "description": "Refunds at LinkedGrader: full refund within 14 days while a rewrite is unused, how to request one, and when the money arrives.",
+  "h1": "Refund Policy",
+  "heroText": "One-time purchases only, so refunds are simple: unused rewrites are refundable for 14 days.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "eligibility",
+      "title": "Who can get a refund",
+      "body": "Any purchase is refundable in full within 14 days of payment, as long as none of its rewrites has been used. Once a rewrite has been generated, the purchase is refundable only if the service failed to deliver the rewrite."
+    },
+    {
+      "id": "process",
+      "title": "How to request one",
+      "body": "Write through the [contact form](/contact/) with the email on your receipt and the date of the charge. No explanation is required for an unused purchase."
+    },
+    {
+      "id": "timing",
+      "title": "When the money arrives",
+      "body": "Approved refunds go back to the original payment method, typically within 5–10 business days, less nothing. Plans and prices are listed on the [pricing page](/pricing/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Refund Policy"
+  }
+}
