@@ -101,7 +101,7 @@ export default function PricingPage({ content, config }: NativeRouteProps) {
           if (section.items?.length) {
             return (
               <Section key={section.id} id={section.id} title={section.title} lead={section.body}>
-                <Cards>
+                <Cards className="ss-plan-stack">
                   {section.items.map((item) => (
                     <article
                       key={item.title}

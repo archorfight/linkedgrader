@@ -481,6 +481,11 @@ a.ss-secondary {
 }
 
 /* ---- Pricing plan cards: fills, one tone step; the featured pack in the chip tint ---- */
+/* At three cards across, each description held ~330px of text and wrapped to
+   ~36 characters a line (the reading measure's floor is 45). The tiers stack
+   full width instead — one plan per row, like the comparison table below
+   them — and the description keeps a 45–75 cpl reading measure. */
+.ss-cards.ss-plan-stack { grid-template-columns: minmax(0, 1fr); }
 .ss-plan-card {
   background: var(--surface);
   border-radius: var(--radius);
@@ -490,7 +495,7 @@ a.ss-secondary {
   align-content: start;
 }
 .ss-plan-card h3 { margin: 0; }
-.ss-plan-card p { margin: 0; color: var(--text-soft); font-size: 0.97rem; line-height: 1.55; }
+.ss-plan-card p { margin: 0; color: var(--text-soft); font-size: 0.97rem; line-height: 1.55; max-inline-size: 62ch; }
 .ss-plan-card[data-featured] { background: var(--chip); }
 .ss-plan-card[data-featured] h3 { color: var(--accent-deep); }
 
