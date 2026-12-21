@@ -59,15 +59,12 @@ export function PageIndex({ indexedPage }: { indexedPage: string }) {
       const first = index.sections[0]?.querySelector("h2, h3") ?? index.sections[0];
       const last = index.sections[index.sections.length - 1]?.querySelector(":scope > .ss-container") ?? index.sections[index.sections.length - 1];
       if (!first || !last) return;
-      // The rail is the reading sections' own second column, measured, so the index lines up whatever font it has.
-      const grid = box.parentElement;
-      if (track && grid) {
-        const style = getComputedStyle(track);
-        if (/px\s+\S+px/.test(style.gridTemplateColumns)) {
-          grid.style.gridTemplateColumns = style.gridTemplateColumns;
-          grid.style.columnGap = style.columnGap;
-        }
-      }
+      // The rail itself is fixed at first render (below): right-anchored 16rem
+      // in the gap Layout's CSS reserves — never a computed copy of the reading
+      // grid's columns, which a copy taken before the webfont loads (or a
+      // measure resolved at a different font size: 80ch is 800px at the
+      // container's 16px and 880px at the body's 18px) can place inside the
+      // prose column. A right-anchored rail of fixed size leaves a gap at every font.
       const start = first.getBoundingClientRect().top;
       const end = last.getBoundingClientRect().bottom;
       const top = Math.min(Math.max(stickyTop, start), end - box.offsetHeight);
@@ -101,7 +98,7 @@ export function PageIndex({ indexedPage }: { indexedPage: string }) {
       <span ref={mark} hidden />
       {index ? createPortal(
         <div className="ss-index">
-          <div className="ss-container">
+          <div className="ss-container" style={{ gridTemplateColumns: "minmax(0, 1fr) 16rem" }}>
             <nav ref={nav} className="ss-index-nav" aria-label={index.label ?? LABELS.en}>
               {index.label ? <p className="ss-index-label">{index.label}</p> : null}
               <ol className="ss-index-list">
