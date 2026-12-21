@@ -17,84 +17,109 @@
   ],
   "sections": [
     {
-      "id": "how-it-works",
-      "title": "How the score works",
-      "body": "Five steps, about a minute. The score follows public, weighted rules, and every section gets its own subscore so you can see where the points are.",
-      "steps": [
+      "id": "before-after",
+      "title": "Before and after: one real profile, scored twice",
+      "body": "One real mid-career paste — a marketing coordinator whose profile says nothing a search can match — pasted with LinkedIn's own edit-field labels, scored by the browser-local rules the free checker above runs, then scored again after the three heaviest fixes were applied. Both totals are the grader's own output, from the same public weights every score on this page uses.",
+      "profiles": [
         {
-          "title": "Copy your profile",
-          "body": "Open your LinkedIn profile, switch to edit view, and copy your headline, About section, experience entries and skills into one block of text."
+          "label": "Before — the profile as pasted",
+          "score": 41,
+          "flagged": "Top of the fix list: only 3 skills (Fix first); the headline names no role and the About states no results (Then).",
+          "text": "Headline: Passionate lifelong learner & positive thinker\n\nAbout: I am a passionate and dedicated professional who believes that hard work and a positive attitude can overcome any challenge. I love working with people, learning new things, and making a difference wherever I can. My goal is to keep growing every single day.\n\nExperience: Marketing Coordinator at Brightwave. Helped with campaigns, social media and events. Worked closely with the team on product launches.\n\nSkills: Marketing, Communication, Teamwork"
         },
         {
-          "title": "Paste and parse",
-          "body": "Paste it into the box on this page. LinkedGrader reads the text into headline, About, experience and skills fields and flags any field that is empty or thin."
+          "label": "After — the three heaviest fixes applied",
+          "score": 68,
+          "flagged": "Still flagged: dated roles and numbered bullets in experience (Then); split the About into paragraphs (Polish).",
+          "text": "Headline: Marketing Coordinator | Email, Social & Events | 38% Open-Rate Growth\n\nAbout: I coordinate email, social and event campaigns for Brightwave, a 40-person marketing software company. Last year my welcome series lifted the open rate from 22% to 38% and added 1,900 subscribers. I test two subject lines on every send and keep a running spreadsheet of what worked, so the next campaign starts from evidence instead of a guess. My goal for the coming year is to own retention end to end: lifecycle email, win-back offers and the weekly newsletter.\n\nExperience: Marketing Coordinator at Brightwave. Helped with campaigns, social media and events. Worked closely with the team on product launches.\n\nSkills: Email Marketing, Social Media Marketing, Event Marketing, Copywriting, Content Writing, A/B Testing, Mailchimp, HubSpot, Google Analytics, Canva, Segmentation, CRM"
+        }
+      ],
+      "table": {
+        "head": ["Section", "Before", "After", "Movement, by the public weights"],
+        "rows": [
+          ["Headline (25% weight)", "55", "100", "+45 × 25% ≈ +11 of the total"],
+          ["About (25% weight)", "55", "80", "+25 × 25% ≈ +6 of the total"],
+          ["Experience (30% weight)", "20", "20", "unchanged — dated roles and numbered bullets are worth about +24 more"],
+          ["Skills (20% weight)", "35", "85", "+50 × 20% = +10 of the total"],
+          ["Total", "41", "68", "+27 in one pass"]
+        ]
+      },
+      "afterBody": "The total moved 41 → 68 because the weights make the movement predictable: each subscore's gain counts at its section's weight, so a 45-point headline jump moves the total about 11 points. The remaining ~24 points sit in experience — the heaviest section — where dated roles and numbered bullets are still missing; giving it the same treatment lands near 92, and splitting the About into paragraphs adds the last few."
+    },
+    {
+      "id": "three-fixes",
+      "title": "The three fixes shown on that profile",
+      "body": "The fix list sorts itself — Fix first for structural gaps, Then for the next tier, Polish for the finish. On the profile above, the first three flags were these three, and together they moved the total 27 points. Each card shows the exact line that changed.",
+      "items": [
+        {
+          "title": "Fix first: a bare skills list",
+          "body": "The grader found 3 skills against the 8–15 band where the score peaks, and flagged the list thin — recruiter filters match on these words, so three entries drop the profile out of filtered searches. Growing the list to 12 real skills (Email Marketing, A/B Testing, HubSpot, Google Analytics…) took the subscore 35 → 85, worth +10 points of the total at its 20% weight."
         },
         {
-          "title": "Read your score",
-          "body": "You get a score from 0 to 100 with a subscore for each section, so a vague About section or a bare skills list is easy to spot."
+          "title": "Then: a headline that names no role",
+          "body": "“Passionate lifelong learner & positive thinker” contains no job-title word, so a recruiter's title search can never surface it. The rewrite names the role and adds proof — “Marketing Coordinator | Email, Social & Events | 38% Open-Rate Growth” — lifting the subscore 55 → 100, about +11 of the total. For copy-ready patterns by role, the [headline examples guide](/guides/headline/) is the wording reference."
         },
         {
-          "title": "Fix the top three",
-          "body": "The result lists every fix in the order to make them — Fix first, Then, Polish — and the three at the top are the heaviest: a headline that names no role, an About with no numbers, a bare skills list."
-        },
-        {
-          "title": "Rewrite when ready",
-          "body": "Scoring stays free. When you want the text written for you, a full rewrite is a one-time purchase; the [rewrite plans](/pricing/) list both packs."
+          "title": "Then: an About with no numbers",
+          "body": "The About read warmly and proved nothing: the results rule looks for %, $, years or team size and found none. One sentence with real numbers — “lifted the open rate from 22% to 38% and added 1,900 subscribers” — took the subscore 55 → 80. It keeps a Polish flag: the rule also asks for three or more paragraphs, the +15 that remains."
         }
       ]
     },
     {
-      "id": "what-the-score-checks",
-      "title": "What the score checks",
-      "body": "The total weighs experience 30%, headline 25%, About 25% and skills 20% — each subscore is that section's own 0–100.",
-      "items": [
-        {
-          "title": "Headline",
-          "body": "Length (40–120 characters reads best), a role a recruiter would search for, a | or – separator, and one number or credential. A headline naming no role costs the most here. For wording you can adapt tonight, the [LinkedIn headline examples guide](/guides/headline/) has copy-ready formulas by role."
-        },
-        {
-          "title": "About section",
-          "body": "Length (400+ characters reads best), three or more paragraphs, first-person voice, and results with numbers: %, $, years, team size."
-        },
-        {
-          "title": "Experience entries",
-          "body": "The heaviest section: dated roles, bullets under each role, and how many of those bullets carry a number — the results recruiters weigh first."
-        },
-        {
-          "title": "Skills list",
-          "body": "Counted against the 8–15 band where the score peaks: four or fewer is flagged thin, because recruiter filters match on these words, and over 25 is flagged for trimming."
-        }
-      ]
-    },
-    {
-      "id": "why-free",
-      "title": "Why the score is free here",
-      "body": "Established rivals put a sign-up wall in front of the same job.",
-      "items": [
-        {
-          "title": "Jobscan",
-          "body": "Jobscan's LinkedIn optimization tool opens with a registration prompt before any result ([Jobscan](https://www.jobscan.co/linkedin-optimization), read 19 Dec 2026)."
-        },
-        {
-          "title": "Resume Worded",
-          "body": "Resume Worded shows a 0–100 profile score inside its sign-in app ([Resume Worded](https://resumeworded.com/linkedin-review), read 19 Dec 2026)."
-        }
-      ]
+      "id": "subscores",
+      "title": "What each subscore means for recruiter search",
+      "body": "Recruiters do not read profiles; they search them. Each subscore answers the question a search asks, and the LinkedIn profile grader weighs the answers exactly as the table shows — experience 30%, headline 25%, About 25%, skills 20%.",
+      "table": {
+        "head": ["Subscore", "Weight", "The recruiter-search question it answers", "What moves it"],
+        "rows": [
+          ["Headline", "25%", "Does a title search surface this person? The headline is what a recruiter's keyword search matches and what every result preview shows.", "A role keyword a recruiter would type, 40–120 characters, a | separator, one number or credential"],
+          ["About", "25%", "Does the preview read as a match? Search snippets show the first lines of the About, so they carry the keywords.", "400+ characters, three or more short paragraphs, first-person voice, at least one result with a number"],
+          ["Experience", "30%", "Does the work history prove the title the search matched, or is it a list of duties?", "Two or more dated roles, two or three bullets under each, numbers in at least two bullets"],
+          ["Skills", "20%", "Do the recruiter filters match this list? Filters intersect on listed skills, so missing words drop the profile out.", "The 8–15 band where the score peaks — four or fewer is flagged thin, over 25 gets flagged for trimming"]
+        ]
+      },
+      "image": {
+        "src": "/images/why-free-sheet.png",
+        "alt": "Score sheet from the example above: profile score 68 of 100, with subscore bars for headline 100, About 80, experience 20 and skills 85, and the fix list headed by dated roles and numbered bullets.",
+        "width": 1240,
+        "height": 800,
+        "caption": "The sheet the free LinkedIn profile checker prints — the total, four weighted subscore bars and the fix list, computed from the example above. It renders in your browser and nothing is uploaded."
+      }
     },
     {
       "id": "start",
-      "title": "See your number",
-      "body": "Scroll up, paste your profile, and get your score."
+      "title": "Score your profile now",
+      "body": "Scroll up, paste your profile text, and the free LinkedIn profile review scores it 0–100 right in your browser — a subscore for each of the four sections, an ordered fix list, and nothing uploaded. Fix the top three, score again, and when you want the text written for you, the rewrite plans are one click away."
     }
   ],
   "faq": [
     {
-      "question": "What makes a good LinkedIn About section?",
-      "answer": "Strong about section examples share three moves: the first line states your role and the value you bring, the middle proves it with one or two results, and the last line invites contact. If yours opens with a generic mission statement, rewrite it in that order, then score again to watch the subscore move."
+      "question": "How does the score run without an account?",
+      "answer": "The grader is a browser program, not a web service. When you press Score my profile, JavaScript on this page parses your paste into the four sections, applies the weighted rules and draws the sheet — on your device, in about a second. There is no account to make, no sign-up step and no server round trip."
     },
     {
-      "question": "What happens to the text I paste?",
+      "question": "What gets uploaded when I score my profile?",
       "answer": "The free score never leaves your browser. If you buy a rewrite, your input is sent to the site's server to generate the text and is not kept after the request. The [privacy policy](/privacy/) and [terms](/terms/) give the details."
+    },
+    {
+      "question": "How is the 0–100 LinkedIn profile score computed?",
+      "answer": "Four subscores, each 0–100, each with a published rule set: the headline checks for a role keyword, a 40–120 character length, a | separator and one number; the About for length, paragraphs, first person and results; experience for dated roles, bullets and numbers in bullets; skills for the 8–15 band. The total is the weighted average — experience 30%, headline 25%, About 25%, skills 20% — so you can predict what a fix is worth before you make it. The [movement table](#before-after) above shows the arithmetic on a real profile."
+    },
+    {
+      "question": "What does a rewrite cover?",
+      "answer": "The four scored sections in one pass: your headline, About section, experience bullets and skills list, written from your score so the new text fixes exactly what lost points. The job-hunt pack adds the extras listed on the [pricing page](/pricing/) — both are one-time purchases, and the prices shown there are the current plan's."
+    },
+    {
+      "question": "How is this different from Jobscan or Resume Worded?",
+      "answer": "Their reports go deeper than a free check — and both put that depth behind a wall: Jobscan's LinkedIn optimization tool opens with a registration prompt before any result ([Jobscan](https://www.jobscan.co/linkedin-optimization), read 19 Dec 2026), and Resume Worded shows its 0–100 profile score inside its sign-in app ([Resume Worded](https://resumeworded.com/linkedin-review), read 19 Dec 2026). LinkedGrader shows the whole sheet — total, four subscores, ordered fix list — before any account exists, because the score runs in your browser and nothing is uploaded. Where a rival sells an audit subscription, the rewrite here is a one-time purchase, listed on the [pricing page](/pricing/)."
+    },
+    {
+      "question": "What is the fastest way to optimize my LinkedIn profile for search?",
+      "answer": "Score the paste, fix the first three flags, paste again and compare totals. The list orders itself Fix first, Then, Polish, so the structural gaps go first. On the example above, one pass moved the score 41 → 68; the second pass — dated roles and numbered bullets in experience — is worth about another 24 points because experience carries 30% of the total."
+    },
+    {
+      "question": "Can I paste my LinkedIn profile URL instead?",
+      "answer": "No — the score reads pasted text. Open your profile, copy the text, and paste it here. If a link is pasted in, the tool answers with exactly that direction instead of a score."
     },
     {
       "question": "Can I get a refund?",
@@ -103,10 +128,6 @@
     {
       "question": "Does LinkedGrader use tracking cookies?",
       "answer": "No advertising or tracking cookies. The free score runs on your device and needs none; the site itself keeps cookies to a minimum, and a paid rewrite's checkout step runs on the payment provider's own page. See the [cookie notice](/cookies/)."
-    },
-    {
-      "question": "Can I paste my LinkedIn profile URL instead?",
-      "answer": "No — the score reads pasted text. Open your profile, copy the text, and paste it here. If a link is pasted in, the tool answers with exactly that direction instead of a score."
     }
   ],
   "schema": {

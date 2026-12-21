@@ -1,11 +1,13 @@
 // / — the home: the grader first. The first screen is the frozen headline
-// line and the working tool; the short answer sits directly under it with
-// the page's two calls to action; the approved sections follow in the
-// content array's order (steps render as steps, item sections as cards), the
-// FAQ after them, and the page ends back at the tool with the tool's own
-// verb. A closing-type section (prose only, no steps or items) is the
-// page's ending, so it renders after the FAQ whatever order the owner gives
-// the content sections.
+// line and the working tool, with one short hint under it; the approved
+// sections follow in the content array's order — the scored-twice example
+// (paste panels + movement table), item sections as cards, a table section
+// for the subscore meanings — the FAQ after them, and the page ends back at
+// the tool with the tool's own verb. A closing-type section (prose only, no
+// blocks) is the page's ending, so it renders after the FAQ whatever order
+// the owner gives the content sections.
+import type { CSSProperties } from "react";
+
 import { Cards, Closing, Faq, HeroTool, Section, inline } from "../Layout";
 import { uiStringsFor } from "../../lib/ui-strings";
 import GraderTool from "./GraderTool";
@@ -13,17 +15,22 @@ import { SiteFooter, SiteHeader } from "../site/SiteChrome";
 import type { NativeRouteProps } from "./registry";
 
 type Cta = { label: string; href: string; primary?: boolean };
+type HomeSection = {
+  id: string;
+  title: string;
+  body?: string;
+  afterBody?: string;
+  steps?: Array<{ title: string; body: string }>;
+  items?: Array<{ title: string; body: string }>;
+  profiles?: Array<{ label: string; score: number; flagged?: string; text: string }>;
+  table?: { head: string[]; rows: string[][] };
+  image?: { src: string; alt: string; width: number; height: number; caption?: string };
+};
 type HomeDoc = {
   h1: string;
   heroText?: string;
   ctas?: Cta[];
-  sections?: Array<{
-    id: string;
-    title: string;
-    body?: string;
-    steps?: Array<{ title: string; body: string }>;
-    items?: Array<{ title: string; body: string }>;
-  }>;
+  sections?: HomeSection[];
   faq?: Array<{ question: string; answer: string }>;
 };
 
@@ -37,12 +44,54 @@ const SAMPLE_PROFILE = [
   "Skills: Product strategy, Roadmapping, SQL, Pricing, A/B testing, Hiring",
 ].join("\n");
 
-export default function HomePage({ content, config }: NativeRouteProps) {
+const MONTHS = [
+  "January", "February", "March", "April", "May", "June",
+  "July", "August", "September", "October", "November", "December",
+];
+
+function formatDate(iso: string): string {
+  const [y, m, d] = iso.split("-").map(Number);
+  if (!y || !m || !d) return iso;
+  return `${d} ${MONTHS[m - 1]} ${y}`;
+}
+
+function ScoreTable({ table }: { table: NonNullable<HomeSection["table"]> }) {
+  return (
+    <div className="ss-scroll">
+      <table>
+        <thead>
+          <tr>
+            {table.head.map((h) => (
+              <th key={h} scope="col">{h}</th>
+            ))}
+          </tr>
+        </thead>
+        <tbody>
+          {table.rows.map((row) => (
+            <tr key={row.join("|")}>
+              {row.map((cell, i) =>
+                i === 0 ? (
+                  <th key={cell} scope="row">{inline(cell)}</th>
+                ) : (
+                  <td key={cell}>{inline(cell)}</td>
+                ),
+              )}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  );
+}
+
+export default function HomePage({ route, content, config }: NativeRouteProps) {
   const t = uiStringsFor(config.language);
   const c = content as unknown as HomeDoc;
   const sections = c.sections ?? [];
-  const closings = sections.filter((s) => !s.steps?.length && !s.items?.length);
-  const body = sections.filter((s) => s.steps?.length || s.items?.length);
+  const hasBlock = (s: HomeSection) =>
+    Boolean(s.steps?.length || s.items?.length || s.profiles?.length || s.table);
+  const closings = sections.filter((s) => !hasBlock(s));
+  const body = sections.filter(hasBlock);
   const ctas = c.ctas ?? [];
   const primaryCta = ctas.find((cta) => cta.primary) ?? ctas[0];
 
@@ -71,9 +120,24 @@ export default function HomePage({ content, config }: NativeRouteProps) {
           <GraderTool strings={t} sample={SAMPLE_PROFILE} />
         </HeroTool>
 
-        {body.map((section) =>
-          section.steps?.length ? (
-            <Section key={section.id} id={section.id} title={section.title} lead={section.body}>
+        {body.map((section) => (
+          <Section key={section.id} id={section.id} title={section.title} lead={section.body}>
+            {section.profiles?.length ? (
+              <div className="ss-grid" style={{ "--min": "22rem" } as CSSProperties}>
+                {section.profiles.map((p) => (
+                  <figure key={p.label} className="ss-paste-figure">
+                    <figcaption className="ss-paste-head">
+                      <strong>{p.label}</strong>
+                      <span className="ss-paste-score">{p.score}/100</span>
+                    </figcaption>
+                    <pre>{p.text}</pre>
+                    {p.flagged ? <p className="ss-paste-flag">{inline(p.flagged)}</p> : null}
+                  </figure>
+                ))}
+              </div>
+            ) : null}
+            {section.table ? <ScoreTable table={section.table} /> : null}
+            {section.steps?.length ? (
               <ol className="ss-steps">
                 {section.steps.map((step) => (
                   <li key={step.title}>
@@ -82,24 +146,39 @@ export default function HomePage({ content, config }: NativeRouteProps) {
                   </li>
                 ))}
               </ol>
-            </Section>
-          ) : (
-            <Section key={section.id} id={section.id} title={section.title} lead={section.body}>
+            ) : null}
+            {section.items?.length ? (
               <Cards>
-                {section.items?.map((item) => (
+                {section.items.map((item) => (
                   <article key={item.title} className="ss-check-card">
                     <h3>{item.title}</h3>
                     <p>{inline(item.body)}</p>
                   </article>
                 ))}
               </Cards>
-            </Section>
-          ),
-        )}
+            ) : null}
+            {section.image ? (
+              <figure className="ss-sheet-figure">
+                <img
+                  src={section.image.src}
+                  alt={section.image.alt}
+                  width={section.image.width}
+                  height={section.image.height}
+                  loading="lazy"
+                />
+                {section.image.caption ? <figcaption>{inline(section.image.caption)}</figcaption> : null}
+              </figure>
+            ) : null}
+            {section.afterBody ? <p>{inline(section.afterBody)}</p> : null}
+          </Section>
+        ))}
 
         {c.faq?.length ? (
           <Section id="faq" title={t.faqTitle}>
             <Faq items={c.faq.map((f) => ({ question: f.question, answer: f.answer, key: f.question }))} />
+            {route.lastModified ? (
+              <p className="ss-updated">Page updated {formatDate(route.lastModified)}.</p>
+            ) : null}
           </Section>
         ) : null}
 

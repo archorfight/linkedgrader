@@ -42,7 +42,7 @@
       "copyContractRef": "copy:c0d81ebcc46f434cb1c3e797ffa4c7094db1883a015e9d6eec4d92a7a7c09033",
       "verdict": "not_applicable",
       "publicExposure": true,
-      "lastModified": "2026-12-19"
+      "lastModified": "2026-12-21"
     },
     {
       "path": "/pricing/",
@@ -885,6 +885,7 @@
     }
   ],
   "footerNote": "LinkedGrader is an independent site run by its owner and is not affiliated with LinkedIn Corporation. Scores are guidance, not a guarantee of job-search outcomes; paid rewrites are one-time purchases that never expire.",
+  "attribution": false,
   "freeFirstLaunch": {
     "reason": "no_domain",
     "deferred": [
@@ -893,7 +894,6 @@
       "payment_platform"
     ]
   },
-  "attribution": false,
   "analyticsTags": {
     "ga4": "G-SRP54WBQ2D"
   },
