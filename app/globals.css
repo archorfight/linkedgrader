@@ -62,9 +62,12 @@ h1, h2, h3 {
 }
 
 /* Heading sizes come from the layout kit's type ladder (app/frame.css:
-   .ss-hero h1 → --step-3, .ss-section h1 → --step-4, .ss-section h2 →
-   --step-3, h3 → --step-1). No element-level font-size here: a token
+   .ss-hero h1 → --step-3, .ss-section h2 → --step-3, h3 → --step-1).
+   A level-1 section heading is the page's display line: the site takes it
+   one step above the kit's --step-4 so it clearly outweighs the --step-1
+   lead it introduces. No element-level font-size here beyond that: a token
    that is not defined silently drops every heading to body size. */
+:where(.ss-section) :where(h1) { font-size: var(--step-5); }
 h3 { font-size: var(--step-1); line-height: 1.25; }
 
 p { text-wrap: pretty; }
