@@ -34,66 +34,7 @@
           "text": "Headline: Marketing Coordinator | Email, Social & Events | 38% Open-Rate Growth\n\nAbout: I coordinate email, social and event campaigns for Brightwave, a 40-person marketing software company. Last year my welcome series lifted the open rate from 22% to 38% and added 1,900 subscribers.\n\nExperience: Marketing Coordinator at Brightwave. Helped with campaigns, social media and events. Worked closely with the team on product launches.\n\nSkills: Email Marketing, Social Media Marketing, Event Marketing, Copywriting, A/B Testing, Mailchimp, HubSpot, Google Analytics"
         }
       ],
-      "table": {
-        "head": [
-          "Section",
-          "Before",
-          "After",
-          "Movement, by the public weights"
-        ],
-        "rows": [
-          [
-            "Headline (25% weight)",
-            "55",
-            "100",
-            "+45 × 25% ≈ +11 of the total"
-          ],
-          [
-            "About (25% weight)",
-            "55",
-            "80",
-            "+25 × 25% ≈ +6 of the total"
-          ],
-          [
-            "Experience (30% weight)",
-            "20",
-            "20",
-            "unchanged — worth about +24 more on a second pass"
-          ],
-          [
-            "Skills (20% weight)",
-            "35",
-            "85",
-            "+50 × 20% = +10 of the total"
-          ],
-          [
-            "Total",
-            "41",
-            "68",
-            "+27 in one pass"
-          ]
-        ]
-      },
-      "afterBody": "Each gain counts at its section's weight, so the movement is predictable. Experience — the heaviest, at 30% — still holds about 24 more points for a second pass."
-    },
-    {
-      "id": "three-fixes",
-      "title": "The three fixes shown on that profile",
-      "body": "The fix list sorts itself — Fix first for structural gaps, Then for the next tier, Polish for the finish. On the profile above, the first three flags were these three: together they moved the total 27 points.",
-      "items": [
-        {
-          "title": "Fix first: a bare skills list",
-          "body": "The grader found 3 skills against the 8–15 band where the score peaks: recruiter filters match on these words, so three entries drop the profile out of filtered searches. Growing the list to 12 real skills took the subscore 35 → 85, worth +10 of the total at its 20% weight."
-        },
-        {
-          "title": "Then: a headline that names no role",
-          "body": "“Passionate lifelong learner & positive thinker” contains no job-title word, so a title search can never surface it. Naming the role and adding proof — the headline shown in the after panel — lifted the subscore 55 → 100, about +11 of the total. Copy-ready patterns by role are in the [headline examples guide](/guides/headline/)."
-        },
-        {
-          "title": "Then: an About with no numbers",
-          "body": "The About read warmly and proved nothing: the results rule looks for %, $, years or team size and found none. One sentence with real numbers — the open-rate result shown in the after panel — took the subscore 55 → 80. It keeps a Polish flag: the rule also asks for three or more paragraphs, the +15 that remains."
-        }
-      ]
+      "afterBody": "One pass moved the score 41 → 68, each gain worth a predictable amount at its section's public weight — and experience, the heaviest, still holds about 24 more points for a second pass. The three fixes that did it: a bare skills list (35 → 85), a headline naming no role (55 → 100), an About with no numbers (55 → 80). Copy-ready headline patterns by role are in the [headline examples guide](/guides/headline/)."
     },
     {
       "id": "subscores",
@@ -146,7 +87,7 @@
     },
     {
       "question": "How is the 0–100 LinkedIn profile score computed?",
-      "answer": "Four subscores, each 0–100, each with a published rule set: the headline checks for a role keyword, a 40–120 character length, a | separator and one number; the About for length, paragraphs, first person and results; experience for dated roles, bullets and numbers in bullets; skills for the 8–15 band. The total is the weighted average — experience 30%, headline 25%, About 25%, skills 20% — so you can predict what a fix is worth before you make it. The [movement table](#before-after) above shows the arithmetic on a real profile."
+      "answer": "Four subscores, each 0–100, each with a published rule set: the headline checks for a role keyword, a 40–120 character length, a | separator and one number; the About for length, paragraphs, first person and results; experience for dated roles, bullets and numbers in bullets; skills for the 8–15 band. The total is the weighted average — experience 30%, headline 25%, About 25%, skills 20% — so you can predict what a fix is worth before you make it. The [before-and-after](#before-after) above shows it on a real profile."
     },
     {
       "question": "What does a rewrite cover?",
@@ -158,7 +99,7 @@
     },
     {
       "question": "What is the fastest way to optimize my LinkedIn profile for search?",
-      "answer": "Score the paste, fix the first three flags, paste again and compare totals. The list orders itself Fix first, Then, Polish, so the structural gaps go first. On the example above, one pass moved the score 41 → 68; the second pass — dated roles and numbered bullets in experience — is worth about another 24 points because experience carries 30% of the total."
+      "answer": "Score the paste, fix the first three flags, paste again and compare totals. The list orders itself Fix first, Then, Polish, so the structural gaps go first."
     },
     {
       "question": "Can I paste my LinkedIn profile URL instead?",
