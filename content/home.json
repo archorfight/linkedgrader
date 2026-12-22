@@ -76,8 +76,8 @@
       "body": "Three steps, about a minute. The score follows public, weighted rules, and every section gets its own subscore so you can see where the points are.",
       "steps": [
         {
-          "title": "Copy your profile",
-          "body": "Open your LinkedIn profile, switch to edit view, and copy your headline, About section, experience entries and skills into one block of text."
+          "title": "What the grader reads",
+          "body": "Plain text only: no export, no file, no special format, and the sections can arrive in any order."
         },
         {
           "title": "Paste and parse",
