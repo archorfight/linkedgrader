@@ -149,7 +149,13 @@ export function parseProfile(raw: string): Parsed {
       if (rest.length > 0) buckets[current].push(rest);
       continue;
     }
-    if (line.length === 0) continue;
+    if (line.length === 0) {
+      // Paragraph breaks survive inside the About bucket so the paragraphs
+      // check scores a real multi-paragraph About instead of always flagging
+      // one_paragraph; the other buckets re-join lines, so empty ones are noise.
+      if (current === "about") buckets.about.push("");
+      continue;
+    }
     buckets[current].push(line);
   }
 

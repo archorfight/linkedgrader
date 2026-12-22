@@ -102,7 +102,133 @@
           "body": "Set the highest-scoring version live. When your role, proof or target changes — a new project ships, you pass a certification, you pivot roles — rewrite slot 2 or 3 and re-score. The headline should track your career, not freeze it."
         }
       ]
-    }
+    },
+  {
+    "id": "about-examples",
+    "title": "Copy-ready LinkedIn About section examples (the answer first)",
+    "body": "You came for examples, so here they are: two complete LinkedIn About section examples you can adapt in ten minutes. Each one passes every check the grader scores: 400+ characters, three or more short paragraphs, first person, and at least one real number. A strong About works with your headline, not instead of it. The [headline examples](#headline-examples) above get the click; the About section earns the read. Adapt the shape, replace every fact with yours.",
+    "items": [
+      {
+        "title": "Example 1: the engineer",
+        "body": "I build backend systems that survive their own success.\n\nFor the past 6 years I have worked on Python services at traffic levels most tutorials never mention. Last year the ingestion pipeline my team owns processed 1.2 billion events a day without a single data-loss incident.\n\nI care about boring reliability: clear runbooks, on-call rotations that respect sleep, and migrations nobody notices. At Northwind I cut our deploy failure rate from 14% to 2% in one quarter by making rollbacks automatic.\n\nIf you are hiring for a platform or infrastructure role, or you just want to talk distributed systems, send me a message. I reply to everyone.\n\nWhy it scores: about 560 characters, four paragraphs, three numbers (6 years, 1.2 billion events, 14% to 2%), and a closing call to action. Pasted on its own, this About earns 95/100 in the [free grader](/) (strong), with no About fixes left."
+      },
+      {
+        "title": "Example 2: the marketer",
+        "body": "I turn small email lists into the most profitable channel a company has.\n\nI have run lifecycle marketing for 7 years, most recently at Brightwave, where my welcome series beats the industry open rate by 16 points and drives 31% of revenue.\n\nMy approach is unglamorous. I interview customers until I can quote them, write one clear idea per email, and test one variable at a time. Last quarter that discipline added 1,900 subscribers from a list of only 8,000.\n\nIf your emails feel like a chore to write or easy to ignore, message me and I will tell you the first thing I would change, free.\n\nAdapt the skeleton, not the sentences: swap every number for one you can defend, keep the four-paragraph shape, and the section holds up under the same scoring."
+      }
+    ]
+  },
+  {
+    "id": "about-formula",
+    "title": "The four-part About formula: hook, evidence, keywords, action",
+    "body": "Every strong LinkedIn About section follows the same four-part structure. It stretches the headline's role + proof + value pattern over room to actually tell the story: grab the reader before the fold, prove the claim, name the words they search for, then tell them what to do next.",
+    "items": [
+      {
+        "title": "Part 1: Hook",
+        "body": "Only the first two lines are visible before LinkedIn folds the rest behind the see-more link. Put there the one sentence that would survive if nothing else got read: what you do, and for whom. A buzzword opener spends the best space on nothing."
+      },
+      {
+        "title": "Part 2: Evidence",
+        "body": "Numbers carry the weight: scope, growth, time saved, money made. One real number beats three adjectives, and the grader checks for exactly this. An About with no numeric result loses 15 points under its no-results flag."
+      },
+      {
+        "title": "Part 3: Keywords",
+        "body": "Recruiter search reads your About text, so the role words a recruiter types should appear naturally in it. If your official title is unusual, this is where the searchable name of your job belongs, alongside the tools and the kind of work you do."
+      },
+      {
+        "title": "Part 4: Action",
+        "body": "Close by telling the reader what to do: message you, open a project, read a post. Recruiters skim to the end, and a clear invitation turns a reader into a conversation."
+      }
+    ]
+  },
+  {
+    "id": "about-by-role",
+    "title": "About section examples by role: engineers, marketers, students",
+    "body": "The formula is constant; the evidence changes with what you have. Here is how each role fills the four parts.",
+    "items": [
+      {
+        "title": "Engineers",
+        "body": "Lead with the system and its scale as the hook, then prove it with one number of reliability or performance. Name the stack and the architecture words senior engineers search on, and close by inviting questions about a specific system. The engineer example above follows exactly this shape."
+      },
+      {
+        "title": "Marketers",
+        "body": "Open with the outcome you own, such as revenue or channel growth, not the tools. Two numbers do the proving: one of scale, one of improvement. Weave in the channel keywords a marketing manager would search, then offer an audit or teardown as the action."
+      },
+      {
+        "title": "Students",
+        "body": "You may lack job numbers, so use academic and project evidence: a capstone, an internship, a competition placement, a club you ran. State the outcome you are aiming at, include the degree keywords recruiters filter on, and end by asking for a conversation. Honest and specific beats padded."
+      }
+    ]
+  },
+  {
+    "id": "about-before-after",
+    "title": "Before and after: the same public weights score both versions",
+    "body": "Here is a worked example, scored with the grader's public weights: headline 25%, About 25%, experience 30%, skills 20%. Only the About changes; every other section stays identical, so the movement measures the rewrite honestly.",
+    "items": [
+      {
+        "title": "The input (before)",
+        "body": "Headline: Project Manager. About: I am a passionate and dedicated professional with a proven track record of success. I am a results-driven team player who thinks outside the box and consistently delivers excellence. I leverage best-in-class strategies to drive synergy across cross-functional stakeholders. Experience: Project Manager at Acme, 2021-present. Led delivery teams. Skills: Project management, Jira, Stakeholder communication."
+      },
+      {
+        "title": "The score (before)",
+        "body": "The About lands at 55/100 (fair): long enough to avoid the short flag and written in first person, but one solid paragraph (one_paragraph) with no numbers at all (no_results). The profile as a whole scores 44/100."
+      },
+      {
+        "title": "The rewrite",
+        "body": "Four moves, straight down the formula. The buzzword opener became a plain statement of what this person delivers (hook): I deliver complex projects on schedule without burning out the team. Two defensible numbers replaced adjectives (evidence): 9 concurrent projects over 4 years, average launch delay cut from 6 weeks to 10 days. The words project manager, delivery and stakeholder communication stayed, because search reads them (keywords). A closing line invites the message (action)."
+      },
+      {
+        "title": "The score (after)",
+        "body": "The rewritten About scores 95/100 (strong) and the About fix list is empty. The total moves from 44 to 54. What remains flagged sits in the headline (short, no separator, no number) and experience (one role, no numbered bullets), the heaviest section, which is exactly where the grader sends you next."
+      }
+    ]
+  },
+  {
+    "id": "about-mistakes",
+    "title": "About section mistakes that cost you score",
+    "body": "Most weak LinkedIn About sections fail in one of five ways, and each failure is a named fix in the grader.",
+    "items": [
+      {
+        "title": "The buzzword opener",
+        "body": "Passionate, results-driven, proven track record: none of it is checkable, and it spends the two visible lines on noise. Facts first."
+      },
+      {
+        "title": "The wall of text",
+        "body": "One 1,500-character paragraph reads as work. Three short paragraphs read as confidence, and the paragraphs check pays 15 points for the effort."
+      },
+      {
+        "title": "No numbers",
+        "body": "Claims without evidence are invisible to recruiters and cost 15 points under the no-results flag. Every role has a number somewhere: team size, users, hours saved, projects shipped."
+      },
+      {
+        "title": "Resume voice",
+        "body": "Writing about yourself in the third person or in bullet fragments reads cold. The About is a conversation: first person, complete sentences."
+      },
+      {
+        "title": "No keywords",
+        "body": "An About that never names your role, tools or industry gives search nothing to match. Write the words a recruiter would type, then write around them."
+      }
+    ]
+  },
+  {
+    "id": "about-testing",
+    "title": "How to test your own About",
+    "body": "A rewrite earns nothing if it only sounds better to you. Score it, fix what the score names, and score again. The [free profile grader](/) runs in your browser: paste your full profile text, and nothing is uploaded, no sign-up needed.",
+    "items": [
+      {
+        "title": "Step 1: Paste and read the sub-score",
+        "body": "Paste your whole profile, not just the About. The grader shows a 0-100 total, a sub-score for each of the four sections and the three highest-impact fixes across them."
+      },
+      {
+        "title": "Step 2: Apply the About fixes first",
+        "body": "Work through each named fix: paragraphs, first person, results. They map one-to-one onto the formula above, so a rewrite is mechanical, not mysterious."
+      },
+      {
+        "title": "Step 3: Re-score and compare",
+        "body": "Change one section at a time and re-score. You see exactly which edit moved the number, and what is left, usually experience, the heaviest section."
+      }
+    ]
+  }
   ],
   "faq": [
     {
@@ -116,6 +242,23 @@
     {
       "question": "What's the difference between the headline and the About section?",
       "answer": "The headline is the hook that follows your name in search results and gets the click; the About section is where the full story goes once someone is on your profile. They work as a pair — paste both into the [free grader](/), and its per-section breakdown shows how each is scored."
+    },
+    {
+      "question": "Are LinkedIn summary examples the same as About section examples?",
+      "answer": "Yes. LinkedIn renamed the Summary field to About, so every LinkedIn summary example you find online is an About example under an older name. The scoring works the same either way: paste the text into the [free grader](/) and judge it on structure, evidence and keywords, not on which label the field carries."
+    },
+    {
+      "question": "How long should the LinkedIn About section be?",
+      "answer": "The field allows 2,600 characters, but length alone does nothing. The grader rewards Abouts that run past 400 characters and break into three or more paragraphs, because that usually means hook, evidence and a call to action rather than one dense block. Under that, an About reads as thin even if every sentence is good."
+    },
+    {
+      "question": "Do keywords in the About section help recruiter search?",
+      "answer": "Yes — LinkedIn indexes About text for recruiter search, so naming your role, tools and field in the About gives those queries something to match. That is why [LinkedIn About examples](/guides/headline/#about-examples) place the role and tools in the second paragraph, right after the hook, where both a recruiter and the search index meet them early."
     }
-  ]
+  ],
+  "closing": {
+    "title": "Score your profile now",
+    "line": "Paste your full profile text into the free grader on the home page. It runs entirely in your browser: nothing is uploaded, no sign-up, and you get a 0–100 score, a sub-score for each section and your three highest-impact fixes.",
+    "label": "Score my profile free"
+  }
 }
