@@ -52,9 +52,11 @@
 }
 
 /* The lead sentence under a section heading is body copy too: cap it at the
-   same reading width instead of the kit's 880px (which runs ~100 chars a line). */
+   same reading width instead of the kit's 880px. In em of the lead's own
+   font-size it scales: 36em ≈ 810px at 22.5px, ~55 chars a line (in the
+   45–75 range), and never the kit's ~100. */
 .ss-head > p {
-  max-inline-size: 640px;
+  max-inline-size: 36em;
 }
 
 html {
