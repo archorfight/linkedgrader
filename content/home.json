@@ -31,7 +31,7 @@
           "label": "After — the three heaviest fixes applied",
           "score": 66,
           "flagged": "Still flagged: dated roles and numbered bullets in experience (Then); split the About into paragraphs (Polish).",
-          "text": "Headline: Marketing Coordinator | Email, Social & Events | 38% Open-Rate Growth\n\nAbout: I coordinate email, social and event campaigns for Brightwave, a 40-person marketing software company. Last year my welcome series lifted the open rate from 22% to 38% and added 1,900 subscribers.\n\nExperience: Marketing Coordinator at Brightwave. Helped with campaigns, social media and events. Worked closely with the team on product launches.\n\nSkills: Email Marketing, Social Media Marketing, Event Marketing, Copywriting, A/B Testing, Mailchimp, HubSpot, Google Analytics"
+          "text": "Headline: Marketing Coordinator | Email, Social & Events | 38% Open-Rate Growth\n\nAbout: I coordinate email, social and event campaigns for Brightwave, a 40-person marketing software company. Last year my welcome series lifted the open rate from 22% to 38% and added 1,900 subscribers.\n\nExperience: Two years as a Marketing Coordinator at Brightwave, owning the email and events calendar for a 40-person B2B software company.\n\nSkills: Email Marketing, Social Media Marketing, Event Marketing, Copywriting, A/B Testing, Mailchimp, HubSpot, Google Analytics"
         }
       ],
       "afterBody": "One pass moved the score 41 → 66, each gain worth a predictable amount at its section's public weight — and experience, the heaviest, still holds about 24 more points for a second pass. The three fixes that did it: a bare skills list (35 → 85), a headline naming no role (55 → 100), an About with no numbers (55 → 70). Copy-ready headline patterns by role are in the [headline examples guide](/guides/headline/), and the same guide's [LinkedIn About section examples](/guides/headline/#about-examples) show a whole About scored before and after under the same public weights."
@@ -71,9 +71,80 @@
       }
     },
     {
+      "id": "how-it-works",
+      "title": "How the score works",
+      "body": "Three steps, about a minute. The score follows public, weighted rules, and every section gets its own subscore so you can see where the points are.",
+      "steps": [
+        {
+          "title": "Copy your profile",
+          "body": "Open your LinkedIn profile, switch to edit view, and copy your headline, About section, experience entries and skills into one block of text."
+        },
+        {
+          "title": "Paste and parse",
+          "body": "Paste it into the box on this page. LinkedGrader reads the text into headline, About, experience and skills fields and flags any field that is empty or thin."
+        },
+        {
+          "title": "Read your score",
+          "body": "You get a score from 0 to 100 with a subscore for each section, so a vague About section or a bare skills list is easy to spot."
+        },
+        {
+          "title": "Fix the top three",
+          "body": "The result ranks what holds you back — missing keywords, a headline that names no role, no open to work signal — and tells you which three fixes lift recruiter search visibility first."
+        },
+        {
+          "title": "Rewrite when ready",
+          "body": "Scoring stays free. When you want the text written for you, a full rewrite is a one-time purchase; the [rewrite plans](/pricing/) list both packs."
+        }
+      ]
+    },
+    {
+      "id": "what-the-score-checks",
+      "title": "What the score checks",
+      "body": "The rules reward the sections recruiters and LinkedIn search read first.",
+      "items": [
+        {
+          "title": "About section",
+          "body": "Your linkedin about section is checked for length, a clear first line and keywords. An empty or one-line About loses the most points."
+        },
+        {
+          "title": "Skills section",
+          "body": "A sparse skills section hides you from recruiter filters. The checker counts what is listed and flags thin fields."
+        },
+        {
+          "title": "Missing keywords",
+          "body": "Missing keywords are the quiet failure: terms from your target job titles that never appear in your headline or About text."
+        },
+        {
+          "title": "Search visibility",
+          "body": "Sections LinkedIn search reads first carry the heaviest weights, because that is where recruiter search visibility is won or lost."
+        }
+      ]
+    },
+    {
+      "id": "why-free",
+      "title": "Why the score is free here",
+      "body": "Established rivals put a sign-up wall in front of the same job.",
+      "items": [
+        {
+          "title": "Jobscan",
+          "body": "Jobscan's LinkedIn optimization tool opens with a registration prompt before any result ([Jobscan](https://www.jobscan.co/linkedin-optimization), read 19 Dec 2026)."
+        },
+        {
+          "title": "Resume Worded",
+          "body": "Resume Worded shows a 0–100 profile score inside its sign-in app ([Resume Worded](https://resumeworded.com/linkedin-review), read 19 Dec 2026)."
+        }
+      ],
+      "image": {
+        "src": "/images/why-free-sheet.png",
+        "alt": "A finished LinkedGrader score sheet: the 0-100 total, the four subscores and the ordered fix list it shows before any account exists.",
+        "width": 1240,
+        "height": 820
+      }
+    },
+    {
       "id": "start",
       "title": "Score your profile now",
-      "body": "Scroll up, paste your profile text, and the free review hands back a subscore for each of the four sections with an ordered fix list. Fix the top three, score again, and when you want the text written for you, the rewrite plans are one click away."
+      "body": "Scroll up, paste your profile text, and the free review hands back a subscore for each of the four sections with an ordered fix list. Fix the top three, score again, and when you want the text written for you, the rewrite plans are one click away. The same linkedin profile optimizer writes the paid rewrite: your top flags become its brief."
     }
   ],
   "faq": [
@@ -112,6 +183,10 @@
     {
       "question": "Does LinkedGrader use tracking cookies?",
       "answer": "No advertising or tracking cookies. The free score runs on your device and needs none; the site itself keeps cookies to a minimum, and a paid rewrite's checkout step runs on the payment provider's own page. See the [cookie notice](/cookies/)."
+    },
+    {
+      "question": "What makes a good LinkedIn About section?",
+      "answer": "Strong about section examples share three moves: the first line states your role and the value you bring, the middle proves it with one or two results, and the last line invites contact. If yours opens with a generic mission statement, rewrite it in that order, then score again to watch the subscore move."
     }
   ],
   "schema": {
@@ -139,6 +214,7 @@
         "price": "16.99",
         "priceCurrency": "USD"
       }
-    ]
+    ],
+    "dateModified": "2026-12-21"
   }
 }

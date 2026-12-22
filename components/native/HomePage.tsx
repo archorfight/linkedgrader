@@ -177,7 +177,10 @@ export default function HomePage({ route, content, config }: NativeRouteProps) {
           <Section id="faq" title={t.faqTitle}>
             <Faq items={c.faq.map((f) => ({ question: f.question, answer: f.answer, key: f.question }))} />
             {route.lastModified ? (
-              <p className="ss-updated">Page updated {formatDate(route.lastModified)}.</p>
+              <p className="ss-updated">
+                Page updated{" "}
+                <time dateTime={route.lastModified}>{formatDate(route.lastModified)}</time>.
+              </p>
             ) : null}
           </Section>
         ) : null}
