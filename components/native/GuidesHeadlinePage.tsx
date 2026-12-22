@@ -15,12 +15,14 @@ type Cta = { label?: string; href?: string; primary?: boolean };
 type GuideItem = { title?: string; body?: string };
 type GuideSection = { id?: string; title?: string; body?: string; items?: GuideItem[] };
 type GuideFaq = { question?: string; answer?: string };
+type GuideClosing = { title?: string; line?: string; label?: string };
 type GuideDoc = {
   h1?: string;
   heroText?: string;
   ctas?: Cta[];
   sections?: GuideSection[];
   faq?: GuideFaq[];
+  closing?: GuideClosing;
 };
 
 // The copy's own markup beyond inline()'s markdown links: **emphasis** runs.
@@ -127,11 +129,14 @@ export default function GuidesHeadlinePage({ content, config }: NativeRouteProps
         ) : null}
         <Closing
           id="start"
-          title="Score your headline before a recruiter does"
-          line="Paste your profile into the free grader and get a 0–100 score with your three priority fixes — free, no sign-up, nothing leaves your device."
+          title={doc.closing?.title ?? "Score your headline before a recruiter does"}
+          line={
+            doc.closing?.line ??
+            "Paste your profile into the free grader and get a 0–100 score with your three priority fixes — free, no sign-up, nothing leaves your device."
+          }
           action={
             <a className="ss-primary" href={primary?.href ?? "/"}>
-              {primary?.label ?? "Score my headline free"}
+              {doc.closing?.label ?? primary?.label ?? "Score my headline free"}
             </a>
           }
         />

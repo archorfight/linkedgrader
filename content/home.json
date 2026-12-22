@@ -29,12 +29,12 @@
         },
         {
           "label": "After — the three heaviest fixes applied",
-          "score": 68,
+          "score": 66,
           "flagged": "Still flagged: dated roles and numbered bullets in experience (Then); split the About into paragraphs (Polish).",
           "text": "Headline: Marketing Coordinator | Email, Social & Events | 38% Open-Rate Growth\n\nAbout: I coordinate email, social and event campaigns for Brightwave, a 40-person marketing software company. Last year my welcome series lifted the open rate from 22% to 38% and added 1,900 subscribers.\n\nExperience: Marketing Coordinator at Brightwave. Helped with campaigns, social media and events. Worked closely with the team on product launches.\n\nSkills: Email Marketing, Social Media Marketing, Event Marketing, Copywriting, A/B Testing, Mailchimp, HubSpot, Google Analytics"
         }
       ],
-      "afterBody": "One pass moved the score 41 → 68, each gain worth a predictable amount at its section's public weight — and experience, the heaviest, still holds about 24 more points for a second pass. The three fixes that did it: a bare skills list (35 → 85), a headline naming no role (55 → 100), an About with no numbers (55 → 80). Copy-ready headline patterns by role are in the [headline examples guide](/guides/headline/)."
+      "afterBody": "One pass moved the score 41 → 66, each gain worth a predictable amount at its section's public weight — and experience, the heaviest, still holds about 24 more points for a second pass. The three fixes that did it: a bare skills list (35 → 85), a headline naming no role (55 → 100), an About with no numbers (55 → 70). Copy-ready headline patterns by role are in the [headline examples guide](/guides/headline/), and the same guide's [LinkedIn About section examples](/guides/headline/#about-examples) show a whole About scored before and after under the same public weights."
     },
     {
       "id": "subscores",
