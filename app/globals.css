@@ -39,6 +39,22 @@
   --footer-bg: #eceee9;
   --radius: 10px;
   --radius-small: 6px;
+  /* Body copy reads at 45–75 characters a line (design-floor prose measure):
+     the kit's 80ch measure and 880px lead both land past 75 in this face. */
+  /* Doubled :root so this beats frame.css's 80ch regardless of which
+     stylesheet chunk the bundler loads last (both are flat :root rules),
+     and em (the kit's own narrow-screen value) so the width never depends
+     on how wide the loaded font's ch happens to be. */
+  --ss-measure: 36em;
+}
+:root:root {
+  --ss-measure: 36em;
+}
+
+/* The lead sentence under a section heading is body copy too: cap it at the
+   same reading width instead of the kit's 880px (which runs ~100 chars a line). */
+.ss-head > p {
+  max-inline-size: 640px;
 }
 
 html {
@@ -488,6 +504,13 @@ a.ss-secondary {
   font-weight: 400;
 }
 .ss-scroll thead th { font-size: 0.9rem; color: var(--text-soft); }
+/* Label column never squeezes its words into one-character stacks on phones
+   ("Cloud rewrites" broke onto two lines in a 109px column at 390px). */
+.ss-scroll thead th:first-child,
+.ss-scroll tbody th {
+  min-width: 9.5rem;
+  white-space: normal;
+}
 
 /* ---- The sheet figure (the product's own result) and the updated line ---- */
 .ss-sheet-figure { margin: 0; display: grid; gap: 10px; justify-items: start; }
