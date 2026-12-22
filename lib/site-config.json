@@ -2,7 +2,7 @@
   "title": "LinkedGrader — Free LinkedIn Profile Optimizer",
   "description": "Paste your LinkedIn profile and get a 0-100 score with your three priority fixes in seconds. No sign-up. Unlock the full AI rewrite with a one-time payment.",
   "brandName": "LinkedGrader",
-  "domain": "linkedgrader.shipsite-preview.dev",
+  "domain": "linkedgrader.com",
   "language": "en",
   "locales": [],
   "routes": [
@@ -895,7 +895,11 @@
     ]
   },
   "analyticsTags": {
-    "ga4": "G-SRP54WBQ2D"
+    "ga4": "G-SRP54WBQ2D",
+    "plausible": {
+      "src": "https://plausible.shipsolo.io/js/script.js",
+      "domain": "linkedgrader.com"
+    }
   },
   "googleSiteVerification": "zMbu0evp5sx1raudM5ZDxVJkEYtwzE8tlzy8VIEIN5c"
 }

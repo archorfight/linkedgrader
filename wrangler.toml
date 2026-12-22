@@ -71,6 +71,6 @@ enabled = true
 binding = "CF_VERSION_METADATA"
 
 [env.production.vars]
-NEXT_PUBLIC_SITE_URL = "https://prj-4747fa56-b73-linkedgrader.shipsite-preview.dev"
+NEXT_PUBLIC_SITE_URL = "https://linkedgrader.com"
 SHIPSITE_PROJECT_ID = "prj_4747fa56-b73"
 SHIPSITE_ENVIRONMENT = "production"
