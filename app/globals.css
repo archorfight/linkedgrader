@@ -568,6 +568,10 @@ a.ss-secondary {
    full width instead — one plan per row, like the comparison table below
    them — and the description keeps a 45–75 cpl reading measure. */
 .ss-cards.ss-plan-stack { grid-template-columns: minmax(0, 1fr); }
+/* Plan-name column headers keep each plan's name on one line: the
+   .ss-scroll wrapper around the comparison table then scrolls the wider
+   table instead of crushing "Full Rewrite" over several lines at 390px. */
+.ss-scroll .ss-plan-col { white-space: nowrap; }
 .ss-plan-card {
   background: var(--surface);
   border-radius: var(--radius);
