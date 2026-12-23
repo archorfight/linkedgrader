@@ -1,0 +1,100 @@
+// /guides/rewrite/ — the approved guide for the secondary keyword
+// "linkedin profile rewrite" (strategy: it teaches the section-by-section
+// method with before/after examples, then feeds the score-and-revise loop
+// through the free grader). A content page in the same family as
+// /guides/headline/: same chrome, type, palette and section kit; it renders
+// the frozen copy in content/guides-rewrite.json as it stands. No tool, no
+// sign-in, no price here.
+import { Fragment, type ReactNode } from "react";
+
+import { Cards, Section, inline } from "../Layout";
+import { SiteFooter, SiteHeader } from "../site/SiteChrome";
+import type { NativeRouteProps } from "./registry";
+
+type Cta = { label?: string; href?: string; primary?: boolean };
+type GuideItem = { title?: string; body?: string };
+type GuideSection = { id?: string; title?: string; body?: string; items?: GuideItem[] };
+type GuideDoc = {
+  h1?: string;
+  heroText?: string;
+  ctas?: Cta[];
+  sections?: GuideSection[];
+};
+
+// The copy's own markup beyond inline()'s markdown links: **emphasis** runs.
+function rich(text: string): ReactNode {
+  if (!text.includes("**")) return inline(text);
+  return text.split(/\*\*(.+?)\*\*/g).map((part, index) =>
+    index % 2 === 1 ? <strong key={index}>{inline(part)}</strong> : <Fragment key={index}>{inline(part)}</Fragment>,
+  );
+}
+
+// A before/after card's paragraphs start "Before:", "After:" or "Why it
+// works:"; their own words set the prefix bold so each line scans.
+function leads(label: string): string | undefined {
+  const match = label.match(/^(Before:|After:|Why it works:)\s*/);
+  return match?.[1];
+}
+
+function ProseCard({ item }: { item: GuideItem }) {
+  return (
+    <article className="ss-check-card">
+      <h3>{item.title}</h3>
+      {(item.body ?? "")
+        .split(/\n+/)
+        .filter((para) => para.trim())
+        .map((para, index) => {
+          const lead = leads(para);
+          return (
+            <p key={index}>
+              {lead ? (
+                <>
+                  <strong>{lead}</strong> {rich(para.slice(lead.length))}
+                </>
+              ) : (
+                rich(para)
+              )}
+            </p>
+          );
+        })}
+    </article>
+  );
+}
+
+export default function GuidesRewritePage({ content, config }: NativeRouteProps) {
+  const doc = content as unknown as GuideDoc;
+  const primary = doc.ctas?.find((cta) => cta.primary) ?? doc.ctas?.[0];
+  return (
+    <>
+      <SiteHeader config={config} language={config.language} />
+      <main id="main">
+        <Section level={1} title={doc.h1} id="profile-rewrite" lead={doc.heroText}>
+          {primary ? (
+            <div className="ss-hero-ctas">
+              <a className={primary.primary ? "ss-primary" : "ss-quiet"} href={primary.href ?? "/"}>
+                {primary.label}
+              </a>
+            </div>
+          ) : null}
+        </Section>
+        {(doc.sections ?? []).map((section) => (
+          <Section key={section.id} id={section.id} title={section.title} lead={section.items?.length ? section.body : undefined}>
+            {section.items?.length ? (
+              <Cards>
+                {section.items.map((item, index) => (
+                  <ProseCard key={item.title ?? index} item={item} />
+                ))}
+              </Cards>
+            ) : (
+              (section.body ?? "")
+                .split(/\n{2,}/)
+                .filter((para) => para.trim())
+                .map((para, index) => <p key={index}>{rich(para)}</p>)
+            )}
+          </Section>
+        ))}
+      </main>
+      <SiteFooter config={config} language={config.language} />
+    </>
+  );
+}

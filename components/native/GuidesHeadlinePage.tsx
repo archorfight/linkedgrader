@@ -122,6 +122,13 @@ export default function GuidesHeadlinePage({ content, config }: NativeRouteProps
             ) : null}
           </Section>
         ))}
+        <Section id="related-guides" title="Related guide">
+          <p>
+            Rewriting the whole profile, not only the headline? The{" "}
+            <a href="/guides/rewrite/">LinkedIn profile rewrite guide</a> walks every section in priority order,
+            with before/after examples you can adapt.
+          </p>
+        </Section>
         {doc.faq?.length ? (
           <Section id="faq" title={t.faqTitle}>
             <Faq items={doc.faq.map((entry) => ({ question: entry.question, answer: entry.answer }))} />
