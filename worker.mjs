@@ -208,6 +208,17 @@ export default {
     if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { Location: secureUrl, "Cache-Control": "public, max-age=3600" } });
     const canonical = publicHostRedirect(request, env);
     if (canonical) return Response.redirect(canonical, 308);
+    // Legacy guide path moved to /guides/headline/ (owner request, 2026-12):
+    // permanent 301 for GET/HEAD, any letter case, trailing slash optional,
+    // query string preserved.
+    {
+      const url = new URL(request.url);
+      if ((request.method === "GET" || request.method === "HEAD") &&
+          url.pathname.toLowerCase().replace(/\/+$/, "") === "/guides/linkedin-headline-examples") {
+        url.pathname = "/guides/headline/";
+        return new Response(null, { status: 301, headers: { Location: url.toString(), "Cache-Control": "public, max-age=3600" } });
+      }
+    }
     let response = new URL(request.url).pathname.startsWith("/api/") ? await handleApi(request, env, ctx) : null;
     if (!response) response = await retainedStyle(request, await env.ASSETS.fetch(request), env, ctx);
     const headers = new Headers(response.headers);

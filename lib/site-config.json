@@ -906,9 +906,8 @@
   "footerNote": "LinkedGrader is an independent site run by its owner and is not affiliated with LinkedIn Corporation. Scores are guidance, not a guarantee of job-search outcomes; paid rewrites are one-time purchases that never expire.",
   "attribution": false,
   "freeFirstLaunch": {
-    "reason": "no_domain",
+    "reason": "accounts_missing",
     "deferred": [
-      "own_domain",
       "google_sign_in",
       "payment_platform"
     ]

@@ -281,6 +281,7 @@ export default function GraderTool({ strings: t, sample }: { strings: Strings; s
   const download = useCallback(() => {
     if (!report) return;
     track("download", { tool: "profile-grader", format: "txt" });
+    track("download_report", { tool: "profile-grader", format: "txt" });
     const blob = new Blob([reportToText(report, reportLabels(report, t))], {
       type: "text/plain;charset=utf-8",
     });
