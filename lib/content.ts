@@ -155,7 +155,7 @@ function stripEvidenceMarkers(value: string): string {
   return value.replace(EVIDENCE_MARKER_GROUP, "").replace(EVIDENCE_MARKER, "").replace(/\s+([,.;:!?，。；：！？])/g, "$1");
 }
 
-function sanitizeProse(value: string): string {
+function sanitizeProseFlat(value: string): string {
   const normalized = stripEvidenceMarkers(String(value ?? "")).replace(VISITOR_HEADING_PREFIX, "").replace(/\bthis shard\b/gi, "this page").trim();
   if (!normalized) return "";
   return (normalized.match(/[\s\S]*?(?:[.!?。！？]+(?=\s|$)|$)/g) ?? [])
@@ -164,6 +164,18 @@ function sanitizeProse(value: string): string {
     .filter((sentence) => !VISITOR_PIPELINE_SENTENCE.test(sentence))
     .join(" ")
     .trim();
+}
+
+// Blank-line paragraph breaks survive sanitizing: the guide cards split item
+// bodies on /\n+/ into one <p> per paragraph, and a 150-word example joined
+// into one block is unscannable (route-9 page-order finding). Single newlines
+// still collapse to spaces inside a paragraph.
+function sanitizeProse(value: string): string {
+  return String(value ?? "")
+    .split(/\n{2,}/)
+    .map((para) => sanitizeProseFlat(para))
+    .filter(Boolean)
+    .join("\n\n");
 }
 
 export function sanitizePageContent(page: PageContent): PageContent {
