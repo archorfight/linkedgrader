@@ -70,6 +70,10 @@ export default function PricingPage({ content, config }: NativeRouteProps) {
                     </time>
                   </p>
                 ) : null}
+                {/* .ss-scroll keeps the plan columns at their natural width on
+                    narrow screens (the "Full Rewrite" header stays on one
+                    line and the table scrolls instead of crushing cells). */}
+                <div className="ss-scroll">
                 <table>
                   {table.caption ? <caption>{table.caption}</caption> : null}
                   <thead>
@@ -78,7 +82,7 @@ export default function PricingPage({ content, config }: NativeRouteProps) {
                         <span className="ss-table-corner" aria-hidden="true" />
                       </th>
                       {table.columns.map((col) => (
-                        <th scope="col" key={col}>
+                        <th scope="col" key={col} className="ss-plan-col">
                           {col}
                         </th>
                       ))}
@@ -95,6 +99,7 @@ export default function PricingPage({ content, config }: NativeRouteProps) {
                     ))}
                   </tbody>
                 </table>
+                </div>
               </Section>
             );
           }
