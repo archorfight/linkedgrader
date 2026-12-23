@@ -249,6 +249,17 @@
       "navLabel": "Headline examples",
       "lastModified": "2026-12-19",
       "canonical": "/guides/headline/"
+    },
+    {
+      "path": "/guides/rewrite/",
+      "contentKey": "guides-rewrite",
+      "role": "guide",
+      "title": "LinkedIn Profile Rewrite: Step-by-Step Guide & Examples",
+      "description": "A section-by-step LinkedIn profile rewrite guide with before/after examples, the mistakes that cost recruiter visibility, and a free score to find what to fix first.",
+      "index": true,
+      "navLabel": "Rewrite Guide",
+      "lastModified": "2026-12-23",
+      "canonical": "/guides/rewrite/"
     }
   ],
   "nav": [
@@ -263,6 +274,10 @@
     {
       "label": "Headline examples",
       "href": "/guides/headline/"
+    },
+    {
+      "label": "Rewrite Guide",
+      "href": "/guides/rewrite/"
     },
     {
       "label": "Contact",
@@ -851,6 +866,10 @@
         {
           "label": "Pricing",
           "href": "/pricing/"
+        },
+        {
+          "label": "Rewrite Guide",
+          "href": "/guides/rewrite/"
         },
         {
           "label": "Contact",
