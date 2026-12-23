@@ -2,7 +2,7 @@
   "title": "Pricing — LinkedIn Profile Rewrite Plans: Full Rewrite $6.99, Job Hunt Pack $16.99",
   "description": "LinkedGrader pricing: score your LinkedIn profile free in your browser, or buy a one-time LinkedIn profile rewrite — Full Rewrite $6.99 (1 rewrite), Job Hunt Pack $16.99 (3 rewrites). No subscription, and rewrites never expire.",
   "h1": "Pricing: one-time LinkedIn profile rewrite plans",
-  "heroText": "For job seekers who want their profile text rewritten, not just scored. The score is free and unlimited in your browser; you pay only when you want the text written for you. Every paid plan below is a single payment: nothing renews.",
+  "heroText": "For job seekers who want their profile text rewritten, not just scored. The score is free and runs entirely in your browser; you pay only when you want the text written for you. Every paid plan below is a single payment: nothing renews.",
   "ctas": [
     {
       "label": "Score my profile free",
@@ -14,7 +14,7 @@
     {
       "id": "plans",
       "title": "The plans",
-      "body": "Three plans, one of them free. Paid plans are listed with their prices so you can plan a purchase ahead; buying opens soon, and the free score stays unlimited while it does. No plan has a monthly fee, and no rewrite ever expires.",
+      "body": "Three plans, one of them free. Paid plans are listed with their prices so you can plan a purchase ahead; buying opens soon, and the free score stays free while it does. No plan has a monthly fee, and no rewrite ever expires.",
       "items": [
         {
           "title": "Free",
@@ -136,7 +136,7 @@
         },
         {
           "title": "What a rewrite is not",
-          "body": "It rewrites the text you paste. It does not edit your live LinkedIn account, never asks for your LinkedIn password, and does not change your profile's custom URL."
+          "body": "It rewrites the text you paste; you paste the result into LinkedIn yourself."
         }
       ]
     },
@@ -151,7 +151,7 @@
         },
         {
           "title": "Step 2 — Pick a plan if you want the text written",
-          "body": "One strong pass: Full Rewrite, $6.99. Several applications over a hunt: Job Hunt Pack, $16.99 for three. Both are single payments — no subscription."
+          "body": "One strong pass: Full Rewrite. Several applications over a hunt: Job Hunt Pack, three rewrites. Both are single payments — the prices are up in The plans."
         },
         {
           "title": "Step 3 — Get the rewrite",
@@ -207,7 +207,7 @@
     },
     {
       "question": "Do I need an account for the free score?",
-      "answer": "No. Scoring runs in your browser with no sign-up and no card, and the free score is not limited."
+      "answer": "No. Scoring runs entirely in your browser on your own device, with no sign-up and no card."
     },
     {
       "question": "Do the rewrites expire?",
@@ -223,7 +223,7 @@
     },
     {
       "question": "What if a rewrite comes back wrong?",
-      "answer": "A rewrite that already ran is delivered work and not refundable. If one failed, returned an error, or clearly skipped a section you pasted, tell us within 14 days and we will refund that purchase or re-run it, whichever you prefer."
+      "answer": "Only when a rewrite failed, returned an error, or clearly skipped a section you pasted: tell us within 14 days and we refund that purchase or re-run it, whichever you prefer. A rewrite that ran correctly is delivered work and not refundable — the details are in Trust, refunds and support above."
     },
     {
       "question": "Does a rewrite edit my LinkedIn profile?",
