@@ -6,7 +6,7 @@
 // the tool with the tool's own verb. A closing-type section (prose only, no
 // blocks) is the page's ending, so it renders after the FAQ whatever order
 // the owner gives the content sections.
-import type { CSSProperties } from "react";
+import type { CSSProperties, ReactNode } from "react";
 
 import { Cards, Closing, Faq, HeroTool, Section, inline } from "../Layout";
 import { uiStringsFor } from "../../lib/ui-strings";
@@ -82,6 +82,38 @@ function ScoreTable({ table }: { table: NonNullable<HomeSection["table"]> }) {
       </table>
     </div>
   );
+}
+
+// The section's closing prose: paragraphs, and any "- " line becomes a bullet
+// so the scan structure the copy asks for is what renders.
+function AfterBody({ text }: { text: string }) {
+  const blocks: ReactNode[] = [];
+  let bullets: string[] = [];
+  const flush = () => {
+    if (bullets.length) {
+      const items = bullets;
+      blocks.push(
+        <ul key={`b${blocks.length}`} className="ss-points">
+          {items.map((b, i) => (
+            <li key={i}>{inline(b)}</li>
+          ))}
+        </ul>,
+      );
+      bullets = [];
+    }
+  };
+  for (const line of text.split("\n")) {
+    const t = line.trim();
+    if (!t) continue;
+    if (t.startsWith("- ")) {
+      bullets.push(t.slice(2));
+      continue;
+    }
+    flush();
+    blocks.push(<p key={blocks.length}>{inline(t)}</p>);
+  }
+  flush();
+  return <>{blocks}</>;
 }
 
 export default function HomePage({ route, content, config }: NativeRouteProps) {
@@ -169,7 +201,7 @@ export default function HomePage({ route, content, config }: NativeRouteProps) {
                 {section.image.caption ? <figcaption>{inline(section.image.caption)}</figcaption> : null}
               </figure>
             ) : null}
-            {section.afterBody ? <p>{inline(section.afterBody)}</p> : null}
+            {section.afterBody ? <AfterBody text={section.afterBody} /> : null}
           </Section>
         ))}
 

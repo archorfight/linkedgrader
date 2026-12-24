@@ -25,6 +25,17 @@ type GuideDoc = {
   closing?: GuideClosing;
 };
 
+const MONTHS = [
+  "January", "February", "March", "April", "May", "June",
+  "July", "August", "September", "October", "November", "December",
+];
+
+function formatDate(iso: string): string {
+  const [y, m, d] = iso.split("-").map(Number);
+  if (!y || !m || !d) return iso;
+  return `${d} ${MONTHS[m - 1]} ${y}`;
+}
+
 // The copy's own markup beyond inline()'s markdown links: **emphasis** runs.
 function rich(text: string): ReactNode {
   if (!text.includes("**")) return inline(text);
@@ -90,7 +101,7 @@ function ProseCard({ item }: { item: GuideItem }) {
   );
 }
 
-export default function GuidesHeadlinePage({ content, config }: NativeRouteProps) {
+export default function GuidesHeadlinePage({ route, content, config }: NativeRouteProps) {
   const t = uiStringsFor(config.language);
   const doc = content as unknown as GuideDoc;
   const primary = doc.ctas?.find((cta) => cta.primary) ?? doc.ctas?.[0];
@@ -122,16 +133,14 @@ export default function GuidesHeadlinePage({ content, config }: NativeRouteProps
             ) : null}
           </Section>
         ))}
-        <Section id="related-guides" title="Related guide">
-          <p>
-            Rewriting the whole profile, not only the headline? The{" "}
-            <a href="/guides/rewrite/">LinkedIn profile rewrite guide</a> walks every section in priority order,
-            with before/after examples you can adapt.
-          </p>
-        </Section>
         {doc.faq?.length ? (
           <Section id="faq" title={t.faqTitle}>
             <Faq items={doc.faq.map((entry) => ({ question: entry.question, answer: entry.answer }))} />
+            {route.lastModified ? (
+              <p className="ss-updated">
+                Page updated <time dateTime={route.lastModified}>{formatDate(route.lastModified)}</time>.
+              </p>
+            ) : null}
           </Section>
         ) : null}
         <Closing

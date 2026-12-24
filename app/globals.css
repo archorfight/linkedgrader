@@ -402,7 +402,8 @@ a.ss-secondary {
   body { font-size: 16px; }
 }
 
-/* ---- How-it-works: five plain steps, numbered at text size ---- */
+/* ---- How-it-works: five plain steps, numbered at text size; two columns on
+   wide screens so each step scans instead of stacking into a wall ---- */
 .ss-steps {
   list-style: decimal;
   padding-left: 1.5rem;
@@ -410,6 +411,9 @@ a.ss-secondary {
   display: grid;
   gap: 14px;
   max-width: 74ch;
+}
+@media (min-width: 721px) {
+  .ss-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: none; }
 }
 .ss-steps li { padding-left: 4px; }
 .ss-steps li::marker { color: var(--accent); font-weight: 700; }
@@ -425,6 +429,11 @@ a.ss-secondary {
   margin-top: 14px;
 }
 .ss-hero-ctas .ss-quiet { padding-left: 0; }
+
+/* Same token gap after the hero as between two sections: the kit zeroes the
+   next section's top padding only between adjacent .ss-sections, so a section
+   that follows the hero kept a second --ss-section of space on top. */
+.ss-hero:not(.ss-band) + .ss-section:not(.ss-band) { padding-block-start: 0; }
 
 /* ---- What-the-score-checks: cards carrying their own real figures ---- */
 .ss-check-card { display: grid; gap: 10px; align-content: start; }

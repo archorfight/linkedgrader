@@ -30,11 +30,11 @@
         {
           "label": "After — the three heaviest fixes applied",
           "score": 66,
-          "flagged": "Still flagged: dated roles and numbered bullets in experience (Then); split the About into paragraphs (Polish).",
+          "flagged": "Still flagged: split the About into paragraphs (Polish); the experience rewrite waits for a second pass (Then).",
           "text": "Headline: Marketing Coordinator | Email, Social & Events | 38% Open-Rate Growth\n\nAbout: I coordinate email, social and event campaigns for Brightwave, a 40-person marketing software company. Last year my welcome series lifted the open rate from 22% to 38% and added 1,900 subscribers.\n\nExperience: Two years as a Marketing Coordinator at Brightwave, owning the email and events calendar for a 40-person B2B software company.\n\nSkills: Email Marketing, Social Media Marketing, Event Marketing, Copywriting, A/B Testing, Mailchimp, HubSpot, Google Analytics"
         }
       ],
-      "afterBody": "One pass moved the score 41 → 66, each gain worth a predictable amount at its section's public weight — and experience, the heaviest, still holds about 24 more points for a second pass. The three fixes that did it: a bare skills list (35 → 85), a headline naming no role (55 → 100), an About with no numbers (55 → 70). Copy-ready headline patterns by role are in the [headline examples guide](/guides/headline/), and the same guide's [LinkedIn About section examples](/guides/headline/#about-examples) show a whole About scored before and after under the same public weights."
+      "afterBody": "One pass moved the score 41 → 66, each gain worth a predictable amount at its section's public weight — and experience, the heaviest, still holds about 24 more points for a second pass. The three fixes that did it:\n- a bare skills list: 35 → 85\n- a headline naming no role: 55 → 100\n- an About with no numbers: 55 → 70\nCopy-ready headline patterns by role are in the [headline examples guide](/guides/headline/), and the same guide's [LinkedIn About section examples](/guides/headline/#about-examples) show a whole About scored before and after under the same public weights."
     },
     {
       "id": "subscores",
