@@ -402,23 +402,47 @@ a.ss-secondary {
   body { font-size: 16px; }
 }
 
-/* ---- How-it-works: five plain steps, numbered at text size; two columns on
-   wide screens so each step scans instead of stacking into a wall ---- */
+/* ---- How-it-works: five steps as one scannable table — an accent number
+   rail, the bold lead aligned in its own column, the detail beside it,
+   hairline rules between rows ---- */
 .ss-steps {
-  list-style: decimal;
-  padding-left: 1.5rem;
+  list-style: none;
+  padding: 0;
   margin: 0;
-  display: grid;
-  gap: 14px;
   max-width: 74ch;
+  counter-reset: step;
+  display: grid;
+}
+.ss-steps li {
+  counter-increment: step;
+  display: grid;
+  grid-template-columns: 2.4rem minmax(0, 1fr);
+  column-gap: 14px;
+  padding: 14px 0;
+  border-top: 1px solid var(--track);
+}
+.ss-steps li:first-child { border-top: 0; padding-top: 0; }
+.ss-steps li::before {
+  content: counter(step, decimal-leading-zero);
+  grid-column: 1;
+  grid-row: 1;
+  color: var(--accent);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+.ss-steps li h3 { grid-column: 2; grid-row: 1; margin: 0; font-size: 1.02rem; }
+.ss-steps li p {
+  grid-column: 2;
+  margin: 4px 0 0;
+  color: var(--text-soft);
+  font-size: 0.96rem;
+  line-height: 1.55;
 }
 @media (min-width: 721px) {
-  .ss-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: none; }
+  .ss-steps li { grid-template-columns: 2.4rem 12rem minmax(0, 1fr); }
+  .ss-steps li h3 { grid-column: 2; }
+  .ss-steps li p { grid-column: 3; grid-row: 1; margin: 0; }
 }
-.ss-steps li { padding-left: 4px; }
-.ss-steps li::marker { color: var(--accent); font-weight: 700; }
-.ss-steps p { margin: 0; }
-.ss-steps strong { font-weight: 700; }
 
 /* The quiet plans link beside the intro under the tool */
 .ss-hero-ctas {
