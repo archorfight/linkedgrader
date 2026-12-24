@@ -136,16 +136,20 @@ export default function HomePage({ route, content, config }: NativeRouteProps) {
           title={c.h1}
           intro={
             <>
-              <p>{c.heroText}</p>
-              {ctas.length ? (
-                <div className="ss-hero-ctas">
-                  {ctas.map((cta) => (
-                    <a key={cta.href} className={cta.primary ? "ss-primary" : "ss-quiet"} href={cta.href}>
-                      {cta.label}
-                    </a>
-                  ))}
-                </div>
-              ) : null}
+              {/* CTAs live inside the intro text block so the hero's text ends
+                  where the section token gap starts, like every other section. */}
+              <p>
+                {c.heroText}
+                {ctas.length ? (
+                  <span className="ss-hero-ctas">
+                    {ctas.map((cta) => (
+                      <a key={cta.href} className={cta.primary ? "ss-primary" : "ss-quiet"} href={cta.href}>
+                        {cta.label}
+                      </a>
+                    ))}
+                  </span>
+                ) : null}
+              </p>
             </>
           }
         >
