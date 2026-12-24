@@ -28,7 +28,21 @@
     {
       "id": "quality-and-scope",
       "title": "What a rewrite is, and is not",
-      "body": "Each rewrite rewrites the profile text you pasted — your headline, About section, experience entries and skills — and works in the job description keywords for the role you give it, with headline examples you can adapt. It scores and rewrites what you paste; it does not edit your live LinkedIn account or change your profile's custom URL. LinkedIn is a trademark of LinkedIn Corporation; LinkedGrader is an independent tool with no affiliation to or endorsement by LinkedIn."
+      "body": "",
+      "items": [
+        {
+          "title": "What it does",
+          "body": "Each rewrite rewrites the profile text you pasted — your headline, About section, experience entries and skills — and works in the job description keywords for the role you give it, with headline examples you can adapt."
+        },
+        {
+          "title": "What it does not do",
+          "body": "It scores and rewrites what you paste; it does not edit your live LinkedIn account or change your profile's custom URL."
+        },
+        {
+          "title": "Trademark note",
+          "body": "LinkedIn is a trademark of LinkedIn Corporation; LinkedGrader is an independent tool with no affiliation to or endorsement by LinkedIn."
+        }
+      ]
     }
   ],
   "schema": {
