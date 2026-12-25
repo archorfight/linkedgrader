@@ -2,7 +2,7 @@
   "title": "Pricing — LinkedIn Profile Rewrite Plans: Full Rewrite $6.99, Job Hunt Pack $16.99",
   "description": "LinkedGrader pricing: score your LinkedIn profile free in your browser, or buy a one-time LinkedIn profile rewrite — Full Rewrite $6.99 (1 rewrite), Job Hunt Pack $16.99 (3 rewrites). No subscription, and rewrites never expire.",
   "h1": "Pricing: one-time LinkedIn profile rewrite plans",
-  "heroText": "For job seekers who want their profile text rewritten, not just scored. The score is free and runs entirely in your browser; you pay only when you want the text written for you. Every paid plan below is a single payment: nothing renews.",
+  "heroText": "Score your profile free; pay only when you want the text written for you. The grader costs nothing and runs in your browser. Each paid plan below is a single payment for a fixed number of cloud rewrites: nothing renews, and an unused rewrite never expires.",
   "ctas": [
     {
       "label": "Score my profile free",
@@ -14,11 +14,11 @@
     {
       "id": "plans",
       "title": "The plans",
-      "body": "Three plans, one of them free. Paid plans are listed with their prices so you can plan a purchase ahead; buying opens soon, and the free score stays free while it does. No plan has a monthly fee, and no rewrite ever expires.",
+      "body": "Three plans, one of them free. The prices below are what you pay when buying opens — one payment per plan — and the free score stays free while it does. No monthly fee anywhere, and an unused rewrite never expires.",
       "items": [
         {
           "title": "Free",
-          "body": "$0, free forever. Score any profile in your browser: the overall score, per-section subscores for headline, About, experience and skills, and the top three fixes, highest impact first. No sign-up, no card, and scoring runs on your device."
+          "body": "$0, free forever. Score any profile in your browser: the overall score, four per-section subscores, and the top three fixes ranked by impact. No sign-up, no card — the scoring runs on your device."
         },
         {
           "title": "Full Rewrite",
@@ -26,7 +26,7 @@
         },
         {
           "title": "Job Hunt Pack",
-          "body": "$16.99 once, best value. Three cloud rewrites that never expire, about $5.66 each. Built for a real hunt: rewrite, paste, edit, rescore free, then tune the text again for the next application."
+          "body": "$16.99 once, best value. Three cloud rewrites that never expire — about $5.66 each. Built for a real hunt: rewrite, paste, edit, rescore free, then tune the text again for the next application."
         }
       ]
     },
@@ -116,7 +116,7 @@
       "items": [
         {
           "title": "Headline",
-          "body": "Rewritten around your target role, with headline examples you can adapt rather than one fixed sentence to accept as-is."
+          "body": "Rewritten around your target role, with variants you can adapt rather than one fixed sentence to accept as-is."
         },
         {
           "title": "About section",
@@ -124,19 +124,15 @@
         },
         {
           "title": "Experience",
-          "body": "Dated roles and duty lists turned into bullet points that lead with outcomes, and with the tools you used them with."
+          "body": "Dated roles and duty lists turned into bullets that lead with outcomes, and name the tools you used them with."
         },
         {
           "title": "Skills",
-          "body": "Reordered and worded to match the keywords recruiters search for and the grader scores."
+          "body": "Reordered and worded to match what recruiters search for and the grader scores."
         },
         {
           "title": "Job-description keywords",
-          "body": "Give the rewrite the job description you are aiming at, and its keywords are worked into the sections above."
-        },
-        {
-          "title": "What a rewrite is not",
-          "body": "It rewrites the text you paste; you paste the result into LinkedIn yourself."
+          "body": "Give the rewrite the job description you are aiming at, and its keywords are worked into every section above."
         }
       ]
     },
@@ -147,11 +143,11 @@
       "items": [
         {
           "title": "Step 1 — Score it free",
-          "body": "Paste your profile text into the grader on the home page. You get the overall score, the four subscores and the top three fixes right in your browser, with no account."
+          "body": "Paste your profile text into the grader on the home page. The overall score, the four subscores and the top three fixes appear right in your browser, with no account."
         },
         {
           "title": "Step 2 — Pick a plan if you want the text written",
-          "body": "One strong pass: Full Rewrite. Several applications over a hunt: Job Hunt Pack, three rewrites. Both are single payments — the prices are up in The plans."
+          "body": "One strong pass: Full Rewrite. Several applications over a hunt: Job Hunt Pack. Both are single payments — the prices are up in The plans."
         },
         {
           "title": "Step 3 — Get the rewrite",
@@ -193,7 +189,7 @@
     {
       "id": "faq",
       "title": "Billing questions",
-      "body": "The answers job seekers ask before buying, below."
+      "body": "Plain answers to the questions job seekers ask before buying."
     }
   ],
   "faq": [
@@ -207,7 +203,7 @@
     },
     {
       "question": "Do I need an account for the free score?",
-      "answer": "No. Scoring runs entirely in your browser on your own device, with no sign-up and no card."
+      "answer": "No. The score works before any account exists: open the grader, paste your profile, read the results. Your profile text never leaves your device."
     },
     {
       "question": "Do the rewrites expire?",
@@ -215,23 +211,15 @@
     },
     {
       "question": "How many rewrites do I need?",
-      "answer": "For one strong pass over your profile, one is enough: Full Rewrite, $6.99. If you will tailor the text to several job descriptions over a hunt, three is the better rate: Job Hunt Pack, $16.99, about $5.66 per rewrite. Rescoring after each edit is always free."
+      "answer": "One strong pass over the profile: a single rewrite is enough — that is Full Rewrite. Tailoring the text to several job descriptions over a hunt: the Job Hunt Pack's three rewrites are the better rate. Rescoring after every edit is always free."
     },
     {
       "question": "Can I get a refund?",
       "answer": "Within 14 days of purchase if no rewrite has been used. Ask through the [contact form](/contact/) with your receipt email; the steps and timing are on the [refund policy](/refund-policy/)."
     },
     {
-      "question": "What if a rewrite comes back wrong?",
-      "answer": "Only when a rewrite failed, returned an error, or clearly skipped a section you pasted: tell us within 14 days and we refund that purchase or re-run it, whichever you prefer. A rewrite that ran correctly is delivered work and not refundable — the details are in Trust, refunds and support above."
-    },
-    {
       "question": "Does a rewrite edit my LinkedIn profile?",
-      "answer": "No. LinkedGrader scores and rewrites the text you paste; you paste the result into LinkedIn yourself. It never asks for your LinkedIn password and cannot edit your live profile or its custom URL."
-    },
-    {
-      "question": "Where is my payment data kept?",
-      "answer": "With the hosted payment provider — card details are never stored by LinkedGrader. LinkedGrader keeps your purchase record and, if you sign in, your email: see the [privacy policy](/privacy/)."
+      "answer": "No. LinkedGrader scores and rewrites the text you paste; you paste the result into LinkedIn yourself. It never asks for your LinkedIn password and cannot touch your live profile or its custom URL."
     }
   ],
   "schema": {
@@ -241,7 +229,7 @@
         "@type": "WebPage",
         "name": "Pricing: one-time LinkedIn profile rewrite plans",
         "url": "https://linkedgrader.com/pricing/",
-        "dateModified": "2026-12-23"
+        "dateModified": "2026-12-25"
       },
       {
         "@type": "Product",

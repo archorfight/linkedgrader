@@ -1,8 +1,8 @@
 {
   "title": "LinkedIn Profile Rewrite: Step-by-Step Guide & Examples | LinkedGrader",
-  "description": "A section-by-step LinkedIn profile rewrite guide with before/after examples, the mistakes that cost recruiter visibility, and a free score to find what to fix first.",
+  "description": "A section-by-step LinkedIn profile rewrite guide with before/after examples for every profile section, how to lift your LinkedIn profile score, and a free grader to find what to fix first.",
   "h1": "LinkedIn Profile Rewrite: A Step-by-Step Guide with Before/After Examples",
-  "heroText": "A LinkedIn profile rewrite isn't an exercise in better writing. Recruiters search profiles — they type a job title, a skill, a stack — and LinkedIn decides which profiles appear in the results. So a rewrite means changing what your profile says, section by section, so it matches what those searches ask for. This guide gives you the order to work through, before/after examples you can adapt, and a free way to check your profile before and after.",
+  "heroText": "A LinkedIn profile rewrite isn't an exercise in better writing. Recruiters search profiles — they type a job title, a skill, a stack — and LinkedIn decides which profiles appear in the results. So a rewrite means changing what your profile says, section by section, so it matches what those searches ask for. This guide takes you through each profile section step by step, with before/after examples you can adapt, and a free LinkedIn profile score to check before and after.",
   "ctas": [
     {
       "label": "Score my profile free",
@@ -13,50 +13,86 @@
   "sections": [
     {
       "id": "start-with-a-score",
-      "title": "Before rewriting anything, score what you have",
-      "body": "The most common rewrite mistake isn't bad writing — it's editing the wrong section, or polishing one that was already fine while a heavier one stays broken. So step zero is diagnosis, not drafting.\n\nPaste your profile into the free grader on the LinkedGrader home page. There's no sign-up: you get a 0–100 score, a subscore for each section, and the top three fixes ranked by how much they're holding your score down. That list is your rewrite plan. If your score is already mid-range, the fixes tell you it's one section, not the whole profile. If it's low, they tell you where to start so you're not rewriting blind. Re-run it after each round of edits — it's free, and the remaining fixes tell you what's next if the score didn't move as far as you wanted."
+      "title": "Before rewriting anything, get your LinkedIn profile score",
+      "body": "The most common rewrite mistake isn't bad writing — it's editing the wrong section, or polishing one that was already fine while a heavier one stays broken. So step zero is diagnosis, not drafting.\n\nPaste your profile into the [free grader on the LinkedGrader home page](/). There's no sign-up: you get a 0–100 LinkedIn profile score, a subscore for each section, and the top three fixes ranked by how much they're holding your score down. That list is your rewrite plan. If your score is already mid-range, the fixes tell you it's one section, not the whole profile. If it's low, they tell you where to start so you're not rewriting blind. Re-run it after each round of edits — it's free, and the remaining fixes tell you what's next if the score didn't move as far as you wanted."
     },
     {
-      "id": "rewrite-steps",
-      "title": "The rewrite, section by section, in priority order",
-      "body": "Work through the steps below in this order, because it's roughly the order of impact — and it matches the weights in LinkedGrader's public scoring rules, so the edits that move your score most come first. You don't need every fix in every section: the top three fixes from your score tell you which steps apply to you.",
+      "id": "rewrite-headline",
+      "title": "Rewrite your headline, step by step",
+      "body": "The headline is the only field that follows your name into every search result, connection request and comment, and in the scoring model it carries 25% of your total score. [LinkedIn's own help](https://www.linkedin.com/help/linkedin/answer/a542926) gives the field 220 characters — room to say what you do that most profiles never use. Work through the three steps below, then check your draft against the [headline examples guide](/guides/headline/), the sibling to this one, for copy-ready formulas to adapt.",
       "items": [
         {
-          "title": "Step 1 — Rewrite your headline",
-          "body": "The headline is the only field that follows your name into every search result, connection request and comment, and in the scoring model it carries 25% of your total score. A rewrite here must do three things: name the role a recruiter would actually type (translate an unusual internal title into the standard one — \"Customer Champion\" becomes Customer Success Manager), add one concrete proof point (a stack, a certification, a number, a scope), and close with the value you deliver. If your headline today is the bare job title your employer assigned, this single edit is usually the fastest score gain available."
+          "title": "Step 1 — Name the role recruiters actually type",
+          "body": "If your headline today is the bare job title your employer assigned, translate it to the standard market title. \"Customer Champion\" becomes Customer Success Manager; \"Manager at Acme\" becomes the discipline you manage. Search matches on the words recruiters type, so an unsearchable title is a field no search can find."
         },
         {
-          "title": "Step 2 — Rewrite your About section",
-          "body": "The About section is where a recruiter lands after the headline, and most versions squander the visit: a first-person mission statement, a few adjectives, no searchable words. A rewrite must fix the first line above all, because search previews and the truncated view cut the section off there — if your opening is \"Passionate builder of things,\" that's exactly what the preview shows. Lead instead with what you are and what you've done, then back it with specifics: the problems you've worked on, and the tools and skills named the way a recruiter would type them into a search box. Write for the scanner, not the reader; nobody reads paragraph three."
+          "title": "Step 2 — Add one concrete proof point",
+          "body": "One stack, certification, number or scope — not a list. \"SaaS & Payments\", \"AWS-certified\", \"teams of 12\" each narrow the claim to something a hiring manager can weigh. Proof is what separates a headline from a label."
         },
         {
-          "title": "Step 3 — Rewrite your experience entries",
-          "body": "Experience is the heaviest section in the scoring model — 30% of your total score — and it's where most profiles are thinnest. For each role, a rewrite must: name the role in searchable terms, open with one clear line that says what you owned or achieved, and carry the job-description keywords of the work you actually did — the technologies, methods and responsibilities a recruiter searching for your job would type. Then fill the thin fields: empty company descriptions, missing date ranges and one-line entries all read as gaps, both to the grader and to the human scanning you. Pull the exact phrasing from real job postings for your target role and check which of those words already appear in your entries — the missing ones are your keyword list."
+          "title": "Step 3 — Close with the value you deliver",
+          "body": "Finish with what the reader gets: the outcome you produce, in their terms. This is the part that turns a search result into a click."
         },
         {
-          "title": "What about everything else?",
-          "body": "Skills, education, certifications and the rest matter, but they weigh less than the three sections above, and most of them are fills rather than rewrites. The free score tells you if one of them is dragging you down; if it isn't in your top three fixes, don't spend rewrite energy there yet."
-        }
-      ]
-    },
-    {
-      "id": "before-after",
-      "title": "Before and after: three worked examples",
-      "body": "Each example below moves from a weak starting point to a search-ready rewrite, with the reasoning spelled out. Adapt the shape, not the words — the specifics must be yours, because the specifics are what recruiters are searching for.",
-      "items": [
-        {
-          "title": "Headline — before and after",
+          "title": "Headline before and after",
           "body": "Before: \"Manager at Acme Corp\"\nAfter: \"Technical Program Manager | SaaS & Payments | I ship cross-team releases that land on the date in the kickoff deck\"\nWhy it works: the role is now the exact phrase recruiters search (\"Technical Program Manager\" instead of the unsearchable \"Manager\"), the proof narrows it to a domain, and the value line tells a hiring manager what they get. The before version matches almost nothing a recruiter could type — which is the whole problem in one line."
-        },
-        {
-          "title": "About — before and after",
-          "body": "Before: \"Passionate professional with a proven track record of excellence. I believe in people-first leadership and continuous improvement.\"\nAfter: \"Product Manager for B2B SaaS. I've taken four products from beta to launch, built the pricing model behind two of them, and work daily with SQL, Figma and Jira. Currently looking at how PLG changes onboarding. Happy to talk product roles — message me.\"\nWhy it works: the first line is what survives the preview cut, and it now states a role instead of a mood. The searchable words — Product Manager, B2B SaaS, SQL — are the ones a recruiter types. The before version contained zero words that match any search."
-        },
-        {
-          "title": "Experience entry — before and after",
-          "body": "Before: \"Senior Engineer at Acme Corp, 2021–present. Responsible for various projects across the platform.\"\nAfter: \"Senior Backend Engineer — Acme Corp, 2021–present. Own the payments API serving 2M users; led the migration from monolith to Go services that cut p95 latency 40%. Stack: Go, PostgreSQL, Kafka, AWS.\"\nWhy it works: the role is named the way search matches it, the first line states ownership with a number, and the stack line carries the exact job-description keywords a recruiter searching for a Go backend engineer would use. The before version had no role, no scope and no keywords — nothing for search or a human to grab onto."
         }
       ]
+    },
+    {
+      "id": "rewrite-about",
+      "title": "Rewrite your About section, step by step",
+      "body": "The About section — part of the [introduction block](https://www.linkedin.com/help/linkedin/answer/92155) at the top of your profile — is where a recruiter lands after the headline, and most versions squander the visit: a first-person mission statement, a few adjectives, no searchable words. The fix is three short steps.",
+      "items": [
+        {
+          "title": "Step 1 — Fix the first line first",
+          "body": "Search previews and the truncated view cut the section off at the first line — if your opening is \"Passionate builder of things,\" that's exactly what the preview shows. Lead instead with what you are and what you've done, in one plain sentence."
+        },
+        {
+          "title": "Step 2 — Back the claim with specifics",
+          "body": "Name the problems you've worked on and the tools and skills the way a recruiter would type them into a search box: \"Product Manager for B2B SaaS\" carries more than any adjective. If a word wouldn't survive being typed into a search field, it isn't earning its place."
+        },
+        {
+          "title": "Step 3 — Write for the scanner, not the reader",
+          "body": "Short paragraphs, front-loaded facts, no build-up. Nobody reads paragraph three — put the searchable words where the eye lands."
+        },
+        {
+          "title": "About before and after",
+          "body": "Before: \"Passionate professional with a proven track record of excellence. I believe in people-first leadership and continuous improvement.\"\nAfter: \"Product Manager for B2B SaaS. I've taken four products from beta to launch, built the pricing model behind two of them, and work daily with SQL, Figma and Jira. Currently looking at how PLG changes onboarding. Happy to talk product roles — message me.\"\nWhy it works: the first line is what survives the preview cut, and it now states a role instead of a mood. The searchable words — Product Manager, B2B SaaS, SQL — are the ones a recruiter types. The before version contained zero words that match any search."
+        }
+      ]
+    },
+    {
+      "id": "rewrite-experience",
+      "title": "Rewrite your experience entries, step by step",
+      "body": "Experience is the heaviest section in the scoring model — 30% of your total score — and it's where most profiles are thinnest. Work each role through the four steps below; they turn a duty list into something both search and a human scanner can grab onto.",
+      "items": [
+        {
+          "title": "Step 1 — Name the role in searchable terms",
+          "body": "As with the headline: the standard market title, not your employer's internal label. This is what recruiter searches match against."
+        },
+        {
+          "title": "Step 2 — Open with what you owned or achieved",
+          "body": "One clear line that says what you owned or achieved, with a number where you have one. \"Own the payments API serving 2M users\" does more than any paragraph that follows it."
+        },
+        {
+          "title": "Step 3 — Carry the job-description keywords",
+          "body": "Pull the exact phrasing from real job postings for your target role and check which of those words already appear in your entries — the missing ones are your keyword list. Weave them into claims, not lists: \"led the migration from monolith to Go services\" carries Go where it counts."
+        },
+        {
+          "title": "Step 4 — Fill the thin fields",
+          "body": "Empty company descriptions, missing date ranges and one-line entries all read as gaps, both to the grader and to the human scanning you. A complete entry is half the rewrite."
+        },
+        {
+          "title": "Experience entry before and after",
+          "body": "Before: \"Senior Engineer at Acme Corp, 2021–present. Responsible for various projects across the platform.\"\nAfter: \"Senior Backend Engineer — Acme Corp, 2021–present. Own the payments API serving 2M users; led the migration from monolith to Go services that cut p95 latency 40%. Stack: Go, PostgreSQL, Kafka, AWS.\"\nWhy it works: the role is named the way search matches it, the first line states ownership with a number, and the stack line carries the exact job-description keywords a recruiter searching for a Go backend engineer would use. The before version had no role, no scope and no keywords."
+        }
+      ]
+    },
+    {
+      "id": "rewrite-skills",
+      "title": "Rewrite your skills list",
+      "body": "Skills, education and certifications matter less than the three sections above, and most of them are fills rather than rewrites — but the skills list is worth one pass, because the skills you list are matched directly against recruiter filters. An empty or stale list means you can do the work, describe it well in your entries, and still not surface when a recruiter filters by that skill. List the skills your target postings actually name, in the words they name them, and let the free score tell you if the section is dragging you down: if it isn't in your top three fixes, don't spend rewrite energy here yet."
     },
     {
       "id": "mistakes",
@@ -65,26 +101,26 @@
       "items": [
         {
           "title": "Keeping vague titles",
-          "body": "\"Ninja\", \"Rockstar\", or your company's internal lingo reads as personality to you and as nothing to search. Search matches on the words recruiters type, so every unsearchable title is a section that can't be found. Translate each one to the standard market title, and keep the flavor in the value line if you want it at all."
+          "body": "\"Ninja\", \"Rockstar\", or your company's internal lingo reads as personality to you and as nothing to search. Translate each one to the standard market title, and keep the flavor in the value line if you want it at all."
         },
         {
           "title": "Keyword stuffing",
-          "body": "The fix for invisibility isn't pasting a wall of skills into every field. A headline of stacked keywords has no proof and no value; an About section that lists forty tools reads as spam to humans and helps you less than a few keywords in genuine sentences. Weave the keywords into claims — \"led the migration from monolith to Go services\" carries Go where it counts."
+          "body": "The fix for invisibility isn't pasting a wall of skills into every field. A headline of stacked keywords has no proof and no value; an About section that lists forty tools reads as spam. Weave the keywords into claims, as the steps above do."
         },
         {
           "title": "Polishing sections recruiters don't read first",
-          "body": "Recruiters hit the headline, then About, then experience — in that order. Rewriting your featured section or banner text while your headline is a bare job title spends effort where nobody looks. This is exactly what the priority order above prevents, and it's why the top three fixes from your score beat intuition."
+          "body": "Recruiters hit the headline, then About, then experience — in that order. Rewriting your featured section or banner text while your headline is a bare job title spends effort where nobody looks. This is exactly what the priority order above prevents."
         },
         {
-          "title": "Ignoring the skills section",
-          "body": "It's the least glamorous part of the profile and it feeds search directly: the skills you list are matched against recruiter filters. An empty or stale skills list means you can do the work, describe it well in your experience entries — and still not surface when a recruiter filters by that skill. List the skills your target postings actually name."
+          "title": "Rewriting once and never re-scoring",
+          "body": "A rewrite is a loop, not an edit: score, fix the top three, score again. The subscores show which edit didn't take, and the free score makes the loop cost nothing but the typing."
         }
       ]
     },
     {
       "id": "close-the-loop",
       "title": "Re-score to confirm the rewrite worked",
-      "body": "A rewrite isn't done when it reads well — it's done when the score says it improved. Apply your fixes manually, following the priority order above, then paste the rewritten profile back into the free grader and re-score. If the number went up and your top three fixes are new, smaller ones, the rewrite landed. If a section didn't move, the subscores will show you which edit didn't take.\n\nIf you'd rather not write it yourself, that's what the paid tier is for: the full rewrite is a one-time purchase — the text written for you, with variants — with no subscription and no recurring charge. Details are on the [pricing page](/pricing/).\n\nAnd when you get to the headline specifically, the [headline examples guide](/guides/headline/) has copy-ready formulas — role + proof + value — you can drop straight into your rewrite."
+      "body": "A rewrite isn't done when it reads well — it's done when the score says it improved. Apply your fixes manually, following the priority order above, then paste the rewritten profile back into the [free grader](/) and re-score. If the number went up and your top three fixes are new, smaller ones, the rewrite landed. If a section didn't move, the subscores will show you which edit didn't take.\n\nIf you'd rather not write it yourself, that's what the paid tier is for: the full rewrite is a one-time purchase — the text written for you, with variants — with no subscription and no recurring charge. Details are on the [pricing page](/pricing/).\n\nAnd when you get to the headline specifically, the [headline examples guide](/guides/headline/) has copy-ready formulas — role + proof + value — you can drop straight into your rewrite."
     }
   ]
 }

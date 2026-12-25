@@ -71,7 +71,7 @@
       "copyContractRef": "copy:916ecd310f8e05c3307dc8022bf3d498972e953d7aa1e11593bf76cbe9017c46",
       "verdict": "not_applicable",
       "publicExposure": true,
-      "lastModified": "2026-12-19"
+      "lastModified": "2026-12-25"
     },
     {
       "path": "/contact/",
@@ -255,10 +255,10 @@
       "contentKey": "guides-rewrite",
       "role": "guide",
       "title": "LinkedIn Profile Rewrite: Step-by-Step Guide & Examples",
-      "description": "A section-by-step LinkedIn profile rewrite guide with before/after examples, the mistakes that cost recruiter visibility, and a free score to find what to fix first.",
+      "description": "A section-by-step LinkedIn profile rewrite guide with before/after examples for every profile section, how to lift your LinkedIn profile score, and a free grader to find what to fix first.",
       "index": true,
       "navLabel": "Rewrite Guide",
-      "lastModified": "2026-12-23",
+      "lastModified": "2026-12-25",
       "canonical": "/guides/rewrite/"
     }
   ],
