@@ -47,9 +47,16 @@ function leads(label: string): string | undefined {
   return match?.[1];
 }
 
+// Every step and before/after card gets its own jump anchor, sluged from
+// its own title ("headline-before-and-after"), so related links can land
+// on the exact part instead of the top of the page.
+function slug(title: string): string {
+  return title.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+}
+
 function ProseCard({ item }: { item: GuideItem }) {
   return (
-    <article className="ss-check-card">
+    <article className="ss-check-card" id={item.title ? slug(item.title) : undefined}>
       <h3>{item.title}</h3>
       {(item.body ?? "")
         .split(/\n+/)
