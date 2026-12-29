@@ -674,3 +674,28 @@ a.ss-secondary {
 .ss-sheet-print summary { cursor: pointer; font-size: 0.92rem; font-weight: 600; color: var(--text-soft); }
 .ss-sheet-print summary + pre { margin-top: 10px; }
 .ss-tool-privacy { margin-top: 0; }
+
+/* ── Reading measure for content-section lists (post-launch items 2–4, 6) ──
+   A Points list inside a page section is body copy, not a widget grid: the
+   kit's count rules split it into ~306px columns whose lines run ~27
+   characters, and a three-item list leaves its third item alone under a
+   pair. One column at the section's measure keeps every line scannable.
+   These selectors outrank the kit's container-query count rules without
+   touching any other list (the tool, the cards and the trio pattern). */
+.ss-section .ss-flow > .ss-set:has(> .ss-points[data-columns]) {
+  max-inline-size: var(--ss-measure);
+}
+.ss-section .ss-set > .ss-points[data-columns] {
+  grid-template-columns: minmax(0, 1fr);
+}
+/* The rewrite guide's step sections (ss-measured) hold full-width cards:
+   keep the section on the kit's indexed reading layout — the container spans
+   the kit's 64rem prose width, so its content column takes the kit's
+   --ss-measure (36em, ~68 characters a line) beside the page index, instead
+   of the container cap squeezing the content column to a narrow half.
+   Mirrors the kit's own reading-section rule. */
+.ss-section.ss-measured > .ss-container {
+  grid-column: feature;
+  inline-size: min(100%, 64rem);
+  margin-inline: auto;
+}

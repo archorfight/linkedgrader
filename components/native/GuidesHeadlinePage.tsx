@@ -13,7 +13,7 @@ import type { NativeRouteProps } from "./registry";
 
 type Cta = { label?: string; href?: string; primary?: boolean };
 type GuideItem = { title?: string; body?: string };
-type GuideSection = { id?: string; title?: string; body?: string; items?: GuideItem[] };
+type GuideSection = { id?: string; title?: string; body?: string; more?: string[]; items?: GuideItem[] };
 type GuideFaq = { question?: string; answer?: string };
 type GuideClosing = { title?: string; line?: string; label?: string };
 type GuideDoc = {
@@ -120,6 +120,9 @@ export default function GuidesHeadlinePage({ route, content, config }: NativeRou
         </Section>
         {(doc.sections ?? []).map((section) => (
           <Section key={section.id} id={section.id} title={section.title} lead={section.body}>
+            {section.more?.map((para, index) => (
+              <p key={`more-${index}`}>{rich(para)}</p>
+            ))}
             {section.items?.length ? (
               <Cards>
                 {section.items.map((item, index) =>
