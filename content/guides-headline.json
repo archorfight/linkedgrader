@@ -106,15 +106,23 @@
   {
     "id": "about-examples",
     "title": "Copy-ready LinkedIn About section examples (the answer first)",
-    "body": "You came for examples, so here they are: two complete LinkedIn About section examples you can adapt in ten minutes. Each one passes every check the grader scores: 400+ characters, three or more short paragraphs, first person, and at least one real number. A strong About works with your headline, not instead of it. The [linkedin headline examples](#headline-examples) above get the click; the About section earns the read. Adapt the shape, replace every fact with yours.",
+    "body": "You came for examples, so here they are: four complete LinkedIn About section examples you can adapt in ten minutes. Each one passes every check the grader scores: 400+ characters, three or more short paragraphs, first person, and at least one real number. A strong About works with your headline, not instead of it: each example below stretches the role + proof + value formula behind the [linkedin headline examples](#headline-examples) above into a full story. The headline gets the click; the About earns the read. Adapt the shape, replace every fact with yours.",
     "items": [
       {
         "title": "Example 1: the engineer",
-        "body": "I build backend systems that survive their own success.\n\nFor the past 6 years I have worked on Python services at traffic levels most tutorials never mention. Last year the ingestion pipeline my team owns processed 1.2 billion events a day without a single data-loss incident.\n\nI care about boring reliability: clear runbooks, on-call rotations that respect sleep, and migrations nobody notices. At Northwind I cut our deploy failure rate from 14% to 2% in one quarter by making rollbacks automatic.\n\nIf you are hiring for a platform or infrastructure role, or you just want to talk distributed systems, send me a message. I reply to everyone.\n\nWhy it scores: about 560 characters, four paragraphs, three numbers (6 years, 1.2 billion events, 14% to 2%), and a closing call to action. Pasted on its own, this About earns 95/100 in the [free grader](/) (strong), with no About fixes left."
+        "body": "I build backend systems that survive their own success.\n\nFor the past 6 years I have worked on Python services at traffic levels most tutorials never mention. Last year the ingestion pipeline my team owns processed 1.2 billion events a day without a single data-loss incident.\n\nI care about boring reliability: clear runbooks, on-call rotations that respect sleep, and migrations nobody notices. At Northwind I cut our deploy failure rate from 14% to 2% in one quarter by making rollbacks automatic.\n\nIf you are hiring for a platform or infrastructure role, or you just want to talk distributed systems, send me a message. I reply to everyone.\n\nWhy it scores: about 640 characters, four paragraphs, three numbers (6 years, 1.2 billion events, 14% to 2%), and a closing call to action. Graded as part of a full profile in the [free grader](/), this About earns 95/100 (strong) with an empty About fix list — the role + proof + value slots of the headline formula, given room to breathe."
       },
       {
         "title": "Example 2: the marketer",
-        "body": "I turn small email lists into the most profitable channel a company has.\n\nI have run lifecycle marketing for 7 years, most recently at Brightwave, where my welcome series beats the industry open rate by 16 points and drives 31% of revenue.\n\nMy approach is unglamorous. I interview customers until I can quote them, write one clear idea per email, and test one variable at a time. Last quarter that discipline added 1,900 subscribers from a list of only 8,000.\n\nIf your emails feel like a chore to write or easy to ignore, message me and I will tell you the first thing I would change, free.\n\nAdapt the skeleton, not the sentences: swap every number for one you can defend, keep the four-paragraph shape, and the section holds up under the same scoring."
+        "body": "I turn small email lists into the most profitable channel a company has.\n\nI have run lifecycle marketing for 7 years, most recently at Brightwave, where my welcome series beats the industry open rate by 16 points and drives 31% of revenue.\n\nMy approach is unglamorous. I interview customers until I can quote them, write one clear idea per email, and test one variable at a time. Last quarter that discipline added 1,900 subscribers from a list of only 8,000.\n\nIf your emails feel like a chore to write or easy to ignore, message me and I will tell you the first thing I would change, free.\n\nWhy it scores: about 590 characters, four paragraphs, four real numbers (7 years, 16 points, 31% of revenue, 1,900 subscribers), and a free offer as the closing ask. Adapt the skeleton, not the sentences: swap every number for one you can defend, keep the four-paragraph shape, and the section holds up under the same scoring."
+      },
+      {
+        "title": "Example 3: the career changer",
+        "body": "I taught high-school science for 9 years. Now I help product teams learn from their users the way I used to help teenagers learn photosynthesis.\n\nThe switch is real, but the skills carried straight over. As a UX research fellow at Brightsite I designed and ran research with 24 users in six months, and my synthesis notes became the reference the team used to ship two features.\n\nMy classroom habits still run everything: prepare before you speak, watch what people do instead of trusting what they say, and write up what you learned the same day.\n\nIf your team needs someone who asks better questions and turns answers into decisions, my messages are open.\n\nWhy it scores: about 660 characters, four paragraphs, first person, checkable numbers (9 years, 24 users, two shipped features), and a closing ask. The searchable role words — UX research, users, decisions — sit early, doing in prose what the role slot does in the headline formula."
+      },
+      {
+        "title": "Example 4: the new grad",
+        "body": "I graduate in May 2026 with a computer science degree and a record of shipping, not just studying.\n\nTwo internships taught me the parts lectures skip: reading someone else's code, asking for help early, and testing my own work before anyone else has to. At Corelink I landed 12 fixes in a payments service during one summer, and my final project, a course-scheduling tool, now serves 300 students this term.\n\nI write clear commit messages, document what I learn, and would rather flag a problem on day one than discover it in production.\n\nI am looking for a junior backend role from June 2026. If you are hiring, my projects and contact details are one click away.\n\nWhy it scores: about 660 characters, four paragraphs, first person, numbers a new grad can defend (12 fixes, 300 students), and a direct ask with a start date. The degree keywords — computer science, junior backend — fill the role slot of the headline formula in prose."
       }
     ]
   },
@@ -171,7 +179,7 @@
       },
       {
         "title": "The score (before)",
-        "body": "The About lands at 55/100 (fair): long enough to avoid the short flag and written in first person, but one solid paragraph (one_paragraph) with no numbers at all (no_results). The profile as a whole scores 44/100."
+        "body": "The About lands at 55/100 (fair): long enough to avoid the short flag and written in first person, but one solid paragraph (one_paragraph) with no numbers at all (no_results). The profile as a whole scores 40/100."
       },
       {
         "title": "The rewrite",
@@ -179,7 +187,7 @@
       },
       {
         "title": "The score (after)",
-        "body": "The rewritten About scores 95/100 (strong) and the About fix list is empty. The total moves from 44 to 54. What remains flagged sits in the headline (short, no separator, no number) and experience (one role, no numbered bullets), the heaviest section, which is exactly where the grader sends you next."
+        "body": "The rewritten About scores 95/100 (strong) and the About fix list is empty. The total moves from 40 to 50. What remains flagged sits where the rewrite did not reach: the headline (short, no role, no separator, no number), experience (one role, no numbered bullets) and skills (thin). Experience is the heaviest section, which is exactly where the grader sends you next."
       }
     ]
   },
@@ -250,6 +258,10 @@
     {
       "question": "How long should the LinkedIn About section be?",
       "answer": "The field allows 2,600 characters, but length alone does nothing. The grader rewards Abouts that run past 400 characters and break into three or more paragraphs, because that usually means hook, evidence and a call to action rather than one dense block. Under that, an About reads as thin even if every sentence is good."
+    },
+    {
+      "question": "What makes a good LinkedIn About section example?",
+      "answer": "One you can copy the shape of without copying the facts. It runs past 400 characters, breaks into three or more short paragraphs — the hook in the first two lines, before LinkedIn folds the rest behind the see-more link — evidence next, a call to action last, stays in first person, and carries at least one number the writer could defend in an interview. The four examples in this guide meet all of those; test any example the same way by pasting it into the [free grader](/) and reading its About sub-score."
     },
     {
       "question": "Do keywords in the About section help recruiter search?",
