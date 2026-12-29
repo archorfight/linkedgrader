@@ -7,7 +7,7 @@
 // sign-in, no price here.
 import { Fragment, type ReactNode } from "react";
 
-import { Cards, Section, inline } from "../Layout";
+import { Section, inline } from "../Layout";
 import { SiteFooter, SiteHeader } from "../site/SiteChrome";
 import type { NativeRouteProps } from "./registry";
 
@@ -54,9 +54,10 @@ function slug(title: string): string {
   return title.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
 }
 
-function ProseCard({ item }: { item: GuideItem }) {
+function ProseCard({ item, anchorId }: { item: GuideItem; anchorId?: string }) {
   return (
     <article className="ss-check-card" id={item.title ? slug(item.title) : undefined}>
+      {anchorId ? <span id={anchorId} aria-hidden="true" /> : null}
       <h3>{item.title}</h3>
       {(item.body ?? "")
         .split(/\n+/)
@@ -96,13 +97,28 @@ export default function GuidesRewritePage({ route, content, config }: NativeRout
           ) : null}
         </Section>
         {(doc.sections ?? []).map((section, index, all) => (
-          <Section key={section.id} id={section.id} title={section.title} lead={section.items?.length ? section.body : undefined}>
+          <Section
+            key={section.id}
+            id={section.id}
+            title={section.title}
+            lead={section.items?.length ? section.body : undefined}
+            className={section.items?.length ? "ss-measured" : undefined}
+          >
+            {section.id === "rewrite-headline" ? <span id="rewrite-steps" aria-hidden="true" /> : null}
             {section.items?.length ? (
-              <Cards>
+              <div className="ss-stack">
                 {section.items.map((item, index) => (
-                  <ProseCard key={item.title ?? index} item={item} />
+                  <ProseCard
+                    key={item.title ?? index}
+                    item={item}
+                    anchorId={
+                      section.id === "rewrite-headline" && /before and after/i.test(item.title ?? "")
+                        ? "before-after"
+                        : undefined
+                    }
+                  />
                 ))}
-              </Cards>
+              </div>
             ) : (
               (section.body ?? "")
                 .split(/\n{2,}/)
